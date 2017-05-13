@@ -63,6 +63,9 @@ Dirt Cheap and Versatile:<br>
 Netgear GS105E (requires Windows app for config):  
 https://www.netgear.com/support/product/GS105E.aspx 
 
+Netgear GS105E v2 (includes built-in web server for config):
+https://www.netgear.com/support/product/GS105Ev2
+
 low cost TAP that uses USB or Ethernet port:<br>
 http://www.midbittech.com 
 
