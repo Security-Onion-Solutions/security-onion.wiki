@@ -4,6 +4,7 @@ Adding local rules in Security Onion is a rather straightforward process.  Howev
 
 #### Steps ####
 
+* Ensure `include $RULE_PATH/local.rules` is uncommented in snort.conf
 * Open `/etc/nsm/rules/local.rules` using your favorite text editor.  If this is a distributed deployment, edit local.rules on your master server and it will replicate to your sensors.
 * Let's add a simple rule that will alert on the detection of a string in a tcp session.
 ```
