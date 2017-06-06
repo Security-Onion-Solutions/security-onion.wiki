@@ -12,6 +12,7 @@
   * [VMWare Walkthrough](VMWare-Walkthrough)
   * [Videos](Videos)
   * [Architecture](Architecture)
+  * [Cheat Sheet](Cheat-Sheet)
   * [Conference](Conference)
 
 ## Update/Upgrade
