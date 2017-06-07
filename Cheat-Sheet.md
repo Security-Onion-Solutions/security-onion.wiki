@@ -1,4 +1,4 @@
-Chris Sanders created an awesome Security Onion cheat sheet.  Click on the image below for a larger version or [click here for PDF](http://chrissanders.org/SO-CheatSheet.pdf):   
+Chris Sanders created an awesome Security Onion cheat sheet.  Click on the image below for the full PDF:   
 
 <a href="https://chrissanders.org/SO-CheatSheet.pdf"><img src="http://chrissanders.org/SO-CheatSheet.png"></a>
 
