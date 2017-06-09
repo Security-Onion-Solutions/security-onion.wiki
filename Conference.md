@@ -6,7 +6,7 @@ Users of Security Onion should definitely attend!  In addition, most talks provi
 
 ### Social Media
 The Twitter hashtag is #socAugusta:  
-https://twitter.com/search?q=socaugusta&src=typd
+https://twitter.com/search?q=socaugusta
 
 ### Security Onion Conference 2017
 This year's Security Onion Conference will be held in Augusta, GA on Friday, September 15, 2017 (please mark your calendar!).  Registration will open in June.
