@@ -11,20 +11,6 @@ https://twitter.com/search?q=socaugusta
 ### Security Onion Conference 2017
 This year's Security Onion Conference will be held in Augusta, GA on Friday, September 15, 2017 (please mark your calendar!).  Registration will open in June.
 
-#### CFP
-Want to speak at Security Onion Conference? We want to hear from you!
-
-How are you...  
-...using Security Onion to fight evil?  
-...handling lots of traffic using Security Onion?  
-...integrating Security Onion with other technologies?  
-...automating common tasks with your own scripts?  
-
-Each talk should be 30 minutes with an additional 10 minutes for questions.
-
-Submit your talk here:
-https://securityonion.net/cfp
-
 #### Schedule
 * ~~April 14 - CFP open~~
 * ~~June 5 - CFP closes~~
