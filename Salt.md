@@ -208,5 +208,28 @@ sudo salt '*' test.ping
 sudo salt '*' state.highstate
 ```
 
+#### Maximum Event Size ####
+Salt-master uses a default `max_event_size` of **1048576** bytes (1 Mebibyte).  For some Security Onion deployments, this may need to be change to a larger value to avoid receiving a `VALUE_TRIMMED` error (if the output of a command run on a minion is too large to be passed back to the master).
+
+See: https://docs.saltstack.com/en/latest/ref/configuration/master.html#max-event-size
+
+This setting should be changed in `/etc/salt/master.d/onionsalt.conf`, as opposed to directly in /etc/salt/master.
+
+On a distributed Security Onion deployment `/etc/salt/master.d/onionsalt.conf` (on the master) should look like the following:
+
+    file_roots:
+      base:
+        - /opt/onionsalt/salt
+
+    pillar_roots:
+      base:
+        - /opt/onionsalt/pillar
+
+    max_event_size: YOUR_NEW_VALUE
+
+After making changes, ensure salt-master has been started/restarted
+
+`sudo service salt-master restart` 
+
 #### Additional Reading ####
 http://www.geekempire.com/2014/09/onionsalt-saltstack-cheat-sheer.html
