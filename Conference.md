@@ -46,7 +46,7 @@ Please note the schedule is subject to change!
 | 8:00 AM - 9:00 AM | Check-in / breakfast | Check-in begins (please bring your Eventbrite ticket) |
 | 9:00 AM - 9:15 AM | [Doug Burks](https://twitter.com/dougburks) | Welcome and Opening Remarks |
 | 9:15 AM - 10:00 AM | [Andrew Hay](https://twitter.com/andrewsmhay) | How to use Security Onion and DNS to track bad guys |
-| 10:15 AM - 11:00 AM | Don Murdoch | Building your Sec Ops Use Case |
+| 10:15 AM - 11:00 AM | [Don Murdoch](https://www.linkedin.com/in/don-murdoch-gse-cyberguardian-cissp-30b1007) | Building your Sec Ops Use Case |
 | 11:00 AM - 11:30 AM | Break | Morning Break |
 | 11:30 AM - 12:15 PM | [Chris Sanders](https://twitter.com/chrissanders88) | Pivoting Effectively to Catch More Bad Guys |
 | 12:15 PM - 1:15 PM | Lunch | Lunch provided (see menu below) |
