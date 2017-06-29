@@ -12,14 +12,17 @@ https://twitter.com/search?q=socaugusta
 This year's Security Onion Conference will be held in Augusta, GA on Friday, September 15, 2017 (please mark your calendar!).  Registration will open in June.
 
 #### Dates
-* ~~April 14 - CFP open~~
-* ~~June 5 - CFP closes~~
-* ~~June 29 - Speakers selected and notified~~
-* ~~June 29 - Registration opens~~
+* April 14 - CFP opens
+* June 5 - CFP closes
+* June 29 - Speakers selected and notified
+* June 29 - [Registration opens](https://security-onion-conference-2017.eventbrite.com)
 * September 8 - Registration closes (no sales at the door!)
 * September 11-14 - [Security Onion 4-day training in Augusta](https://www.eventbrite.com/e/security-onion-4-day-training-class-augusta-ga-september-2017-registration-31725554989)
 * September 15 - [Security Onion Conference](https://security-onion-conference-2017.eventbrite.com)
 * September 16 - [BSides Augusta](http://bsidesaugusta.org)
+
+#### Registration
+https://security-onion-conference-2017.eventbrite.com
 
 #### Location
 
