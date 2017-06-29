@@ -21,6 +21,7 @@ This year's Security Onion Conference will be held in Augusta, GA on Friday, Sep
 * September 16 - [BSides Augusta](http://bsidesaugusta.org)
 
 #### Schedule
+
 | 8:00 AM | Check-in | Check-in begins (please bring your Eventbrite ticket) |
 | 8:05 AM | Breakfast | Breakfast begins (see menu below) |
 
