@@ -25,7 +25,7 @@ Please note the schedule is subject to change!
 
 | Time | Name | Description |
 | ------- | -------- | ----------------------------------------------------- |
-| 8:00 AM | Check-in / breafast | Check-in begins (please bring your Eventbrite ticket) |
+| 8:00 AM | Check-in / breakfast | Check-in begins (please bring your Eventbrite ticket) |
 | 9:00 AM | Doug Burks | Welcome and Opening Remarks |
 | 9:15 AM | Andrew Hay | How to use Security Onion and DNS to track bad guys |
 | 10:15 AM | Don Murdoch | Building your Sec Ops Use Case |
