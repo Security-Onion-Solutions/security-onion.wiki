@@ -33,7 +33,7 @@ Campus Map: http://bit.ly/29hXd0L
 Parking details will be emailed to registered attendees closer to the conference date.
 
 #### Hotel
-The DoubleTree by Hilton Hotel Augusta is offering a special rate for conference and training attendees for the nights of September 10-16. To book the hotel, click here. Alternatively, you can find the hotel's website via your favorite search engine and use Group Code BSD when booking. The special rate expires August 20.
+The DoubleTree by Hilton Hotel Augusta is offering a special rate for conference and training attendees for the nights of September 10-16. To book the hotel, click [here](http://doubletree.hilton.com/en/dt/groups/personalized/A/AGSDTDT-BSD-20170910/index.jhtml). Alternatively, you can find the hotel's website via your favorite search engine and use Group Code BSD when booking. The special rate expires August 20.
 
 #### Schedule
 Please note the schedule is subject to change!
