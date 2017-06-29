@@ -22,9 +22,9 @@ This year's Security Onion Conference will be held in Augusta, GA on Friday, Sep
 
 #### Location
 
-Augusta University Jaguar Student Activity Center (JSAC) Ballroom
-2500 Walton Way
-Augusta, Georgia
+Augusta University Jaguar Student Activity Center (JSAC) Ballroom  
+2500 Walton Way  
+Augusta, Georgia  
 
 Google Maps: https://goo.gl/maps/bgXusmdxNQt
 
