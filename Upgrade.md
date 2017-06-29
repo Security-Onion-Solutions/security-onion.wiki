@@ -20,6 +20,12 @@ You'll then need to do the following:
 sudo rule-update
 ```
 
+#### Bro
+Bro package upgrades will attempt to migrate your Bro config.  You should double-check your config and see if there is any local customizations that you need to manually re-apply.  Then restart Bro as follows:
+```
+sudo nsm_sensor_ps-restart --only-bro
+```
+
 #### HWE
 If you're running an older 14.04 release, you may need to manually upgrade your [HWE stack](HWE).
 
