@@ -134,7 +134,19 @@ sudo salt "MINION_NAME" test.ping
 # Make sure the necessary packages are installed and updated
 sudo apt-get update && sudo apt-get install securityonion-onionsalt
 
-# Edit /opt/onionsalt/salt/top.sls and add your master as a "backend"
+# Create a starting /opt/onionsalt/pillar/users/init.sls and /opt/onionsalt/salt/top.sls file from the template.
+sudo cp /opt/onionsalt/salt/top.sls.template /opt/onionsalt/salt/top.sls
+sudo cp /opt/onionsalt/pillar/users/init.sls.template /opt/onionsalt/pillar/users/init.sls
+
+# Edit /opt/onionsalt/salt/top.sls and add your master as a "backend".  
+# For example, if your SO master server's hostname is so-master, then replace:
+   # My Onion Backend:
+      'C*':
+         - backend
+with:
+   # My Onion Backend:
+      'so-master':
+         - backend
 
 # Open salt ports in firewall:
 # sudo ufw allow salt
