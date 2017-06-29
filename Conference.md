@@ -1,6 +1,3 @@
-### Location
-Our annual Security Onion Conference is hosted in beautiful Augusta, GA at Augusta University.
-
 ### Who should attend Security Onion Conference?
 Users of Security Onion should definitely attend!  In addition, most talks provide value beyond just Security Onion, so folks generally interested in IDS, NSM, Log Management, Hunting, and Blue Teaming should consider Security Onion Conference as well.
 
@@ -25,6 +22,7 @@ This year's Security Onion Conference will be held in Augusta, GA on Friday, Sep
 https://security-onion-conference-2017.eventbrite.com
 
 #### Location
+Our annual Security Onion Conference is hosted in beautiful Augusta, GA at Augusta University.
 
 Augusta University Jaguar Student Activity Center (JSAC) Ballroom  
 2500 Walton Way  
