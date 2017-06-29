@@ -74,6 +74,8 @@ sudo soup -y
 sudo salt '*' cmd.run 'soup -y'
 ```
 
+Also, please keep in mind that occasionally Ubuntu will release updates that prompt for user input which would cause that last command to hang.  If you experience this, you should be able to ssh to each sensor and run `soup` interactively.  For more information, please see #1108.
+
 #### Modifying Salt config files ####
 If you need to modify the values in /etc/salt/master or /etc/salt/minion, please pay attention to this note at the top of each file:
 ```
