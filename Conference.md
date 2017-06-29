@@ -20,6 +20,21 @@ This year's Security Onion Conference will be held in Augusta, GA on Friday, Sep
 * September 15 - [Security Onion Conference](https://security-onion-conference-2017.eventbrite.com)
 * September 16 - [BSides Augusta](http://bsidesaugusta.org)
 
+#### Location
+
+Augusta University Jaguar Student Activity Center (JSAC) Ballroom
+2500 Walton Way
+Augusta, Georgia
+
+Google Maps: https://goo.gl/maps/bgXusmdxNQt
+
+Campus Map: http://bit.ly/29hXd0L
+
+Parking details will be emailed to registered attendees closer to the conference date.
+
+#### Hotel
+The DoubleTree by Hilton Hotel Augusta is offering a special rate for conference and training attendees for the nights of September 10-16. To book the hotel, click here. Alternatively, you can find the hotel's website via your favorite search engine and use Group Code BSD when booking. The special rate expires August 20.
+
 #### Schedule
 Please note the schedule is subject to change!
 
