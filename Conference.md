@@ -1,5 +1,5 @@
 ### Security Onion Conference 2017
-This year's Security Onion Conference will be held in beautiful Augusta, GA on Friday, September 15, 2017 (please mark your calendar!).  Registration will open in June.
+This year's Security Onion Conference will be held in beautiful Augusta, GA on Friday, September 15, 2017 (please mark your calendar!).
 
 ### Who should attend Security Onion Conference?
 Users of Security Onion should definitely attend!  In addition, most talks provide value beyond just Security Onion, so folks generally interested in IDS, NSM, Log Management, Hunting, and Blue Teaming should consider Security Onion Conference as well.
