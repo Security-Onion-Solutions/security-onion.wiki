@@ -8,7 +8,7 @@ https://twitter.com/search?q=socaugusta
 ### Security Onion Conference 2017
 This year's Security Onion Conference will be held in Augusta, GA on Friday, September 15, 2017 (please mark your calendar!).  Registration will open in June.
 
-#### Dates
+### Dates
 * April 14 - CFP opens
 * June 5 - CFP closes
 * June 29 - Speakers selected and notified
@@ -18,10 +18,10 @@ This year's Security Onion Conference will be held in Augusta, GA on Friday, Sep
 * September 15 - [Security Onion Conference](https://security-onion-conference-2017.eventbrite.com)
 * September 16 - [BSides Augusta](http://bsidesaugusta.org)
 
-#### Registration
+### Registration
 https://security-onion-conference-2017.eventbrite.com
 
-#### Location
+### Location
 Our annual Security Onion Conference is hosted in beautiful Augusta, GA at Augusta University.
 
 Augusta University Jaguar Student Activity Center (JSAC) Ballroom  
@@ -34,10 +34,10 @@ Campus Map: http://bit.ly/29hXd0L
 
 Parking details will be emailed to registered attendees closer to the conference date.
 
-#### Hotel
+### Hotel
 The DoubleTree by Hilton Hotel Augusta is offering a special rate for conference and training attendees for the nights of September 10-16. To book the hotel, click [here](http://doubletree.hilton.com/en/dt/groups/personalized/A/AGSDTDT-BSD-20170910/index.jhtml). Alternatively, you can find the hotel's website via your favorite search engine and use Group Code BSD when booking. The special rate expires August 20.
 
-#### Schedule
+### Schedule
 Please note the schedule is subject to change!
 
 | Time | Name | Description |
@@ -55,7 +55,7 @@ Please note the schedule is subject to change!
 | 3:30 PM - 4:15 PM | Matt Domko | Arming Small Security Programs: Network Baseline Generation and Alerts with Bropy |
 | 4:30 PM - 5:15 PM | Doug Burks | State of the Onion |
 
-#### Light Breakfast - Chick-fil-A
+### Light Breakfast - Chick-fil-A
 - Chicken Biscuit
 - Sausage Biscuit
 - Buttered Biscuit
@@ -63,7 +63,7 @@ Please note the schedule is subject to change!
 - Lemonade
 - Orange Juice
 
-#### Lunch Menu - Shane's Rib Shack
+### Lunch Menu - Shane's Rib Shack
 - Chopped Pork and Chopped Chicken
 - Baked Beans
 - Green Beans
