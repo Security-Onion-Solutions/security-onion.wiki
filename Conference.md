@@ -38,6 +38,23 @@ Please note the schedule is subject to change!
 | 3:30 PM | Matt Domko | Arming Small Security Programs: Network Baseline Generation and Alerts with Bropy |
 | 4:30 PM | Doug Burks | State of the Onion |
 
+#### Light Breakfast
+Chick-fil-A
+Chicken Biscuit
+Sausage Biscuit
+Buttered Biscuit
+Fruit
+Lemonade
+Orange Juice
+
+#### Lunch Menu
+Shane's Rib Shack
+Chopped Pork and Chopped Chicken
+Baked Beans
+Green Beans
+Peach Cobbler or Banana Pudding
+Sweet/Unsweet Tea
+
 ### Security Onion Conference 2016
 
 [Pictures](http://blog.securityonion.net/2016/09/pictures-from-security-onion-conference.html)
