@@ -1,3 +1,5 @@
+![Security Onion Conference](https://1.bp.blogspot.com/-ghqW4AR19uo/V9f2btf54QI/AAAAAAAADPI/10CCFkJ-pB0HplPauR7QnBEOpAKTogrxQCLcB/s640/Canon%2BEOS%2B6D%2B0862%2B09-09.jpg)
+
 ### Security Onion Conference 2017
 This year's Security Onion Conference will be held in beautiful Augusta, GA on Friday, September 15, 2017 (please mark your calendar!).
 
