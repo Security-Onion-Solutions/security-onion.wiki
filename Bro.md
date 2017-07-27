@@ -81,7 +81,7 @@ We compile Bro with [PF_RING](https://github.com/Security-Onion-Solutions/securi
 Below is an example how to do so:
 
 - Create a new directory under `/opt/bro/share/bro/policy/`.   
-`sudo mdkdir /opt/bro/share/bro/policy/custom-scripts`   
+`sudo mkdir /opt/bro/share/bro/policy/custom-scripts`   
 - Add your custom script(s) and `__load__.bro` to this directory.  
 - Modify `__load__.bro` to reference the scripts in the `custom-scripts` directory:
       
