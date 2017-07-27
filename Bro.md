@@ -76,8 +76,51 @@ We compile Bro with [PF_RING](https://github.com/Security-Onion-Solutions/securi
 #### Custom Scripts
 `/opt/bro/share/bro/site/local.bro`
 
-* You can add custom scripts in `/opt/bro/share/bro/site/local.bro`. 
-To check and see if the Bro script has fired a Notice, go to ELSA, click Notice, and then click "Top Notice Types".
+* You can add custom scripts in `/opt/bro/share/bro/policy/` and then reference the scripts in `/opt/bro/share/bro/site/local.bro`.
+
+Below is an example how to do so:
+
+- Create a new directory under `/opt/bro/share/bro/policy/`.   
+`sudo mdkdir /opt/bro/share/bro/policy/custom-scripts`   
+- Add your custom script(s) and `__load__.bro` to this directory.  
+- Modify `__load__.bro` to reference the scripts in the `custom-scripts` directory:
+      
+    `@load ./script1.bro`      
+    `@load ./script2.bro`   
+      
+- Edit `/opt/bro/share/bro/site/local.bro` so that it will load the new scripts in `/opt/bro/share/bro/policy/custom-scripts`, by adding `@load custom-scripts` at the bottom of the file and saving the file.   
+- Restart Bro.   
+`sudo nsm_sensor_ps-restart --only-bro`   
+- Check `/nsm/bro/logs/current/loaded_scripts.log` to see if your custom script(s) has/have been loaded.     
+- Check `/nsm/bro/logs/current/reporter.log` for clues if your custom script(s) is/are not working as desired.   
+
+To check and see if a Bro script has fired a Notice, go to ELSA, click Notice, and then click "Top Notice Types".  Alternatively, check for entries in `/nsm/bro/logs/*/notice.log`.
+
+**PLEASE NOTE**: In a distributed deployment, all custom scripts created under `/opt/bro/share/bro/policy/` on a master server will be replicated to sensors via Salt, however, they will not be enabled, as `/opt/bro/share/bro/site/local.bro` is not replicated.  Therefore, you will either need to manually add a reference to the scripts in `/opt/bro/share/bro/site/local.bro`, or add additional configuration in `/opt/onionsalt/salt/sensor/init.sls` for Salt to replicate this information.  
+
+- Make a symlink to `local.bro`:   
+
+`sudo ln -s /opt/bro/share/bro/site/local.bro /opt/onionsalt/salt/sensor/bro/local.bro`
+
+Then add the following to `/opt/onionsalt/salt/sensor/init.sls`:
+
+    localbro:   
+    file.managed:
+       - name: /opt/bro/share/bro/site/local.bro
+       - source: salt://sensor/bro/local.bro
+
+Then test, using:   
+
+`sudo salt "SENSOR" state.highstate`
+
+You can then have Bro automatically restart upon a detected change in `local.bro` from the master by modifying `init.sls` similar to the following:
+
+    restart-bro
+    cmd.wait:
+      - name: /usr/sbin/nsm_sensor_ps-restart --only-bro
+      - cwd: /
+      - watch:
+        - file: /opt/bro/share/bro/site/local.bro
 
 #### Email
 `/opt/bro/etc/broctl.cfg`
