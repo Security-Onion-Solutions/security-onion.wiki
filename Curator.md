@@ -1,4 +1,4 @@
-We're currently working on integrating Curator into Security Onion with our move to the Elastic stack.
+We're currently working on integrating Curator into Security Onion with our move to the [Elastic](https://github.com/Security-Onion-Solutions/security-onion/wiki/Elastic) stack.
 
 ### Description
 From: https://www.elastic.co/guide/en/elasticsearch/client/curator/5.1/about.html#about
