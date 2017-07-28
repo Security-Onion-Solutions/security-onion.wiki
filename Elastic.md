@@ -3,8 +3,8 @@ We are currently working on integrating [Elasticsearch](Elasticsearch), [Logstas
 In addition, we've added Docker containers for the following:
 
 [Curator](Curator)   
-[ElastAlert](ElastAlert)   
-[DomainStats](DomainStats)   
+[DomainStats](DomainStats)  
+[ElastAlert](ElastAlert)    
 [FreqServer](FreqServer)
 
 For more information, please see:  
