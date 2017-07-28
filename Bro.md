@@ -94,7 +94,7 @@ Below is an example how to do so:
 - Check `/nsm/bro/logs/current/loaded_scripts.log` to see if your custom script(s) has/have been loaded.     
 - Check `/nsm/bro/logs/current/reporter.log` for clues if your custom script(s) is/are not working as desired.   
 
-To check and see if a Bro script has fired a Notice, go to ELSA, click Notice, and then click "Top Notice Types".  Alternatively, check for entries in `/nsm/bro/logs/*/notice.log`.
+To check and see if a Bro script has fired a Notice, go to ELSA, click Notice, and then click "Top Notice Types".  Alternatively, check for entries in `/nsm/bro/logs/current/notice.log`.
 
 **PLEASE NOTE**: In a distributed deployment, all custom scripts created under `/opt/bro/share/bro/policy/` on a master server will be replicated to sensors via Salt, however, they will not be enabled, as `/opt/bro/share/bro/site/local.bro` is not replicated.  Therefore, you will either need to manually add a reference to the scripts in `/opt/bro/share/bro/site/local.bro`, or add additional configuration in `/opt/onionsalt/salt/sensor/init.sls` for Salt to replicate this information.  
 
