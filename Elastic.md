@@ -8,4 +8,4 @@ In addition, we've added Docker containers for the following:
 [FreqServer](FreqServer)
 
 For more information, please see:  
-http://blog.securityonion.net/2017/06/towards-elastic-on-security-onion.html
+http://blog.securityonion.net/2017/07/towards-elastic-on-security-onion.html
