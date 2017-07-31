@@ -18,7 +18,9 @@
   1. Install the securityonion-all metapackage:<br>
 `sudo apt-get -y install securityonion-all syslog-ng-core`
   1. Run the Setup wizard:<br>
-`sudo sosetup`
+`sudo sosetup`   
+(*Keep in mind, you will need to forward X for this to work:   
+https://groups.google.com/d/msg/security-onion/ceamp2XztVI/ECPOjaIqBwAJ)   
   1. Follow the prompts.<br>
   1. Analyze alerts using the Sguil client, or open a browser to <a href='https://localhost'>https://localhost</a> where you can access `Squert` and `ELSA`.<br>
   1. Follow the [upgrade](Upgrade) process.
