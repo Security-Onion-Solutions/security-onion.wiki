@@ -1,3 +1,4 @@
+### Introduction
 Below is the current proposed architecture of Security Onion on the Elastic Stack:
 
 ![elastic_stack_latest](https://user-images.githubusercontent.com/16829864/29040605-aa0f9f60-7b7d-11e7-9b2c-e740c29ba63f.png)
