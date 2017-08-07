@@ -8,12 +8,12 @@ Since work has begun migrating to the Elastic Stack, Security Onion has maintain
 
 ### Core Components
 
-**Logstash** - Parse and format logs.   
-**Elasticsearch** - Ingest and index logs.   
-**Kibana** - Visualize ingested log data.
+**[Logstash](https://github.com/Security-Onion-Solutions/security-onion/wiki/Logstash)** - Parse and format logs.   
+**[Elasticsearch](https://github.com/Security-Onion-Solutions/security-onion/wiki/Elasticsearch)** - Ingest and index logs.   
+**[Kibana](https://github.com/Security-Onion-Solutions/security-onion/wiki/Kibana)** - Visualize ingested log data.
 
 ### Auxilliary Components 
-**Curator** - Manage indices through scheduled maintenance.   
-**Elastalert** - Query Elasticsearch and alert on user-defined anomalous behavior or other interesting bits of information.   
-**FreqServer** -Detect DGAs and find random file names, script names, process names, service names, workstation names, TLS certificate subjects and issuer subjects, etc.    
-**DomainStats** -  Get additional info about a domain by providing additional context, such as creation time, age, reputation, etc.  
+**[Curator](https://github.com/Security-Onion-Solutions/security-onion/wiki/Curator)** - Manage indices through scheduled maintenance.   
+**[ElastAlert](https://github.com/Security-Onion-Solutions/security-onion/wiki/ElastAlert)** - Query Elasticsearch and alert on user-defined anomalous behavior or other interesting bits of information.   
+**[FreqServer](https://github.com/Security-Onion-Solutions/security-onion/wiki/FreqServer)** -Detect DGAs and find random file names, script names, process names, service names, workstation names, TLS certificate subjects and issuer subjects, etc.    
+**[DomainStats](https://github.com/Security-Onion-Solutions/security-onion/wiki/DomainStats)** -  Get additional info about a domain by providing additional context, such as creation time, age, reputation, etc.  
