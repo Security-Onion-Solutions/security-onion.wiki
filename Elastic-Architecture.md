@@ -4,7 +4,7 @@ Below is the current proposed architecture of Security Onion on the Elastic Stac
 
 **PLEASE NOTE**: This is subject to change, and may not reflect the final version of Security Onion on the Elastic Stack.
 
-Since migrating to the Elastic Stack, Security Onion has maintained a consistent approach to adding new components.  These new components consist of Docker images based on CentOS 7:
+Since work has begun migrating to the Elastic Stack, Security Onion has maintained a consistent approach to adding new components.  These new components consist of Docker images based on CentOS 7:
 
 ### Core Components
 
