@@ -15,6 +15,9 @@ http://nsmwiki.org/Sguil_Client
 For login information, please see:  
 https://github.com/Security-Onion-Solutions/security-onion/wiki/Passwords#sguil
 
+For information on ways to connect to Sguil/sguild, please see:   
+https://github.com/Security-Onion-Solutions/security-onion/wiki/ConnectingtoSguil
+
 ### Data Types
 
   * NIDS alerts from Snort/Suricata (if snort_agent is enabled)
