@@ -1,8 +1,26 @@
 #### Introduction ####
-
 This article will show how to connect to the Sguil server to view security alerts in real-time.
 
-#### Connect to Sguild Locally ####
+#### Connecting to Sguild from an Analyst Machine ####
+
+To directly connect to a Sguild server one must possess a working Sguil client.
+Sguil may not be easy or available for install on certain operating systems. Because of this
+I recommend installing SecurityOnion in a virtual machine on your workstation and use that
+to connect to sguild on your production SecurityOnion instance.
+
+For this section I will be using VMware Fusion on OSX.
+
+Install SecurityOnion in a Virtual Machine and configure the network adapter to use NAT mode (easiest)
+by going to your VM's settings. This will work if you have per-IP/host ACL's too since the same IP address will be used.
+
+Now double-click the Sguil desktop icon to launch the Sguil client.
+
+Fill in the IP address or DNS name
+of the SecurityOnion server and apply your credentials.
+
+Then select the sensors to monitor and finally click Start Sguil.
+
+#### Connect to Sguild Locally (not recommended) ####
 
 Double-click the Sguil icon on the desktop of your SecurityOnion server.
 
@@ -36,23 +54,4 @@ sitting at the server's console. Because of this we can use localhost as the Sgu
 Once logged in we will be able to select which sensors we would like to monitor.
 
 Finally, select Start Sguil. Now you can view the alerts in real-time, perform advanced SQL queries,
-and pivot into a number of applications like Wireshark, ELSA, and Network Minor.
-
-#### Directly Connecting to Sguild Remotely ####
-
-To directly connect to a Sguild server one must possess a working Sguil client.
-Sguil may not be easy or available for install on certain operating systems. Because of this
-I recommend installing SecurityOnion in a virtual machine on your workstation and use that
-to connect to sguild on your production SecurityOnion instance.
-
-For this section I will be using VMware Fusion on OSX.
-
-Install SecurityOnion in a Virtual Machine and configure the network adapter to use NAT mode (easiest)
-by going to your VM's settings. This will work if you have per-IP/host ACL's too since the same IP address will be used.
-
-Now double-click the Sguil desktop icon to launch the Sguil client.
-
-Fill in the IP address or DNS name
-of the SecurityOnion server and apply your credentials.
-
-Then select the sensors to monitor and finally click Start Sguil.
+and pivot into a number of applications like Wireshark, ELSA, and NetworkMiner.
