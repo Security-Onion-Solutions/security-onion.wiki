@@ -21,7 +21,7 @@ sudo rule-update
 ```
 
 #### Bro
-Bro package upgrades will attempt to migrate your Bro config.  You should double-check your config and see if there is any local customizations that you need to manually re-apply.  Then restart Bro as follows:
+Bro package upgrades will attempt to migrate your Bro config.  You should double-check your config and see if there are any local customizations that you need to manually re-apply.  Then restart Bro as follows:
 ```
 sudo nsm_sensor_ps-restart --only-bro
 ```
