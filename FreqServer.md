@@ -17,4 +17,4 @@ From https://isc.sans.edu/forums/diary/Continuous+Monitoring+for+Random+Strings/
 For information how to modify configuration for FreqServer, consult the following:   
 https://github.com/SMAPPER/docker_freq_server
 
-FreqServer's logs can be found at `/var/log/freq_server/`.
+FreqServer's logs can be found in `/var/log/freq_server/`.
