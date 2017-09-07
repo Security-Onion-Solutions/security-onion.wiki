@@ -17,10 +17,16 @@ From https://github.com/SMAPPER/docker_domain_stats#updating-top-1m-file:
 
 >The docker image does not currently automatically update the top-1m.csv. The below example shows how to download a new top 1 million site list and have a domain_stats container use it. This could be scheduled as a cron job on your host to keep a current Alexa/Cisco Umbrella top-1m.csv in use.
 
-(Slightly modified for Security Onion)
-    wget -q http://s3.amazonaws.com/alexa-static/top-1m.csv.zip; unzip top-1m.csv.zip;      
-    sudo docker cp top-1m.csv so-domainstats:/opt/domain_stats/top-1m.csv      
-    sudo docker restart so-domainstats      
+(Slightly modified for Security Onion)   
+
+    #/etc/cron.d/domainstats   
+    #
+    #crontab entry to grab new Top 1m CSV for DomainStats Docker image   
+    SHELL=/bin/sh
+    PATH=/usr/local/sbin:/usr/localbin:/sbin:/bin/usr/sbin:/usr/bin
+    1 07 * * *   root ( wget -q http://s3.amazonaws.com/alexa-static/top-1m.csv.zip -O /tmp/top-1m.csv.zip && unzip -o 
+    /tmp/top-1m.csv.zip -d /tmp && docker cp /tmp/top-1m.csv so-domainstats:/opt/domain_stats/top-1m.csv && docker restart 
+    so-domainstats && rm -f /tmp/top-1m.csv* ) > /dev/null 2>&1
 
 For information how to modify configuration for DomainStats, consult the following:   
 https://github.com/SMAPPER/docker_domain_stats
