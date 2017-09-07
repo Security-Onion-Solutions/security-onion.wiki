@@ -10,6 +10,6 @@ From: https://www.elastic.co/products/elasticsearch
 
 ### Configuration
 
-Configuration files for Elasticsearch can be found in `/etc/elasticsearch/`.
+* Configuration files for Elasticsearch can be found in `/etc/elasticsearch/`.
 
-Elasticsearch logs can be found at `/var/log/elasticsearch/`.
+* Elasticsearch logs can be found in `/var/log/elasticsearch/`.
