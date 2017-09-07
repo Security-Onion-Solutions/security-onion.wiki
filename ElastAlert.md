@@ -10,7 +10,7 @@ ElastAlert runs as a Docker container within Security Onion, queries ElasticSear
 ### Configuration
 ElastAlert rules are stored in `/etc/elastalert/rules/`.
 
-Security Onion's default ElastAlert rules are configured with an output type of "debug", which simply outputs all matches queries to a log file, found at `/var/log/elastalert/elastalert_stderr.log`.
+Security Onion's default ElastAlert rules are configured with an output type of "debug", which simply outputs all matches queries to a log file, found in `/var/log/elastalert/elastalert_stderr.log`.
 
 To have ElastAlert send alerts to something like Slack, we can simply change the alert type and details for a rule like so:
 
