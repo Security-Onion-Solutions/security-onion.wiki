@@ -14,4 +14,4 @@ From https://github.com/SMAPPER/docker_domain_stats:
 For information how to modify configuration for DomainStats, consult the following:   
 https://github.com/SMAPPER/docker_domain_stats
 
-DomainStats logs can be found at `/var/log/domain_stats/`.
+DomainStats logs can be found in `/var/log/domain_stats/`.
