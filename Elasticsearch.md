@@ -14,4 +14,10 @@ From: https://www.elastic.co/products/elasticsearch
 
 * Other configuration options for Elasticsearch can be found in `/etc/nsm/securityonion.conf`
 
-* Elasticsearch logs can be found in `/var/log/elasticsearch/`./
+* By default, if total available memory is 8GB or greater, `ELASTICSEARCH_HEAP` in `/etc/nsm/securityonion.conf` is configured (during setup) to equal 25% of available memory, but no greater than 31GB.
+
+  See https://www.elastic.co/guide/en/elasticsearch/guide/current/heap-sizing.html#compressed_oops for more details.  
+
+  You may need to adjust the value for `ELASTICSEARCH_HEAP` depending on your system's performance (running `sudo docker restart so-elasticsearch` after).
+
+* Elasticsearch logs can be found in `/var/log/elasticsearch/`.
