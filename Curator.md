@@ -13,7 +13,7 @@ Curator runs as a Docker container within Security Onion, and, by default, is co
 ### Configuration
 The default configuration for Curator can be modified by making changes to the "action" files located in `/etc/curator/action`.
 
-When Curator completes an action, it logs such activity in a log file found at `/var/log/curator/curator.log`. 
+When Curator completes an action, it logs such activity in a log file found in `/var/log/curator/curator.log`. 
 
 Curator runs every minute, and is controlled by cron jobs defined in `/etc/cron.d/`.
 
