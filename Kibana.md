@@ -12,4 +12,6 @@ From https://www.elastic.co/products/kibana :
 
 * Configuration files for Kibana can be found in `/etc/kibana/`.
 
+* Other configuration options for Kibana can be found in `/etc/nsm/securityonion.conf`.
+
 * Kibana logs can be found in `/var/log/kibana/`.
