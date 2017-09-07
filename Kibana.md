@@ -10,6 +10,6 @@ From https://www.elastic.co/products/kibana :
 
 ### Configuration
 
-Configuration files for Kibana can be found in `/etc/kibana/`.
+* Configuration files for Kibana can be found in `/etc/kibana/`.
 
-Kibana logs can be found at `/var/log/kibana/`.
+* Kibana logs can be found in `/var/log/kibana/`.
