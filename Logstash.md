@@ -11,6 +11,8 @@ From https://www.elastic.co/products/logstash :
 
 * Configuration files for Logstash can be found in `/etc/logstash/`.
 
+* Other configuration options for Logstash can be found in `/etc/nsm/securityonion.conf`.
+
 * Configuration files for custom parsing can be placed in `/etc/logstash/conf.d/`.   
 After adding your custom configuration 
 file, restart Logstash and check the log(s) for errors:
