@@ -12,7 +12,7 @@ From: https://www.elastic.co/products/elasticsearch
 
 * Configuration files for Elasticsearch can be found in `/etc/elasticsearch/`.
 
-* Other configuration options for Elasticsearch can be found in `/etc/nsm/securityonion.conf`
+* Other configuration options for Elasticsearch can be found in `/etc/nsm/securityonion.conf`.
 
 * By default, if total available memory is 8GB or greater, `ELASTICSEARCH_HEAP` in `/etc/nsm/securityonion.conf` is configured (during setup) to equal 25% of available memory, but no greater than 31GB.
 
