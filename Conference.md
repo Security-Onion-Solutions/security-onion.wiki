@@ -47,16 +47,16 @@ Please note the schedule is subject to change!
 | ------- | -------- | ----------------------------------------------------- |
 | 8:00 AM - 9:00 AM | Check-in / breakfast | Check-in begins (please bring your Eventbrite ticket) |
 | 9:00 AM - 9:15 AM | [Doug Burks](https://twitter.com/dougburks) | Welcome and Opening Remarks |
-| 9:15 AM - 10:00 AM | [Andrew Hay](https://twitter.com/andrewsmhay) | How to use Security Onion and DNS to track bad guys |
+| 9:15 AM - 10:00 AM | [Matt Domko](https://twitter.com/hashtagcyber) | Arming Small Security Programs: Network Baseline Generation and Alerts with Bropy |
 | 10:10 AM - 10:55 AM | [Don Murdoch](https://www.linkedin.com/in/don-murdoch-gse-cyberguardian-cissp-30b1007) | Building your Sec Ops Use Case |
 | 10:55 AM - 11:15 AM | Break | Morning Break |
 | 11:15 AM - 12:00 PM | [Chris Sanders](https://twitter.com/chrissanders88) | Pivoting Effectively to Catch More Bad Guys |
 | 12:00 PM - 1:00 PM | Lunch | Lunch provided (see menu below) |
 | 1:00 PM - 1:45 PM | [Rob Gresham](https://twitter.com/socologize) | Orchestrating into SO-OODA |
-| 1:55 PM - 2:40 PM | [Brian Kellogg](https://twitter.com/the_flakes) | Embracing Ambiguity: A Journey from ignorance to unknowing |
-| 2:40 PM - 3:00 PM | Break | Afternoon Break |
-| 3:00 PM - 3:45 PM | [Matt Domko](https://twitter.com/hashtagcyber) | Arming Small Security Programs: Network Baseline Generation and Alerts with Bropy |
-| 3:55 PM - 4:40 PM | [Doug Burks](https://twitter.com/dougburks) | State of the Onion |
+| 1:55 PM - 2:40 PM | [Joel Esler](https://twitter.com/joelesler) | Snort:History and Vision |
+| 2:40 PM - 2:55 PM | Raffle drawings | Prize giveaways |
+| 2:55 PM - 3:10 PM | Break | Afternoon Break |
+| 3:10 PM - 4:00 PM | [Doug Burks](https://twitter.com/dougburks) | State of the Onion |
 
 ### Light Breakfast - Chick-fil-A
 - Chicken Biscuit
