@@ -53,7 +53,7 @@ Please note the schedule is subject to change!
 | 11:15 AM - 12:00 PM | [Chris Sanders](https://twitter.com/chrissanders88) | Pivoting Effectively to Catch More Bad Guys |
 | 12:00 PM - 1:00 PM | Lunch | Lunch provided (see menu below) |
 | 1:00 PM - 1:45 PM | [Rob Gresham](https://twitter.com/socologize) | Orchestrating into SO-OODA |
-| 1:55 PM - 2:40 PM | [Joel Esler](https://twitter.com/joelesler) | Snort:History and Vision |
+| 1:55 PM - 2:40 PM | [Joel Esler](https://twitter.com/joelesler) | Snort: History and Vision |
 | 2:40 PM - 2:55 PM | Raffle drawings | Prize giveaways |
 | 2:55 PM - 3:10 PM | Break | Afternoon Break |
 | 3:10 PM - 4:00 PM | [Doug Burks](https://twitter.com/dougburks) | State of the Onion |
