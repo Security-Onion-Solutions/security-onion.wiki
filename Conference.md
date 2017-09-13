@@ -35,7 +35,7 @@ Google Maps: https://goo.gl/maps/bgXusmdxNQt
 
 Campus Map: http://bit.ly/29hXd0L
 
-Parking details will be emailed to registered attendees closer to the conference date.
+Parking details was emailed to registered attendees on September 12.  Look for an email with subject "Map and Parking Pass for Security Onion Conference (SOC) 2017".
 
 ### Hotel
 The [DoubleTree by Hilton Hotel Augusta](http://doubletree.hilton.com/en/dt/groups/personalized/A/AGSDTDT-BSD-20170910/index.jhtml) is offering a special rate for conference and training attendees for the nights of September 10-16. To book the hotel, click [here](http://doubletree.hilton.com/en/dt/groups/personalized/A/AGSDTDT-BSD-20170910/index.jhtml). Alternatively, you can find the hotel's website via your favorite search engine and use Group Code BSD when booking. The special rate expires August 20.
