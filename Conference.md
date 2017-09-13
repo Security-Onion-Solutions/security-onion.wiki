@@ -50,10 +50,10 @@ Please note the schedule is subject to change!
 | 9:15 AM - 10:00 AM | [Matt Domko](https://twitter.com/hashtagcyber) | Arming Small Security Programs: Network Baseline Generation and Alerts with Bropy |
 | 10:10 AM - 10:55 AM | [Don Murdoch](https://www.linkedin.com/in/don-murdoch-gse-cyberguardian-cissp-30b1007) | Building your Sec Ops Use Case |
 | 10:55 AM - 11:15 AM | Break | Morning Break |
-| 11:15 AM - 12:00 PM | [Chris Sanders](https://twitter.com/chrissanders88) | Pivoting Effectively to Catch More Bad Guys |
+| 11:15 AM - 12:00 PM | [Joel Esler](https://twitter.com/joelesler) | Snort: History and Vision |
 | 12:00 PM - 1:00 PM | Lunch | Lunch provided (see menu below) |
 | 1:00 PM - 1:45 PM | [Rob Gresham](https://twitter.com/socologize) | Orchestrating into SO-OODA |
-| 1:55 PM - 2:40 PM | [Joel Esler](https://twitter.com/joelesler) | Snort: History and Vision |
+| 1:55 PM - 2:40 PM | [Chris Sanders](https://twitter.com/chrissanders88) | Pivoting Effectively to Catch More Bad Guys |
 | 2:40 PM - 2:55 PM | Raffle drawings | Prize giveaways |
 | 2:55 PM - 3:10 PM | Break | Afternoon Break |
 | 3:10 PM - 4:00 PM | [Doug Burks](https://twitter.com/dougburks) | State of the Onion |
