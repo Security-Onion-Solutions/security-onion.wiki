@@ -11,3 +11,8 @@ You can get an idea what this might look like at a high-level by viewing our [pr
 
 For more information, please see:  
 http://blog.securityonion.net/2017/07/towards-elastic-on-security-onion.html
+
+### Hardware Requirements
+Please note the following MINIMUM requirements for the Elastic stack:
+- 2 CPU cores
+- 8GB RAM
