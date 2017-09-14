@@ -21,7 +21,7 @@ https://twitter.com/search?q=socaugusta
 * September 16 - [BSidesAugusta](http://bsidesaugusta.org)
 
 ### Registration
-To register, please click here:
+Registration closed on September 8:
 https://security-onion-conference-2017.eventbrite.com
 
 ### Location
