@@ -18,23 +18,17 @@ Stay tuned for more information about Security Onion Conference 2018!
 
 [![Security Onion Conference 2017](http://img.youtube.com/vi/1AI28lFjrhU/0.jpg)](https://www.youtube.com/watch?v=1AI28lFjrhU&list=PLljFlTO9rB15jhnSfR6shBEskTgGbta2k&index=1)
 
-Matt Domko - Arming Small Security Programs: Network Baseline Generation and Alerts with Bropy  
-[Video](https://www.youtube.com/watch?v=1AI28lFjrhU&list=PLljFlTO9rB15jhnSfR6shBEskTgGbta2k&index=1)
+[Matt Domko - Arming Small Security Programs: Network Baseline Generation and Alerts with Bropy](https://www.youtube.com/watch?v=1AI28lFjrhU&list=PLljFlTO9rB15jhnSfR6shBEskTgGbta2k&index=1)
 
-Don Murdoch - Building your Sec Ops Use Case
-[Video](https://www.youtube.com/watch?v=4ESQ0GfPHYY&index=3&list=PLljFlTO9rB15jhnSfR6shBEskTgGbta2k)
+[Don Murdoch - Building your Sec Ops Use Case](https://www.youtube.com/watch?v=4ESQ0GfPHYY&index=3&list=PLljFlTO9rB15jhnSfR6shBEskTgGbta2k)
 
-Joel Esler - Snort: History and Vision
-[Video](https://www.youtube.com/watch?v=3gS7MKO-cFE&index=4&list=PLljFlTO9rB15jhnSfR6shBEskTgGbta2k)
+[Joel Esler - Snort: History and Vision](https://www.youtube.com/watch?v=3gS7MKO-cFE&index=4&list=PLljFlTO9rB15jhnSfR6shBEskTgGbta2k)
 
-Rob Gresham - Orchestrating into SO-OODA  
-[Video](https://www.youtube.com/watch?v=w3WRuTW865Q&list=PLljFlTO9rB15jhnSfR6shBEskTgGbta2k&index=5)
+[Rob Gresham - Orchestrating into SO-OODA](https://www.youtube.com/watch?v=w3WRuTW865Q&list=PLljFlTO9rB15jhnSfR6shBEskTgGbta2k&index=5)
 
-Chris Sanders - Pivoting Effectively to Catch More Bad Guys  
-[Video](https://www.youtube.com/watch?v=_QVhMPGtIeU&index=6&list=PLljFlTO9rB15jhnSfR6shBEskTgGbta2k)
+[Chris Sanders - Pivoting Effectively to Catch More Bad Guys](https://www.youtube.com/watch?v=_QVhMPGtIeU&index=6&list=PLljFlTO9rB15jhnSfR6shBEskTgGbta2k)
 
-Doug Burks - State of the Onion  
-[Video](https://www.youtube.com/watch?v=N1jmk7L4jj0&index=7&list=PLljFlTO9rB15jhnSfR6shBEskTgGbta2k)
+[Doug Burks - State of the Onion](https://www.youtube.com/watch?v=N1jmk7L4jj0&index=7&list=PLljFlTO9rB15jhnSfR6shBEskTgGbta2k)
 
 ### Security Onion Conference 2016
 
