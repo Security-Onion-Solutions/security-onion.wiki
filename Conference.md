@@ -18,7 +18,7 @@ Stay tuned for more information about Security Onion Conference 2018!
 
 [![Security Onion Conference 2017](http://img.youtube.com/vi/1AI28lFjrhU/0.jpg)](https://www.youtube.com/watch?v=1AI28lFjrhU&list=PLljFlTO9rB15jhnSfR6shBEskTgGbta2k&index=1)
 
-[Matt Domko - Arming Small Security Programs: Network Baseline Generation and Alerts with Bropy](https://www.youtube.com/watch?v=1AI28lFjrhU&list=PLljFlTO9rB15jhnSfR6shBEskTgGbta2k&index=1)
+[Matt Domko - Arming Small Security Programs: Network Baseline Generation and Alerts with Bropy](https://www.youtube.com/watch?v=LzFNOuaYc0g&index=2&list=PLljFlTO9rB15jhnSfR6shBEskTgGbta2k)
 
 [Don Murdoch - Building your Sec Ops Use Case](https://www.youtube.com/watch?v=4ESQ0GfPHYY&index=3&list=PLljFlTO9rB15jhnSfR6shBEskTgGbta2k)
 
