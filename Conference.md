@@ -1,7 +1,4 @@
-![Security Onion Conference](https://1.bp.blogspot.com/-ghqW4AR19uo/V9f2btf54QI/AAAAAAAADPI/10CCFkJ-pB0HplPauR7QnBEOpAKTogrxQCLcB/s640/Canon%2BEOS%2B6D%2B0862%2B09-09.jpg)
-
-### Security Onion Conference 2017
-This year's Security Onion Conference will be held in beautiful Augusta, GA on Friday, September 15, 2017.
+![Security Onion Conference](https://1.bp.blogspot.com/-BXR1NcrEzCA/Wb_M7OCBgKI/AAAAAAAAD2I/buNiX5QFjK4KekX_Y4-uUGrluDagBAZpgCLcBGAs/s1600/i-Rs2Gqkw-X3.jpg)
 
 ### Who should attend Security Onion Conference?
 Users of Security Onion should definitely attend!  In addition, most talks provide value beyond just Security Onion, so folks generally interested in IDS, NSM, Log Management, Hunting, and Blue Teaming should consider Security Onion Conference as well.
@@ -10,68 +7,34 @@ Users of Security Onion should definitely attend!  In addition, most talks provi
 The Twitter hashtag is #socAugusta:  
 https://twitter.com/search?q=socaugusta
 
-### Dates
-* April 14 - CFP opens
-* June 5 - CFP closes
-* June 29 - Speakers selected and notified
-* June 29 - [Registration opens](https://security-onion-conference-2017.eventbrite.com)
-* September 8 - Registration closes (no sales at the door!)
-* September 11-14 - [Security Onion 4-day training in Augusta](https://www.eventbrite.com/e/security-onion-4-day-training-class-augusta-ga-september-2017-registration-31725554989)
-* September 15 - [Security Onion Conference](https://security-onion-conference-2017.eventbrite.com)
-* September 16 - [BSidesAugusta](http://bsidesaugusta.org)
+### Security Onion Conference 2018
+Stay tuned for more information about Security Onion Conference 2018!
 
-### Registration
-Registration closed on September 8:
-https://security-onion-conference-2017.eventbrite.com
+### Security Onion Conference 2017
 
-### Location
-Our annual Security Onion Conference is hosted in beautiful Augusta, GA at Augusta University.
+[Pictures](http://blog.securityonion.net/2017/09/pictures-from-security-onion-conference.html)
 
-Augusta University Jaguar Student Activity Center (JSAC) Ballroom  
-2500 Walton Way  
-Augusta, Georgia  
+[Security Onion Conference 2017 Video Playlist](https://www.youtube.com/watch?v=1AI28lFjrhU&list=PLljFlTO9rB15jhnSfR6shBEskTgGbta2k&index=1)
 
-Google Maps: https://goo.gl/maps/bgXusmdxNQt
+[![Security Onion Conference 2017](http://img.youtube.com/vi/1AI28lFjrhU/0.jpg)](https://www.youtube.com/watch?v=1AI28lFjrhU&list=PLljFlTO9rB15jhnSfR6shBEskTgGbta2k&index=1)
 
-Campus Map: http://bit.ly/29hXd0L
+Matt Domko - Arming Small Security Programs: Network Baseline Generation and Alerts with Bropy  
+[Video](https://www.youtube.com/watch?v=1AI28lFjrhU&list=PLljFlTO9rB15jhnSfR6shBEskTgGbta2k&index=1)
 
-Parking details were emailed to registered attendees on September 12.  Look for an email with subject "Map and Parking Pass for Security Onion Conference (SOC) 2017".
+Don Murdoch - Building your Sec Ops Use Case
+[Video](https://www.youtube.com/watch?v=4ESQ0GfPHYY&index=3&list=PLljFlTO9rB15jhnSfR6shBEskTgGbta2k)
 
-### Hotel
-The [DoubleTree by Hilton Hotel Augusta](http://doubletree.hilton.com/en/dt/groups/personalized/A/AGSDTDT-BSD-20170910/index.jhtml) is offering a special rate for conference and training attendees for the nights of September 10-16. To book the hotel, click [here](http://doubletree.hilton.com/en/dt/groups/personalized/A/AGSDTDT-BSD-20170910/index.jhtml). Alternatively, you can find the hotel's website via your favorite search engine and use Group Code BSD when booking. The special rate expires August 20.
+Joel Esler - Snort: History and Vision
+[Video](https://www.youtube.com/watch?v=3gS7MKO-cFE&index=4&list=PLljFlTO9rB15jhnSfR6shBEskTgGbta2k)
 
-### Schedule
-Please note the schedule is subject to change!
+Rob Gresham - Orchestrating into SO-OODA  
+[Video](https://www.youtube.com/watch?v=w3WRuTW865Q&list=PLljFlTO9rB15jhnSfR6shBEskTgGbta2k&index=5)
 
-| Time | Name | Description |
-| ------- | -------- | ----------------------------------------------------- |
-| 8:00 AM - 9:00 AM | Check-in / breakfast | Check-in begins (please bring your Eventbrite ticket) |
-| 9:00 AM - 9:15 AM | [Doug Burks](https://twitter.com/dougburks) | Welcome and Opening Remarks |
-| 9:15 AM - 10:00 AM | [Matt Domko](https://twitter.com/hashtagcyber) | Arming Small Security Programs: Network Baseline Generation and Alerts with Bropy |
-| 10:10 AM - 10:55 AM | [Don Murdoch](https://www.linkedin.com/in/don-murdoch-gse-cyberguardian-cissp-30b1007) | Building your Sec Ops Use Case |
-| 10:55 AM - 11:15 AM | Break | Morning Break |
-| 11:15 AM - 12:00 PM | [Joel Esler](https://twitter.com/joelesler) | Snort: History and Vision |
-| 12:00 PM - 1:00 PM | Lunch | Lunch provided (see menu below) |
-| 1:00 PM - 1:45 PM | [Rob Gresham](https://twitter.com/socologize) | Orchestrating into SO-OODA |
-| 1:55 PM - 2:40 PM | [Chris Sanders](https://twitter.com/chrissanders88) | Pivoting Effectively to Catch More Bad Guys |
-| 2:40 PM - 2:55 PM | Raffle drawings | Prize giveaways |
-| 2:55 PM - 3:10 PM | Break | Afternoon Break |
-| 3:10 PM - 4:00 PM | [Doug Burks](https://twitter.com/dougburks) | State of the Onion |
+Chris Sanders - Pivoting Effectively to Catch More Bad Guys  
+[Video](https://www.youtube.com/watch?v=_QVhMPGtIeU&index=6&list=PLljFlTO9rB15jhnSfR6shBEskTgGbta2k)
 
-### Light Breakfast - Chick-fil-A
-- Chicken Biscuit
-- Sausage Biscuit
-- Buttered Biscuit
-- Fruit
-- Lemonade
-- Orange Juice
-
-### Lunch Menu - Shane's Rib Shack
-- Chopped Pork and Chopped Chicken
-- Baked Beans
-- Green Beans
-- Peach Cobbler or Banana Pudding
-- Sweet/Unsweet Tea
+Doug Burks - State of the Onion  
+[Video](https://www.youtube.com/watch?v=N1jmk7L4jj0&index=7&list=PLljFlTO9rB15jhnSfR6shBEskTgGbta2k)
 
 ### Security Onion Conference 2016
 
