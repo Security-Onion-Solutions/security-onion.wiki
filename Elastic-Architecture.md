@@ -1,5 +1,7 @@
-### Introduction
+## Introduction
 Below is the current proposed architecture of Security Onion on the Elastic Stack:
+
+### High-Level Architecture Diagram
 
 ![elastic_stack_latest](https://user-images.githubusercontent.com/16829864/29040605-aa0f9f60-7b7d-11e7-9b2c-e740c29ba63f.png)
 
@@ -18,3 +20,7 @@ Since work has begun migrating to the Elastic Stack, Security Onion has maintain
 **[ElastAlert](https://github.com/Security-Onion-Solutions/security-onion/wiki/ElastAlert)** - Query Elasticsearch and alert on user-defined anomalous behavior or other interesting bits of information.   
 **[FreqServer](https://github.com/Security-Onion-Solutions/security-onion/wiki/FreqServer)** -Detect DGAs and find random file names, script names, process names, service names, workstation names, TLS certificate subjects and issuer subjects, etc.    
 **[DomainStats](https://github.com/Security-Onion-Solutions/security-onion/wiki/DomainStats)** -  Get additional info about a domain by providing additional context, such as creation time, age, reputation, etc.  
+
+### Detailed Data Flow Diagram
+
+![so-flow-elastic-latest_9_19_17](https://user-images.githubusercontent.com/16829864/30616042-e44326b8-9d5e-11e7-895b-2aa664ddef10.png)
