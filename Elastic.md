@@ -10,7 +10,7 @@ In addition, we've added Docker containers for the following:
 You can get an idea what this might look like at a high-level by viewing our [proposed architecture diagram](https://github.com/Security-Onion-Solutions/security-onion/wiki/Elastic-Architecture).   
 
 For more information, please see:  
-http://blog.securityonion.net/2017/07/towards-elastic-on-security-onion.html
+http://blog.securityonion.net/2017/09/elastic-stack-alpha-release-and.html
 
 ### Hardware Requirements
 Please note the following MINIMUM requirements for the Elastic stack:
