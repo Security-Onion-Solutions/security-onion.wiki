@@ -44,3 +44,6 @@ PUT _cluster/settings
 ```
 
 You can simply copy/paste the above code (modifying as necessary) into the Console, under "Dev Tools" in Kibana, and click the green triangle.  Alternatively, you could submit it to Elasticsearch via a cURL command.
+
+### Storage
+All of the data Elasticsearch collects is stored under `/nsm/elasticsearch/`.
