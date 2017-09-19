@@ -25,5 +25,6 @@ file, restart Logstash and check the log(s) for errors:
 
   You may need to adjust the value for `LOGSTASH_HEAP` depending on your system's performance (running `sudo docker restart so-logstash` after).
 
+* Logstash `pipeline.workers` can be adjusted in /etc/logstash/logstash.yml.
 
 * Logstash logs can be found in `/var/log/logstash/`.
