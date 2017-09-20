@@ -43,6 +43,7 @@
 
 ## Elastic Stack ##
   * [Elastic Stack](Elastic)
+  * [Elastic Architecture](Elastic-Architecture)
   * [Elasticsearch](Elasticsearch)
   * [Logstash](Logstash)
   * [Kibana](Kibana)
