@@ -4,8 +4,8 @@ Security Onion is designed for x86 and x86-64 architectures.  All of our package
 #### UPS
 Like most IT systems, Security Onion has databases and those databases don't like power outages or other ungraceful shutdowns.  To avoid power outages and having to manually repair databases, please consider a UPS.
 
-Affordable and Effective: <br/>
-http://www.apc.com/shop/us/en/products/APC-Back-UPS-550/P-BE550G
+#### Elastic Stack
+If you're trying the new Elastic Stack Alpha Release, please note that the MINIMUM requirements are 2 CPU cores and 8GB RAM.
 
 #### Standalone Deployments
 In a standalone deployment, you're running the master server components and the sensor components all on one box, so your hardware requirements will reflect that.
