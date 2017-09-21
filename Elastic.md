@@ -1,6 +1,6 @@
 We are currently working on integrating [Elasticsearch](Elasticsearch), [Logstash](Logstash), and [Kibana](Kibana)!
 
-In addition, we've added Docker containers for the following:
+In addition, we've added [Docker](Docker) containers for the following:
 
 [Curator](Curator)   
 [DomainStats](DomainStats)  
