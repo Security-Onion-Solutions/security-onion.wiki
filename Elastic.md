@@ -27,3 +27,15 @@ Our Elastic integration is currently in Alpha and so the usual warnings and disc
 - Do NOT run this on a system that has data that you care about!
 - This should only be run on a TEST box with TEST data!
 - Experimental Setup may result in nausea, vomiting, or a burning sensation.
+
+### Installation
+The easiest way to try the new Elastic integration is using our 14.04.5.3 (or newer) ISO image:
+http://blog.securityonion.net/2017/09/elastic-stack-alpha-release-and.html
+
+Another option is to use an existing installation and then do something like the following:
+```
+sudo soup
+sudo apt install securityonion-elastic
+sudo so-elastic-download
+sudo so-elastic-configure
+```
