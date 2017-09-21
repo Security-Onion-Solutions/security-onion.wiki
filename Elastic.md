@@ -32,7 +32,15 @@ Our Elastic integration is currently in Alpha and so the usual warnings and disc
 The easiest way to try the new Elastic integration is using our 14.04.5.3 (or newer) ISO image:
 http://blog.securityonion.net/2017/09/elastic-stack-alpha-release-and.html
 
-Another option is to use an existing installation and then do something like the following:
+If you want to install using an ISO image other than our 14.04.5.3 (or newer), you can install and then do something like the following:
+```
+sudo soup
+sudo apt install securityonion-elastic
+sudo so-elastic-download
+sudo sosetup
+```
+
+If you want to TEST upgrading an ELSA VM to Elastic, then you can do something like the following:
 ```
 sudo soup
 sudo apt install securityonion-elastic
