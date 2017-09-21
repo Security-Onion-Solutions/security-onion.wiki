@@ -51,6 +51,7 @@
   * [Curator](Curator)
   * [FreqServer](FreqServer)
   * [DomainStats](DomainStats)
+  * [Docker](Docker)
 
 ## Customizing for your network ##
   * [Network Configuration](NetworkConfiguration)
