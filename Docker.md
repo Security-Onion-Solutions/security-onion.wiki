@@ -5,6 +5,11 @@ From https://www.docker.com/what-docker:
 > Docker is the world’s leading software container platform. Developers use Docker to eliminate “works on my machine” problems when collaborating on code with co-workers. Operators use Docker to run and manage apps side-by-side in isolated containers to get better compute density. Enterprises use Docker to build agile software delivery pipelines to ship new features faster, more securely and with confidence for both Linux, Windows Server, and Linux-on-mainframe apps.
 
 ### Images
+To maintain a high level of stability, reliability, and support, our Elastic Docker images are based on the Docker images provided by Elastic.co.  Their Docker images are built on CentOS 7: https://www.elastic.co/blog/docker-base-centos7
+
+To leverage a common core OS layer, all of our Docker images are then built on CentOS 7.
+
+### Download
 Our Docker images are stored on Docker Hub:
 https://hub.docker.com/u/securityonionsolutions/
 
