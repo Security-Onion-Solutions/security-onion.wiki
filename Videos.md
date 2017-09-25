@@ -1,6 +1,11 @@
 # Youtube Channel
 [Security Onion Youtube Channel](https://www.youtube.com/channel/UCNBFTyYCdjT5hnm7uW25vGQ/featured)
 
+# Security Onion Conference 2017
+[Security Onion Conference 2017 Video Playlist](https://www.youtube.com/watch?v=1AI28lFjrhU&list=PLljFlTO9rB15jhnSfR6shBEskTgGbta2k&index=1)
+
+[![Security Onion Conference 2017](http://img.youtube.com/vi/1AI28lFjrhU/0.jpg)](https://www.youtube.com/watch?v=1AI28lFjrhU&list=PLljFlTO9rB15jhnSfR6shBEskTgGbta2k&index=1)
+
 # Security Onion Conference 2016
 [Security Onion Conference 2016 Playlist](https://www.youtube.com/watch?v=ViR405l-ggg&list=PLljFlTO9rB15Tve-LhV5k_5_0HH37eALe)
 
