@@ -46,8 +46,18 @@ If this is a fresh installation where you haven't run Setup yet, then you can in
 sudo sosetup
 ```
 
-### More Information
-For more information, please see:  
+### Blog Posts
+Alpha Release:<br>
 http://blog.securityonion.net/2017/09/elastic-stack-alpha-release-and.html
 
+Technology Preview 3:<br>
+http://blog.securityonion.net/2017/07/towards-elastic-on-security-onion.html
+
+Technology Preview 2:<br>
+http://blog.securityonion.net/2017/06/towards-elastic-on-security-onion.html
+
+Technology Preview 1:<br>
+http://blog.securityonion.net/2017/03/towards-elk-on-security-onion.html
+
+### Videos
 [Doug Burks - State of the Onion](https://www.youtube.com/watch?v=N1jmk7L4jj0&index=7&list=PLljFlTO9rB15jhnSfR6shBEskTgGbta2k)
