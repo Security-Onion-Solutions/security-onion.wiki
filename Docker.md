@@ -22,11 +22,12 @@ From the host, type:
 
 This should provide you with a value with which you can grep the host `net` class `ifindex(es)`:
 
-`grep 25 /sys/class/net/veth*/ifindex`
+**Example:**
+`grep 25 /sys/class/net/veth*/ifindex | cut -d'/' -f5`
 
 You should then receive some output similar to the following:
 
-`/sys/class/net/vethc5ff027/ifindex:25`
+`vethc5ff027`
 
 where **`vethc5ff027`** is the external interface of the `so-elasticsearch` container.
 
