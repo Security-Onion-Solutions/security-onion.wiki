@@ -10,7 +10,7 @@ To maintain a high level of stability, reliability, and support, our Elastic Doc
 To leverage a common core OS layer, all of our Docker images are then built on CentOS 7.
 
 ### Networking
-Our Docker containers all belong to a common Docker bridge network, called `so-elastic-net`.  Each container is also aliased, so that communication can occur between the different docker containers using said alias.
+Our Docker containers all belong to a common Docker bridge network, called `so-elastic-net`.  Each container is also aliased, so that communication can occur between the different docker containers using said alias.  For example, communication to the `so-elasticsearch` container would occur through an alias of `elasticsearch`.
 
 You may come across interfaces in `ifconfig` with the format `veth*`.  These are the external interfaces for each of the Docker containers.  These interfaces correspond to internal Docker container interfaces (within the Docker container itself). 
 
@@ -22,11 +22,13 @@ From the host, type:
 
 This should provide you with a value with which you can grep the host `net` class `ifindex(es)`:
 
-grep 25 /sys/class/net/veth*/ifindex
+`grep 25 /sys/class/net/veth*/ifindex`
 
-You should then getting some output similar to the following:
+You should then receive some output similar to the following:
 
+`/sys/class/net/vethc5ff027/ifindex:25`
 
+where `**vethc5ff027**` is the external interface of the `so-elasticsearch` container.
 
 
 ### Download
