@@ -9,6 +9,26 @@ To maintain a high level of stability, reliability, and support, our Elastic Doc
 
 To leverage a common core OS layer, all of our Docker images are then built on CentOS 7.
 
+### Networking
+Our Docker containers all belong to a common Docker bridge network, called `so-elastic-net`.  Each container is also aliased, so that communication can occur between the different docker containers using said alias.
+
+You may come across interfaces in `ifconfig` with the format `veth*`.  These are the external interfaces for each of the Docker containers.  These interfaces correspond to internal Docker container interfaces (within the Docker container itself). 
+
+To identify which external interface belongs to which container, we can do something like the following:
+
+From the host, type:
+
+`sudo docker exec -it so-elasticsearch 'cat /sys/class/net/eth0/iflink'`
+
+This should provide you with a value with which you can grep the host `net` class `ifindex(es)`:
+
+grep 25 /sys/class/net/veth*/ifindex
+
+You should then getting some output similar to the following:
+
+
+
+
 ### Download
 Our Docker images are stored on Docker Hub:
 https://hub.docker.com/u/securityonionsolutions/
