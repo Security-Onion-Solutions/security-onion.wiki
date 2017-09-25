@@ -28,7 +28,7 @@ You should then receive some output similar to the following:
 
 `/sys/class/net/vethc5ff027/ifindex:25`
 
-where `**vethc5ff027**` is the external interface of the `so-elasticsearch` container.
+where **`vethc5ff027`** is the external interface of the `so-elasticsearch` container.
 
 
 ### Download
