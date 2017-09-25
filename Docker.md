@@ -18,7 +18,7 @@ To identify which external interface belongs to which container, we can do somet
 
 From the host, type:
 
-`sudo docker exec -it so-elasticsearch 'cat /sys/class/net/eth0/iflink'`
+`sudo docker exec so-elasticsearch cat /sys/class/net/eth0/iflink`
 
 This should provide you with a value with which you can grep the host `net` class `ifindex(es)`:
 
