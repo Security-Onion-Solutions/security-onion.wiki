@@ -1,13 +1,15 @@
-We are currently working on integrating [Elasticsearch](Elasticsearch), [Logstash](Logstash), and [Kibana](Kibana)!
+We are currently working on integrating the Elastic Stack ([Elasticsearch](Elasticsearch), [Logstash](Logstash), and [Kibana](Kibana))!
 
-In addition, we've added [Docker](Docker) containers for the following:
+In addition, we've added the following:
 
 [Curator](Curator)   
 [DomainStats](DomainStats)  
 [ElastAlert](ElastAlert)    
 [FreqServer](FreqServer)
 
-You can get an idea what this might look like at a high-level by viewing our [proposed architecture diagram](https://github.com/Security-Onion-Solutions/security-onion/wiki/Elastic-Architecture).   
+Each component has its own [Docker](Docker) image.
+
+You can get an idea what this whole integration might look like at a high-level by viewing our [proposed architecture diagram](https://github.com/Security-Onion-Solutions/security-onion/wiki/Elastic-Architecture).   
 
 ### Blog Posts
 Alpha Release:<br>
