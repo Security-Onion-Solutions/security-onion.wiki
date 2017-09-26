@@ -84,6 +84,7 @@
   * [Connecting to Sguild](ConnectingtoSguil)
   * [Pcaps for Testing](Pcaps)
   * [Installing NtopNG](DeployingNtopng)
+  * [Installing RITA](RITA)
   * [Removing a Sensor](RemovingASensor)
   * [Airgapped Networks](Airgapped-Networks)
 
