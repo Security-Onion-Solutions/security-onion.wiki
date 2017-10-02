@@ -18,6 +18,7 @@ From: https://www.elastic.co/products/elasticsearch
   You may need to adjust the value for `ELASTICSEARCH_HEAP` depending on your system's performance (running `sudo docker restart so-elasticsearch` after).
 
 * Elasticsearch logs can be found in `/var/log/elasticsearch/`.
+* Logging configuration can be found in `/etc/elasticsearch/log4j2.properties`
 
 ### Distributed
 Security Onion implements distributed deployments using Elasticsearch's [cross cluster search](https://www.elastic.co/guide/en/elasticsearch/reference/current/modules-cross-cluster-search.html).  When you run Setup and choose Sensor, it will create a local Elasticsearch instance and then configure the master server to query that instance (similar to ELSA distributed deployments).  This is done by constructing an autossh tunnel from the sensor to the master server, configuring reverse port forwarding to allow the master server to connect to the local Elasticsearch instance, and updating _cluster/settings on the master server so that it will query the local Elasticsearch instance.
