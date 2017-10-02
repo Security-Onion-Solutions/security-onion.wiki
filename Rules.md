@@ -2,6 +2,9 @@
 Rulesets are chosen during setup and are specified in `/etc/nsm/pulledpork/pulledpork.conf`.   
 If you change the the configuration in `pulledpork.conf`, then you will need to run `rule-update` (if in a server/sensor deployment, run `rule-update` on the master first, then the sensor, or wait for it to be replicated).
 
+_*It is generally not recommended to run Snort Subscriber (Talos) rules with Suricata._   
+_*Conversely, it is also (generally) not recommended to run ET Pro rules with Snort._   
+
 ### Options
 Security Onion offers the following choices for rulesets to be used by Snort/Suricata:
 
