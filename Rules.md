@@ -1,0 +1,44 @@
+### Configuration
+Rulesets are chosen during setup and are specified in `/etc/nsm/pulledpork/pulledpork.conf`.
+
+Security Onion offers the following choices for rulesets to be used by Snort/Suricata:
+
+* **ET Open**
+    * optimized for Suricata
+    * free   
+
+    For more information, see:   
+    https://rules.emergingthreats.net/open/   
+* **ET Pro** (Proofpoint)
+    * optimized for Suricata
+    * rules retrievable as released
+    * license fee per sensor 
+  
+    For more information, see:   
+    https://www.proofpoint.com/us/threat-insight/et-pro-ruleset   
+* **Snort Community**
+    * optimized for Snort
+    * community-contributed rules
+    * free
+   
+    For more information, see:   
+    https://www.snort.org/downloads/#rule-downloads   
+    https://www.snort.org/faq/what-are-community-rules
+
+* **Snort Registered**
+    * optimized for Snort
+    * same rules as Snort Subscriber ruleset, except rules only retrievable after 30 days past release 
+    * free   
+
+    For more information, see:   
+    https://www.snort.org/downloads/#rule-downloads   
+    https://snort.org/documents/registered-vs-subscriber
+
+* **Snort Subscriber** (Talos)
+    * optimized for Snort
+    * rules retrievable as released
+    * license fee per sensor   
+
+    For more information, see:   
+    https://www.snort.org/downloads/#rule-downloads   
+    https://snort.org/documents/registered-vs-subscriber
