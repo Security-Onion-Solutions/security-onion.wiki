@@ -11,6 +11,11 @@ From https://github.com/SMAPPER/docker_domain_stats:
 
 ### Configuration
 
+#### Internet Access
+If internet access is not available during the time of configuration/installation, DomainStats will be disabled.
+You can re-enable DomainStats by setting the value for `DOMAIN_STATS_ENABLED` to `yes` in `/etc/nsm/securityonion.conf`.
+Then run `sudo so-elastic-start` to ensure all containers are started.
+
 ##### Updating Top-1m file
 
 From https://github.com/SMAPPER/docker_domain_stats#updating-top-1m-file:
