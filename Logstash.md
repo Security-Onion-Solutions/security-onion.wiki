@@ -25,4 +25,4 @@ file, restart Logstash and check the log(s) for errors:
 * Logstash `pipeline.workers` can be adjusted in /etc/logstash/logstash.yml.
 
 * Logstash logs can be found in `/var/log/logstash/`.
-* Logging configuration can be found in /etc/logstash/log4j2.properties
+* Logging configuration can be found in `/etc/logstash/log4j2.properties`
