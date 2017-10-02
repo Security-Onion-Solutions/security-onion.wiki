@@ -10,7 +10,7 @@ Security Onion offers the following choices for rulesets to be used by Snort/Sur
 
 * **ET Open**
     * optimized for Suricata
-    * free   
+    * **free**   
 
     For more information, see:   
     https://rules.emergingthreats.net/open/   
@@ -24,7 +24,7 @@ Security Onion offers the following choices for rulesets to be used by Snort/Sur
 * **Snort Community**
     * optimized for Snort
     * community-contributed rules
-    * free
+    * **free**
    
     For more information, see:   
     https://www.snort.org/downloads/#rule-downloads   
@@ -33,7 +33,7 @@ Security Onion offers the following choices for rulesets to be used by Snort/Sur
 * **Snort Registered**
     * optimized for Snort
     * same rules as Snort Subscriber ruleset, except rules only retrievable after 30 days past release 
-    * free   
+    * **free**   
 
     For more information, see:   
     https://www.snort.org/downloads/#rule-downloads   
