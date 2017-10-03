@@ -2,20 +2,19 @@
 Rulesets are chosen during setup and are specified in `/etc/nsm/pulledpork/pulledpork.conf`.   
 If you change the the configuration in `pulledpork.conf`, then you will need to run `rule-update` (if in a server/sensor deployment, run `rule-update` on the master first, then the sensor, or wait for it to be replicated).
 
-_*It is generally not recommended to run Snort Subscriber (Talos) rules with Suricata._   
-_*Conversely, it is also (generally) not recommended to run ET Pro rules with Snort._   
 
 ### Options
 Security Onion offers the following choices for rulesets to be used by Snort/Suricata:
 
 * **ET Open**
-    * optimized for Suricata
+    * optimized for Suricata, but available for Snort as well
     * **free**   
 
     For more information, see:   
-    https://rules.emergingthreats.net/open/   
+    https://rules.emergingthreats.net/open/
+   
 * **ET Pro** (Proofpoint)
-    * optimized for Suricata
+    * optimized for Suricata, but available for Snort as well
     * rules retrievable as released
     * license fee per sensor 
   
@@ -32,6 +31,7 @@ Security Onion offers the following choices for rulesets to be used by Snort/Sur
 
 * **Snort Registered**
     * optimized for Snort
+    * Snort SO (Shared Object) rules will only work with Snort
     * same rules as Snort Subscriber ruleset, except rules only retrievable after 30 days past release 
     * **free**   
 
@@ -41,6 +41,7 @@ Security Onion offers the following choices for rulesets to be used by Snort/Sur
 
 * **Snort Subscriber** (Talos)
     * optimized for Snort
+    * Snort SO (Shared Object) rules will only work with Snort
     * rules retrievable as released
     * license fee per sensor   
 
