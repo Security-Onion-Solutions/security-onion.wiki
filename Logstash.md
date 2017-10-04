@@ -20,7 +20,7 @@ file, restart Logstash and check the log(s) for errors:
 
   See https://www.elastic.co/guide/en/elasticsearch/guide/current/heap-sizing.html#compressed_oops for more details.  
 
-  You may need to adjust the value for `LOGSTASH_HEAP` depending on your system's performance (running `sudo docker restart so-logstash` after).
+  You may need to adjust the value for `LOGSTASH_HEAP` depending on your system's performance (running `sudo so-elastic-restart` after).
 
 * Logstash `pipeline.workers` can be adjusted in /etc/logstash/logstash.yml.
 
