@@ -44,3 +44,18 @@ original_country_code
 respond_country_code   
 sensor_name   
 
+#### dhcp.log
+-------
+ts => timestamp   
+uid   
+id (is not cast as a field -- split into the following)     
+
+* source_ip   
+* source_port   
+* destination_ip   
+* destination_port   
+
+mac   
+assigned_ip   
+lease_time   
+trans_id => transaction_id   
