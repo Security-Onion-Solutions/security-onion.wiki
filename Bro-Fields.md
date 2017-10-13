@@ -69,6 +69,12 @@ trans_id => transaction_id
    
 ts = > timestamp   
 uid   
+id (is not cast as a field -- split into the following)     
+
+* source_ip   
+* source_port   
+* destination_ip   
+* destination_port   
 proto => protocol      
 transaction_id   
 rtt   
@@ -87,3 +93,18 @@ Z => z
 answers   
 TTLS => ttls (removed if not available) 
 rejected      
+
+#### dpd.log
+------
+
+ts => timestamp   
+uid   
+id (is not cast as a field -- split into the following)     
+
+* source_ip   
+* source_port   
+* destination_ip    
+* destination_port   
+proto => protocol   
+analyzer   
+failure_reason   
