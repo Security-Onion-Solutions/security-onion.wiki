@@ -3,8 +3,11 @@ The following lists field names as they are formatted in Bro logs, then processe
 
 The  original field name (from Bro) appears on the left, and if changed, the updated name or formatting of the field (Elasticsearch) will appear on the right.
 
+**(Bro => Elastic)**   
+
 #### conn.log
 -------
+   
 ts => timestamp   
 uid   
 id (is not cast as a field -- split into the following) 
@@ -46,6 +49,7 @@ sensor_name
 
 #### dhcp.log
 -------
+
 ts => timestamp   
 uid   
 id (is not cast as a field -- split into the following)     
@@ -59,3 +63,27 @@ mac
 assigned_ip   
 lease_time   
 trans_id => transaction_id   
+
+#### dns.log
+-----
+   
+ts = > timestamp   
+uid   
+proto => protocol      
+transaction_id   
+rtt   
+query   
+qclass => query_class   
+qclass_name => query_class_name
+qtype => query_type   
+qtype_name => query_type_name   
+rcode   
+rcode_name      
+AA => aa   
+TC => tc   
+RD => rd   
+RA => ra   
+Z => z   
+answers   
+TTLS => ttls (removed if not available) 
+rejected      
