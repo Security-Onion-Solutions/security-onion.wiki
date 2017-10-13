@@ -105,6 +105,34 @@ id (is not cast as a field -- split into the following)
 * source_port   
 * destination_ip    
 * destination_port   
+
 proto => protocol   
 analyzer   
 failure_reason   
+
+#### files.log
+------
+
+ts => timestamp   
+fuid   
+file_ip => tx_hosts   
+rx_hosts => destination_ip   
+conn_uids => connection_uids   
+source   
+depth   
+analyzer   
+mime_type => mimetype   
+filename => file_name   
+duration   
+local_orig   
+is_orig   
+seen_bytes   
+total_bytes   
+missing_bytes   
+overflow_bytes   
+timedout => timed_out   
+parent_fuid   
+md5   
+sha1   
+sha256   
+extracted   
