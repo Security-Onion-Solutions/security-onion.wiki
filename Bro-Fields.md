@@ -1,0 +1,46 @@
+### Introduction
+The following lists field names as they are formatted in Bro logs, then processed by Logstash and ingested into Elasticsearch.
+
+The  original field name (from Bro) appears on the left, and if changed, the updated name or formatting of the field (Elasticsearch) will appear on the right.
+
+#### conn.log
+-------
+ts => timestamp   
+uid   
+id (is not cast as a field -- split into the following) 
+
+* source_ip   
+* source_port   
+* destination_ip   
+* destination_port        
+
+proto => protocol   
+service   
+duration   
+orig_bytes => original_bytes   
+resp_bytes => respond_bytes   
+conn_state => connection_state => connection_state_description   
+
+    Dictionary
+    S0 "Connection attempt seen, no reply"   
+    S1 "Connection established, not terminated"   
+    S2 "Connection established and close attempt by originator seen (but no reply from responder)"   
+    S3 "Connection established and close attempt by responder seen (but no reply from originator)"   
+    SF "Normal SYN/FIN completion"   
+    REJ "Connection attempt rejected"   
+    RSTO "Connection established, originator aborted (sent a RST)"   
+    RSTR "Established, responder aborted"  
+
+local_orig     
+local_resp => local_respond   
+missed_bytes   
+history  
+orig_pkts => riginal_packets   
+orig_ip_bytes => original_ipbytes   
+resp_pkts => respond_packets   
+resp_ip_bytes => respond_ipbytes   
+tunnel_parents   
+original_country_code   
+respond_country_code   
+sensor_name   
+
