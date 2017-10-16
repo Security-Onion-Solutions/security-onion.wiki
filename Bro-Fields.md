@@ -402,6 +402,34 @@ set_requests => set_responses
 display_string   
 up_since  
 
+#### socks.log
+------
+
+timestamp    
+uid   
+id (is not cast as a field -- split into the following)      
+
+* source_ip   
+* source_port   
+* destination_ip    
+* destination_port   
+  
+version   
+user   
+password   
+status => server_status   
+request 
+* => request_host   
+* => request_name   
+
+request_p => request_port   
+
+bound
+* => bound_host   
+* => bound_name   
+
+bound_p => bound_port    
+
 #### software.log
 ------
 
