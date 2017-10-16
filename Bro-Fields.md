@@ -248,3 +248,63 @@ client_cert_fuid => client_certificate_uid
 server_cert_subject => server_certificate_subject      
 server_cert_fuid => server_certificate_fuid     
 
+#### notice.log
+------
+
+ts => timestamp   
+uid   
+id (is not cast as a field -- split into the following)               
+
+* source_ip   
+* source_port   
+* destination_ip    
+* destination_port   
+
+fuid   
+mime => file_mime_type   
+desc => file_description   
+protocol   
+note => note   
+msg => msg   
+sub => sub_msg    
+src => source_ip   
+dst => destination_ip   
+p   
+n   
+peer_descr => peer_description   
+actions => action   
+suppress_for
+dropped
+destination_country_code   
+destination_region    
+destination_city   
+destination_latitude   
+destination_longitude   
+
+#### rdp.log
+------
+
+ts => timestamp   
+uid   
+id (is not cast as a field -- split into the following)    
+
+* source_ip   
+* source_port   
+* destination_ip    
+* destination_port   
+  
+cookie   
+result   
+security_protocol   
+keyboard_layout   
+client_build   
+client_name   
+client_dig_product_id => client_digital_product_id   
+desktop_width   
+desktop_height   
+requested_color_depth   
+cert_type => certificate_type   
+cert_count => certificate_count   
+cert_permanent => certificate_permanent   
+encryption_level   
+encryption_method   
