@@ -75,6 +75,7 @@ id (is not cast as a field -- split into the following)
 * source_port   
 * destination_ip   
 * destination_port   
+
 proto => protocol      
 transaction_id   
 rtt   
