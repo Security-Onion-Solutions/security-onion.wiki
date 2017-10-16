@@ -198,3 +198,53 @@ orig_mime_types
 resp_fuids   
 resp_filenames   
 resp_mime_types   
+
+#### irc.log
+---------
+
+ts => timestamp   
+uid   
+id (is not cast as a field -- split into the following)            
+
+* source_ip   
+* source_port   
+* destination_ip    
+* destination_port   
+
+nick   
+user => irc_username   
+command => irc_command   
+value   
+addl => additional_info   
+dcc_file_name   
+dcc_file_size   
+dcc_mime_type   
+fuid   
+
+#### kerberos.log
+-----
+
+timestamp
+uid
+id (is not cast as a field -- split into the following)            
+
+* source_ip   
+* source_port   
+* destination_ip    
+* destination_port   
+
+request_type
+client
+service
+success => kerberos_success
+error_msg => error_message
+from => email_from
+till   
+cipher   
+forwardable   
+renewable   
+client_cert => client_certificate_subject   
+client_cert_fuid => client_certificate_uid   
+server_cert_subject => server_certificate_subject   
+server_cert_fuid => server_certificate_fuid   
+
