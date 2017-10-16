@@ -308,3 +308,55 @@ cert_count => certificate_count
 cert_permanent => certificate_permanent   
 encryption_level   
 encryption_method   
+
+#### signatures.log
+-----
+ts => timestamp   
+uid   
+id (is not cast as a field -- split into the following)    
+
+* source_ip   
+* source_port   
+* destination_ip    
+* destination_port   
+  
+note    
+sig_id => signature_id    
+event_msg => event_message     
+sub_msg => sub_message     
+sig_count => signature_count      
+host_count   
+
+#### smtp.log
+-----
+
+timestamp   
+uid   
+id (is not cast as a field -- split into the following)      
+
+* source_ip   
+* source_port   
+* destination_ip    
+* destination_port   
+  
+trans_depth   
+helo   
+mailfrom => mail_from   
+rcptto => recipient_to   
+date => mail_date   
+from   
+to   
+cc   
+reply_to   
+msg_id => message_id    
+in_reply_to    
+subject   
+x_originating_ip   
+first_received
+second_received   
+last_reply   
+path   
+useragent => user_agent   
+tls   
+fuids   
+is_webmail   
