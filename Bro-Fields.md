@@ -361,3 +361,40 @@ useragent => user_agent
 tls   
 fuids   
 is_webmail   
+
+#### snmp.log
+------
+
+timestamp   
+uid   
+id (is not cast as a field -- split into the following)      
+
+* source_ip   
+* source_port   
+* destination_ip    
+* destination_port   
+  
+duration   
+version   
+community   
+get_requests   
+get_bulk_requests   
+get_responses   
+set_requests => set_responses   
+display_string   
+up_since  
+
+#### software.log
+------
+
+timestamp   
+host => source_ip   
+host_p => source_port   
+software_type   
+name   
+major => version_major   
+minor => version_minor   
+minor2 => version_minor2   
+minor3 => version_minor3   
+addl => version_additional_info   
+unparsed_version   
