@@ -486,3 +486,45 @@ client_subject
 client_issuer   
 validation_status   
 ja3 (if JA3 enabled)   
+
+#### syslog.log
+------
+
+ts => timestamp    
+uid    
+id (is not cast as a field -- split into the following)         
+
+* source_ip   
+* source_port   
+* destination_ip    
+* destination_port   
+  
+proto => protocol   
+facility   
+severity   
+message   
+
+#### tunnel.log
+------
+
+ts => timestamp   
+uid    
+id (is not cast as a field -- split into the following)         
+
+* source_ip   
+* source_port   
+* destination_ip    
+* destination_port   
+
+tunnel_type   
+action  
+
+#### weird.log
+------
+
+ts => timestamp   
+uid   
+name   
+addl => additional_info   
+notice   
+peer   
