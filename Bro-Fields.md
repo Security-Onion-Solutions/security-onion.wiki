@@ -428,3 +428,61 @@ destination_region
 destination_city   
 destination_latitude   
 destination_longitude   
+
+#### ssl.log
+------
+
+ts => timestamp   
+uid   
+id (is not cast as a field -- split into the following)         
+
+* source_ip   
+* source_port   
+* destination_ip    
+* destination_port   
+  
+version   
+cipher   
+curve   
+server_name   
+resumed   
+last_alert   
+next_protocol   
+established   
+cert_chain_fuids => certificate_chain_fuids   
+client_cert_chain_fuids => client_certificate_chain_fuids   
+subject => certificate_subject  
+
+    CN => "certificate_common_name"
+    C => "certificate_country_code"
+    O => "certificate_organization"
+    OU => "certificate_organization_unit"
+    ST => "certificate_state"
+    SN => "certificate_surname"
+    L => "certificate_locality"
+    GN => "certificate_given_name"
+    pseudonym => "certificate_pseudonym"
+    serialNumber => "certificate_serial_number"
+    title => "certificate_title"
+    initials" => "certificate_initials" 
+
+certificate_issuer   
+
+    CN => "issuer_common_name"
+    C => "issuer_country_code"
+    O => "issuer_organization"
+    OU => "issuer_organization_unit"
+    ST => "issuer_state"
+    SN => "issuer_surname"
+    L => "issuer_locality"
+    DC => "issuer_distinguished_name"
+    GN => "issuer_given_name"
+    pseudonym => "issuer_pseudonym"
+    serialNumber => "issuer_serial_number"
+    title => "issuer_title"
+    initials => "issuer_initials"
+
+client_subject   
+client_issuer   
+validation_status   
+ja3 (if JA3 enabled)   
