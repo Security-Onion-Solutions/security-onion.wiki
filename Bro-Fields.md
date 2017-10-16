@@ -7,7 +7,8 @@ The  original field name (from Bro) appears on the left, and if changed, the upd
 
 #### conn.log
 -------
-   
+`/etc/logstash/conf.d/1100_preprocess_bro_conn.conf`
+
 ts => timestamp   
 uid   
 id (is not cast as a field -- split into the following) 
@@ -49,6 +50,7 @@ sensor_name
 
 #### dhcp.log
 -------
+`/etc/logstash/conf.d/1101_preprocess_bro_dhcp.conf`
 
 ts => timestamp   
 uid   
@@ -66,7 +68,8 @@ trans_id => transaction_id
 
 #### dns.log
 -----
-   
+`/etc/logstash/conf.d/1102_preprocess_bro_dns.conf`
+
 ts = > timestamp   
 uid   
 id (is not cast as a field -- split into the following)     
@@ -97,6 +100,7 @@ rejected
 
 #### dpd.log
 ------
+`/etc/logstash/conf.d/1103_preprocess_bro_dpd.conf`
 
 ts => timestamp   
 uid   
@@ -113,6 +117,7 @@ failure_reason
 
 #### files.log
 ------
+`/etc/logstash/conf.d/1104_preprocess_bro_files.conf`
 
 ts => timestamp   
 fuid   
@@ -140,6 +145,7 @@ extracted
 
 #### ftp.log
 ------
+`/etc/logstash/conf.d/1105_preprocess_bro_ftp.conf`
 
 ts => timestamp   
 uid   
@@ -166,6 +172,7 @@ fuid
 
 #### http.log
 -----
+`/etc/logstash/conf.d/1106_preprocess_bro_http.conf`
 
 ts => timestamp   
 uid   
@@ -202,6 +209,7 @@ resp_mime_types
 
 #### irc.log
 ---------
+`/etc/logstash/conf.d/1107_preprocess_bro_irc.conf`
 
 ts => timestamp   
 uid   
@@ -224,6 +232,7 @@ fuid
 
 #### kerberos.log
 -----
+`/etc/logstash/conf.d/1108_preprocess_bro_kerberos.conf`
 
 timestamp   
 uid   
@@ -251,6 +260,7 @@ server_cert_fuid => server_certificate_fuid
 
 #### mysql.log
 ------
+`/etc/logstash/conf.d/1121_preprocess_bro_mysql.conf`
 
 ts => timestamp   
 uid  
@@ -269,6 +279,7 @@ response
 
 #### notice.log
 ------
+`/etc/logstash/conf.d/1109_preprocess_bro_notice.conf`
 
 ts => timestamp   
 uid   
@@ -302,6 +313,7 @@ destination_longitude
 
 #### rdp.log
 ------
+`/etc/logstash/conf.d/1110_preprocess_bro_rdp.conf`
 
 ts => timestamp   
 uid   
@@ -330,6 +342,8 @@ encryption_method
 
 #### signatures.log
 -----
+`/etc/logstash/conf.d/1111_preprocess_bro_signatures.conf`
+
 ts => timestamp   
 uid   
 id (is not cast as a field -- split into the following)    
@@ -348,6 +362,7 @@ host_count
 
 #### smtp.log
 -----
+`/etc/logstash/conf.d/1112_preprocess_bro_smtp.conf`
 
 ts => timestamp   
 uid   
@@ -382,6 +397,7 @@ is_webmail
 
 #### snmp.log
 ------
+`/etc/logstash/conf.d/1113_preprocess_bro_snmp.conf`
 
 ts => timestamp   
 uid   
@@ -404,6 +420,7 @@ up_since
 
 #### socks.log
 ------
+`/etc/logstash/conf.d/1122_preprocess_bro_socks.conf`
 
 timestamp    
 uid   
@@ -432,6 +449,7 @@ bound_p => bound_port
 
 #### software.log
 ------
+`/etc/logstash/conf.d/1114_preprocess_bro_software.conf`
 
 ts => timestamp   
 host => source_ip   
@@ -447,6 +465,7 @@ unparsed_version
 
 #### ssh.log
 ------
+`/etc/logstash/conf.d/1115_preprocess_bro_ssh.conf`
 
 ts => timestamp
 uid   
@@ -477,6 +496,7 @@ destination_longitude
 
 #### ssl.log
 ------
+`/etc/logstash/conf.d/1116_preprocess_bro_ssl.conf`
 
 ts => timestamp   
 uid   
@@ -535,6 +555,7 @@ ja3 (if JA3 enabled)
 
 #### syslog.log
 ------
+`/etc/logstash/conf.d/1117_preprocess_bro_syslog.conf`
 
 ts => timestamp    
 uid    
@@ -552,6 +573,7 @@ message
 
 #### tunnel.log
 ------
+`/etc/logstash/conf.d/1118_preprocess_bro_tunnel.conf`
 
 ts => timestamp   
 uid    
@@ -567,6 +589,7 @@ action
 
 #### weird.log
 ------
+`/etc/logstash/conf.d/1119_preprocess_bro_weird.conf`
 
 ts => timestamp   
 uid   
