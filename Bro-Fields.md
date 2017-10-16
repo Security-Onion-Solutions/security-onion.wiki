@@ -224,8 +224,8 @@ fuid
 #### kerberos.log
 -----
 
-timestamp
-uid
+timestamp   
+uid   
 id (is not cast as a field -- split into the following)            
 
 * source_ip   
@@ -233,18 +233,18 @@ id (is not cast as a field -- split into the following)
 * destination_ip    
 * destination_port   
 
-request_type
-client
-service
-success => kerberos_success
-error_msg => error_message
-from => email_from
-till   
+request_type   
+client   
+service   
+success => kerberos_success   
+error_msg => error_message   
+from => email_from   
+till    
 cipher   
-forwardable   
-renewable   
-client_cert => client_certificate_subject   
-client_cert_fuid => client_certificate_uid   
-server_cert_subject => server_certificate_subject   
-server_cert_fuid => server_certificate_fuid   
+forwardable      
+renewable      
+client_cert => client_certificate_subject      
+client_cert_fuid => client_certificate_uid      
+server_cert_subject => server_certificate_subject      
+server_cert_fuid => server_certificate_fuid     
 
