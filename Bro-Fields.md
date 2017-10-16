@@ -162,3 +162,39 @@ orig_h => data_channel_source_ip
 resp_h => data_channel_destination_ip   
 resp_h => data_channel_destination_port   
 fuid   
+
+#### http.log
+-----
+
+ts => timestamp   
+uid   
+id (is not cast as a field -- split into the following)         
+
+* source_ip   
+* source_port   
+* destination_ip    
+* destination_port   
+
+trans_depth   
+method   
+host => virtual_host   
+uri   
+referrer   
+version   
+user_agent => useragent   
+request_body_len => request_body_length   
+response_body_len => response_body_length   
+status_code   
+status_message   
+info_code   
+info_msg => info_message   
+tags   
+username => user   
+password   
+proxied   
+orig_fuids   
+orig_filenames   
+orig_mime_types   
+resp_fuids   
+resp_filenames   
+resp_mime_types   
