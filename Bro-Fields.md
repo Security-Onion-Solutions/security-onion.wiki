@@ -331,7 +331,7 @@ host_count
 #### smtp.log
 -----
 
-timestamp   
+ts => timestamp   
 uid   
 id (is not cast as a field -- split into the following)      
 
@@ -365,7 +365,7 @@ is_webmail
 #### snmp.log
 ------
 
-timestamp   
+ts => timestamp   
 uid   
 id (is not cast as a field -- split into the following)      
 
@@ -387,7 +387,7 @@ up_since
 #### software.log
 ------
 
-timestamp   
+ts => timestamp   
 host => source_ip   
 host_p => source_port   
 software_type   
@@ -398,3 +398,33 @@ minor2 => version_minor2
 minor3 => version_minor3   
 addl => version_additional_info   
 unparsed_version   
+
+#### ssh.log
+------
+
+ts => timestamp
+uid   
+id (is not cast as a field -- split into the following)      
+
+* source_ip   
+* source_port   
+* destination_ip    
+* destination_port   
+  
+version   
+auth_success => authentication_success   
+auth_attempts => authentication_attempts   
+direction   
+client   
+server   
+cipher_alg => cipher_algorithm     
+mac_alg => mac_algorithm     
+compression_alg => compression_algorithm   
+kex_alg => kex_algorithm   
+host_key_alg => host_key_algorithm   
+host_key   
+destination_country_code   
+destination_region   
+destination_city   
+destination_latitude   
+destination_longitude   
