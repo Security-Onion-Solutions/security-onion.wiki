@@ -249,6 +249,24 @@ client_cert_fuid => client_certificate_uid
 server_cert_subject => server_certificate_subject      
 server_cert_fuid => server_certificate_fuid     
 
+#### mysql.log
+------
+
+ts => timestamp   
+uid  
+id (is not cast as a field -- split into the following)            
+
+* source_ip   
+* source_port   
+* destination_ip    
+* destination_port   
+
+cmd => mysql_command  
+arg => mysql_argument   
+success => mysql_success   
+rows   
+response   
+
 #### notice.log
 ------
 
