@@ -136,3 +136,29 @@ md5
 sha1   
 sha256   
 extracted   
+
+#### ftp.log
+------
+
+ts => timestamp   
+uid   
+id (is not cast as a field -- split into the following)      
+
+* source_ip   
+* source_port   
+* destination_ip    
+* destination_port   
+
+user => ftp_username   
+password   
+command => ftp_command   
+arg => ftp_argument   
+mime_type => mimetype   
+file_size   
+reply_code   
+reply_msg => reply_message   
+passive => data_channel_passive   
+orig_h => data_channel_source_ip   
+resp_h => data_channel_destination_ip   
+resp_h => data_channel_destination_port   
+fuid   
