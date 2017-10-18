@@ -5,6 +5,7 @@ The  original field name (from Bro) appears on the left, and if changed, the upd
 
 **(Bro => Elastic)**   
 
+
 #### conn.log
 -------
 `/etc/logstash/conf.d/1100_preprocess_bro_conn.conf`
@@ -16,7 +17,7 @@ id (is not cast as a field -- split into the following)
 * source_ip   
 * source_port   
 * destination_ip   
-* destination_port        
+* destination_port          
 
 proto => protocol   
 service   
@@ -121,7 +122,7 @@ failure_reason
 
 ts => timestamp   
 fuid   
-file_ip => tx_hosts   
+tx_hosts   => file_ip (In Kibana, this field is formatted as a URL so we pivot to Indicator dashboard) 
 rx_hosts => destination_ip   
 conn_uids => connection_uids   
 source   
@@ -769,3 +770,18 @@ basic_constraints =>
 
 * basic_constraints_ca   
 * basic_constraints_path_length   
+
+### Pivot Fields
+The following fields are formatted as a URL within Kibana, so we can easily pivot from them to the Indicator dashboard by clicking on them:
+
+destination_ip   
+destination_port   
+indicator   
+orig_fuids   
+query   
+resp_fuids   
+server_name   
+source_ip   
+source_port   
+uid   
+virtual_host   
