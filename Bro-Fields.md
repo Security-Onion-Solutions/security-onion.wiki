@@ -281,6 +281,23 @@ client_cert_fuid => client_certificate_uid
 server_cert_subject => server_certificate_subject      
 server_cert_fuid => server_certificate_fuid     
 
+#### modbus.log
+------
+
+`/etc/logstash/conf.d/1125_preprocess_bro_modbus.conf`
+
+ts => timestamp   
+uid   
+id (is not cast as a field -- split into the following)            
+
+* source_ip   
+* source_port   
+* destination_ip    
+* destination_port   
+
+func => function   
+exception   
+
 #### mysql.log
 ------
 `/etc/logstash/conf.d/1121_preprocess_bro_mysql.conf`
@@ -382,6 +399,41 @@ event_msg => event_message
 sub_msg => sub_message     
 sig_count => signature_count      
 host_count   
+
+#### sip.log
+-----
+`/etc/logstash/conf.d/1126_preprocess_bro_sip.conf`
+
+ts => timestamp   
+uid   
+id (is not cast as a field -- split into the following)    
+
+* source_ip   
+* source_port   
+* destination_ip    
+* destination_port   
+
+trans_depth   
+method   
+uri   
+date   
+request_from   
+request_to   
+response_from   
+response_to   
+reply_to   
+call_id   
+seq   
+subject   
+request_path   
+response_path   
+user_agent   
+status_code   
+status_msg   
+warning   
+request_body_len   
+response_body_len   
+content_type   
 
 #### smtp.log
 -----
