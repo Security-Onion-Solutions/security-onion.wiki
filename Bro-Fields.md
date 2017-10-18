@@ -207,6 +207,29 @@ resp_fuids
 resp_filenames   
 resp_mime_types   
 
+#### intel.log
+------
+`/etc/logstash/conf.d/1124_preprocess_bro_intel.conf `
+
+ts => timestamp   
+uid   
+id (is not cast as a field -- split into the following)         
+
+* source_ip   
+* source_port   
+* destination_ip    
+* destination_port   
+
+indicator   
+indicator_type    
+where => seen_where   
+node => seen_node   
+matched      
+sources    
+fuid   
+file_mime_type => mimetype      
+file_desc => file_description      
+
 #### irc.log
 ---------
 `/etc/logstash/conf.d/1107_preprocess_bro_irc.conf`
@@ -597,3 +620,34 @@ name
 addl => additional_info   
 notice   
 peer   
+
+#### x509.log
+------
+`/etc/logstash/conf.d/1123_preprocess_bro_x509.conf`
+
+ts => timestamp   
+id   
+certificate =>
+* certificate_version
+* certificate_serial
+* certificate_subject
+* certificate_issuer
+* certificate_not_valid_before
+* certificate_not_valid_after
+* certificate_key_algorithm
+* certificate_signing_algorithm
+* certificate_key_type
+* certificate_key_length
+* certificate_exponent
+* certificate_curve
+
+san =>
+* san_dns   
+* san_uri   
+* san_email   
+* san_ip   
+
+basic_constraints => 
+
+* basic_constraints_ca   
+* basic_constraints_path_length   
