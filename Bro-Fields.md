@@ -351,6 +351,48 @@ destination_city
 destination_latitude   
 destination_longitude   
 
+#### pe.log
+-----
+`/etc/logstash/conf.d/1128_preprocess_bro_pe.conf`
+
+ts => timestamp   
+fuid   
+machine   
+compile_ts   
+os   
+subsystem   
+is_exe   
+is_64bit   
+uses_aslr   
+uses_dep   
+uses_code_integrity   
+uses_seh   
+has_import_table   
+has_export_table   
+has_cert_table   
+has_debug_data   
+section_names   
+
+#### radius.log
+-----
+`/etc/logstash/conf.d/1127_preprocess_bro_radius.conf`
+
+ts => timestamp   
+uid   
+id (is not cast as a field -- split into the following)               
+
+* source_ip   
+* source_port   
+* destination_ip    
+* destination_port   
+
+username => radius_username   
+mac   
+remote_ip   
+connect_info   
+result   
+logged   
+
 #### rdp.log
 ------
 `/etc/logstash/conf.d/1110_preprocess_bro_rdp.conf`
@@ -379,6 +421,30 @@ cert_count => certificate_count
 cert_permanent => certificate_permanent   
 encryption_level   
 encryption_method   
+
+#### rfb.log
+-----
+`/etc/logstash/conf.d/1129_preprocess_bro_rfb.conf`
+
+ts => timestamp   
+uid   
+id (is not cast as a field -- split into the following)    
+
+* source_ip   
+* source_port   
+* destination_ip    
+* destination_port   
+
+client_major_version   
+client_minor_version   
+server_major_version   
+server_minor_version   
+authentication_method   
+auth   
+share_flag   
+desktop_name   
+width   
+height   
 
 #### signatures.log
 -----
