@@ -15,7 +15,7 @@ From https://github.com/SMAPPER/docker_domain_stats:
 DomainStats does whois lookups so it needs to connect outbound on port 43 to whois servers on the Internet.  If this traffic is not allowed through your firewall, then whois lookups will hang causing DomainStats to hang.  This results in the logstash pipeline backing up and Kibana showing no data.
 
 If you're running the Alpha release and you can't send traffic outbound on port 43, then you can manually disable DomainStats as follows:
-- edit `/etc/nsm/securityonion.conf`, find the `DOMAIN_STATS_ENABLED` setting and set it to `no` or just use this one-liner:<br>
+- edit `/etc/nsm/securityonion.conf`, find the `DOMAIN_STATS_ENABLED` setting and set it to `no` OR just use this one-liner:<br>
 ```
 sudo sed -i 's|DOMAIN_STATS_ENABLED="yes"|DOMAIN_STATS_ENABLED="no"|g' /etc/nsm/securityonion.conf
 ```
