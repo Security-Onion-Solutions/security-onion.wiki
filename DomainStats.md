@@ -12,9 +12,15 @@ From https://github.com/SMAPPER/docker_domain_stats:
 ### Configuration
 
 #### Internet Access
-If internet access is not available during the time of configuration/installation, DomainStats will be disabled.
-You can re-enable DomainStats by setting the value for `DOMAIN_STATS_ENABLED` to `yes` in `/etc/nsm/securityonion.conf`.
-Then run `sudo so-elastic-start` to ensure all containers are started.
+DomainStats does whois lookups so it needs to connect outbound on port 43 to whois servers on the Internet.  If this traffic is not allowed outbound, then whois lookups will hang causing DomainStats to hang.  This results in the logstash pipeline backing up and Kibana showing no data.
+
+If you're running the Alpha release and you can't send traffic outbound on port 43, then you can manually disable DomainStats as follows:
+- edit `/etc/nsm/securityonion.conf`, find the `DOMAIN_STATS_ENABLED` setting and set it to `no`:<br>
+`DOMAIN_STATS_ENABLED="no"`
+- restart all containers:<br>
+`sudo so-elastic-restart`
+
+In the upcoming Beta release, Setup will automatically check for Internet access and set `DOMAIN_STATS_ENABLED` appropriately.
 
 ##### Updating Top-1m file
 
