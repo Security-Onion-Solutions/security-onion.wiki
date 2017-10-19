@@ -87,7 +87,7 @@ RD => rd
 RA => ra   
 Z => z   
 answers   
-TTLS => ttls (removed if not available) 
+TTLS => ttls (removed if not available)  
 rejected      
 
 #### dpd.log
