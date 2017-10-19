@@ -12,13 +12,10 @@ The  original field name (from Bro) appears on the left, and if changed, the upd
 
 ts => timestamp   
 uid   
-id (is not cast as a field -- split into the following) 
-
-* source_ip   
-* source_port   
-* destination_ip   
-* destination_port          
-
+id.orig_h => source_ip   
+id.orig_p => source_port   
+id.resp_h => destination_ip    
+id.resp_p => destination_port   
 proto => protocol   
 service   
 duration   
@@ -55,13 +52,10 @@ sensor_name
 
 ts => timestamp   
 uid   
-id (is not cast as a field -- split into the following)     
-
-* source_ip   
-* source_port   
-* destination_ip   
-* destination_port   
-
+id.orig_h => source_ip   
+id.orig_p => source_port   
+id.resp_h => destination_ip    
+id.resp_p => destination_port   
 mac   
 assigned_ip   
 lease_time   
@@ -73,13 +67,10 @@ trans_id => transaction_id
 
 ts = > timestamp   
 uid   
-id (is not cast as a field -- split into the following)     
-
-* source_ip   
-* source_port   
-* destination_ip   
-* destination_port   
-
+id.orig_h => source_ip   
+id.orig_p => source_port   
+id.resp_h => destination_ip    
+id.resp_p => destination_port   
 proto => protocol      
 transaction_id   
 rtt   
@@ -105,13 +96,10 @@ rejected
 
 ts => timestamp   
 uid   
-id (is not cast as a field -- split into the following)     
-
-* source_ip   
-* source_port   
-* destination_ip    
-* destination_port   
-
+id.orig_h => source_ip   
+id.orig_p => source_port   
+id.resp_h => destination_ip    
+id.resp_p => destination_port   
 proto => protocol   
 analyzer   
 failure_reason   
@@ -122,7 +110,7 @@ failure_reason
 
 ts => timestamp   
 fuid   
-tx_hosts   => file_ip (In Kibana, this field is formatted as a URL so we pivot to Indicator dashboard) 
+tx_hosts   => file_ip   
 rx_hosts => destination_ip   
 conn_uids => connection_uids   
 source   
@@ -150,13 +138,10 @@ extracted
 
 ts => timestamp   
 uid   
-id (is not cast as a field -- split into the following)      
-
-* source_ip   
-* source_port   
-* destination_ip    
-* destination_port   
-
+id.orig_h => source_ip   
+id.orig_p => source_port   
+id.resp_h => destination_ip    
+id.resp_p => destination_port   
 user => ftp_username   
 password   
 command => ftp_command   
@@ -177,13 +162,10 @@ fuid
 
 ts => timestamp   
 uid   
-id (is not cast as a field -- split into the following)         
-
-* source_ip   
-* source_port   
-* destination_ip    
-* destination_port   
-
+id.orig_h => source_ip   
+id.orig_p => source_port   
+id.resp_h => destination_ip    
+id.resp_p => destination_port   
 trans_depth   
 method   
 host => virtual_host   
@@ -214,13 +196,10 @@ resp_mime_types
 
 ts => timestamp   
 uid   
-id (is not cast as a field -- split into the following)         
-
-* source_ip   
-* source_port   
-* destination_ip    
-* destination_port   
-
+id.orig_h => source_ip   
+id.orig_p => source_port   
+id.resp_h => destination_ip    
+id.resp_p => destination_port   
 indicator   
 indicator_type    
 where => seen_where   
@@ -237,13 +216,10 @@ file_desc => file_description
 
 ts => timestamp   
 uid   
-id (is not cast as a field -- split into the following)            
-
-* source_ip   
-* source_port   
-* destination_ip    
-* destination_port   
-
+id.orig_h => source_ip   
+id.orig_p => source_port   
+id.resp_h => destination_ip    
+id.resp_p => destination_port   
 nick   
 user => irc_username   
 command => irc_command   
@@ -260,13 +236,10 @@ fuid
 
 timestamp   
 uid   
-id (is not cast as a field -- split into the following)            
-
-* source_ip   
-* source_port   
-* destination_ip    
-* destination_port   
-
+id.orig_h => source_ip   
+id.orig_p => source_port   
+id.resp_h => destination_ip    
+id.resp_p => destination_port   
 request_type   
 client   
 service   
@@ -289,13 +262,10 @@ server_cert_fuid => server_certificate_fuid
 
 ts => timestamp   
 uid   
-id (is not cast as a field -- split into the following)            
-
-* source_ip   
-* source_port   
-* destination_ip    
-* destination_port   
-
+id.orig_h => source_ip   
+id.orig_p => source_port   
+id.resp_h => destination_ip    
+id.resp_p => destination_port   
 func => function   
 exception   
 
@@ -305,13 +275,10 @@ exception
 
 ts => timestamp   
 uid  
-id (is not cast as a field -- split into the following)            
-
-* source_ip   
-* source_port   
-* destination_ip    
-* destination_port   
-
+id.orig_h => source_ip   
+id.orig_p => source_port   
+id.resp_h => destination_ip    
+id.resp_p => destination_port   
 cmd => mysql_command  
 arg => mysql_argument   
 success => mysql_success   
@@ -324,13 +291,10 @@ response
 
 ts => timestamp   
 uid   
-id (is not cast as a field -- split into the following)               
-
-* source_ip   
-* source_port   
-* destination_ip    
-* destination_port   
-
+id.orig_h => source_ip   
+id.orig_p => source_port   
+id.resp_h => destination_ip    
+id.resp_p => destination_port   
 fuid   
 mime => file_mime_type   
 desc => file_description   
@@ -380,13 +344,10 @@ section_names
 
 ts => timestamp   
 uid   
-id (is not cast as a field -- split into the following)               
-
-* source_ip   
-* source_port   
-* destination_ip    
-* destination_port   
-
+id.orig_h => source_ip   
+id.orig_p => source_port   
+id.resp_h => destination_ip    
+id.resp_p => destination_port   
 username => radius_username   
 mac   
 remote_ip   
@@ -400,13 +361,10 @@ logged
 
 ts => timestamp   
 uid   
-id (is not cast as a field -- split into the following)    
-
-* source_ip   
-* source_port   
-* destination_ip    
-* destination_port   
-  
+id.orig_h => source_ip   
+id.orig_p => source_port   
+id.resp_h => destination_ip    
+id.resp_p => destination_port   
 cookie   
 result   
 security_protocol   
@@ -429,13 +387,10 @@ encryption_method
 
 ts => timestamp   
 uid   
-id (is not cast as a field -- split into the following)    
-
-* source_ip   
-* source_port   
-* destination_ip    
-* destination_port   
-
+id.orig_h => source_ip   
+id.orig_p => source_port   
+id.resp_h => destination_ip    
+id.resp_p => destination_port   
 client_major_version   
 client_minor_version   
 server_major_version   
@@ -453,13 +408,10 @@ height
 
 ts => timestamp   
 uid   
-id (is not cast as a field -- split into the following)    
-
-* source_ip   
-* source_port   
-* destination_ip    
-* destination_port   
-  
+id.orig_h => source_ip   
+id.orig_p => source_port   
+id.resp_h => destination_ip    
+id.resp_p => destination_port   
 note    
 sig_id => signature_id    
 event_msg => event_message     
@@ -473,13 +425,10 @@ host_count
 
 ts => timestamp   
 uid   
-id (is not cast as a field -- split into the following)    
-
-* source_ip   
-* source_port   
-* destination_ip    
-* destination_port   
-
+id.orig_h => source_ip   
+id.orig_p => source_port   
+id.resp_h => destination_ip    
+id.resp_p => destination_port   
 trans_depth   
 method   
 uri   
@@ -508,13 +457,10 @@ content_type
 
 ts => timestamp   
 uid   
-id (is not cast as a field -- split into the following)      
-
-* source_ip   
-* source_port   
-* destination_ip    
-* destination_port   
-  
+id.orig_h => source_ip   
+id.orig_p => source_port   
+id.resp_h => destination_ip    
+id.resp_p => destination_port   
 trans_depth   
 helo   
 mailfrom => mail_from   
@@ -543,13 +489,10 @@ is_webmail
 
 ts => timestamp   
 uid   
-id (is not cast as a field -- split into the following)      
-
-* source_ip   
-* source_port   
-* destination_ip    
-* destination_port   
-  
+id.orig_h => source_ip   
+id.orig_p => source_port   
+id.resp_h => destination_ip    
+id.resp_p => destination_port   
 duration   
 version   
 community   
@@ -566,13 +509,10 @@ up_since
 
 timestamp    
 uid   
-id (is not cast as a field -- split into the following)      
-
-* source_ip   
-* source_port   
-* destination_ip    
-* destination_port   
-  
+id.orig_h => source_ip   
+id.orig_p => source_port   
+id.resp_h => destination_ip    
+id.resp_p => destination_port   
 version   
 user   
 password   
@@ -611,13 +551,10 @@ unparsed_version
 
 ts => timestamp
 uid   
-id (is not cast as a field -- split into the following)      
-
-* source_ip   
-* source_port   
-* destination_ip    
-* destination_port   
-  
+id.orig_h => source_ip   
+id.orig_p => source_port   
+id.resp_h => destination_ip    
+id.resp_p => destination_port   
 version   
 auth_success => authentication_success   
 auth_attempts => authentication_attempts   
@@ -642,13 +579,10 @@ destination_longitude
 
 ts => timestamp   
 uid   
-id (is not cast as a field -- split into the following)         
-
-* source_ip   
-* source_port   
-* destination_ip    
-* destination_port   
-  
+id.orig_h => source_ip   
+id.orig_p => source_port   
+id.resp_h => destination_ip    
+id.resp_p => destination_port   
 version   
 cipher   
 curve   
@@ -701,13 +635,10 @@ ja3 (if JA3 enabled)
 
 ts => timestamp    
 uid    
-id (is not cast as a field -- split into the following)         
-
-* source_ip   
-* source_port   
-* destination_ip    
-* destination_port   
-  
+id.orig_h => source_ip   
+id.orig_p => source_port   
+id.resp_h => destination_ip    
+id.resp_p => destination_port   
 proto => protocol   
 facility   
 severity   
@@ -719,13 +650,10 @@ message
 
 ts => timestamp   
 uid    
-id (is not cast as a field -- split into the following)         
-
-* source_ip   
-* source_port   
-* destination_ip    
-* destination_port   
-
+id.orig_h => source_ip   
+id.orig_p => source_port   
+id.resp_h => destination_ip    
+id.resp_p => destination_port   
 tunnel_type   
 action  
 
@@ -775,7 +703,8 @@ basic_constraints =>
 The following fields are formatted as a URL within Kibana, so we can easily pivot from them to the Indicator dashboard by clicking on them:
 
 destination_ip   
-destination_port   
+destination_port
+file_ip   
 indicator   
 orig_fuids   
 query   
