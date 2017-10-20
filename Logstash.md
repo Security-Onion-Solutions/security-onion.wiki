@@ -22,7 +22,8 @@ file, restart Logstash and check the log(s) for errors:
 
   You may need to adjust the value for `LOGSTASH_HEAP` depending on your system's performance (running `sudo so-elastic-restart` after).
 
-* Logstash `pipeline.workers` can be adjusted in /etc/logstash/logstash.yml.
+* Logstash `pipeline.workers` can be adjusted in `/etc/logstash/logstash.yml`.
+* Logstash `queue.max_bytes` can be adjusted in `/etc/logstash/logstash.yml`.
 
 * Logstash logs can be found in `/var/log/logstash/`.
 * Logging configuration can be found in `/etc/logstash/log4j2.properties`.
