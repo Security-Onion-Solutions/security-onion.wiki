@@ -8,6 +8,7 @@ The  original field name (from Bro) appears on the left, and if changed, the upd
 
 #### conn.log
 -------
+`type:bro_conn`   
 `/etc/logstash/conf.d/1100_preprocess_bro_conn.conf`
 
 ts => timestamp   
@@ -48,6 +49,7 @@ sensor_name
 
 #### dhcp.log
 -------
+`type:bro_dhcp`   
 `/etc/logstash/conf.d/1101_preprocess_bro_dhcp.conf`
 
 ts => timestamp   
@@ -63,6 +65,7 @@ trans_id => transaction_id
 
 #### dns.log
 -----
+`type:bro_dns`   
 `/etc/logstash/conf.d/1102_preprocess_bro_dns.conf`
 
 ts = > timestamp   
@@ -92,6 +95,7 @@ rejected
 
 #### dpd.log
 ------
+`type:bro_dpd`   
 `/etc/logstash/conf.d/1103_preprocess_bro_dpd.conf`
 
 ts => timestamp   
@@ -106,6 +110,7 @@ failure_reason
 
 #### files.log
 ------
+`type:bro_files`   
 `/etc/logstash/conf.d/1104_preprocess_bro_files.conf`
 
 ts => timestamp   
@@ -134,6 +139,7 @@ extracted
 
 #### ftp.log
 ------
+`type:bro_ftp`   
 `/etc/logstash/conf.d/1105_preprocess_bro_ftp.conf`
 
 ts => timestamp   
@@ -158,6 +164,7 @@ fuid
 
 #### http.log
 -----
+`type:bro_http`   
 `/etc/logstash/conf.d/1106_preprocess_bro_http.conf`
 
 ts => timestamp   
@@ -192,6 +199,7 @@ resp_mime_types
 
 #### intel.log
 ------
+`type:bro_intel`    
 `/etc/logstash/conf.d/1124_preprocess_bro_intel.conf `
 
 ts => timestamp   
@@ -212,6 +220,7 @@ file_desc => file_description
 
 #### irc.log
 ---------
+`type:bro_irc`   
 `/etc/logstash/conf.d/1107_preprocess_bro_irc.conf`
 
 ts => timestamp   
@@ -232,6 +241,7 @@ fuid
 
 #### kerberos.log
 -----
+`type:bro_kerberos`   
 `/etc/logstash/conf.d/1108_preprocess_bro_kerberos.conf`
 
 timestamp   
@@ -257,7 +267,7 @@ server_cert_fuid => server_certificate_fuid
 
 #### modbus.log
 ------
-
+`type:bro_modbus`   
 `/etc/logstash/conf.d/1125_preprocess_bro_modbus.conf`
 
 ts => timestamp   
@@ -271,6 +281,7 @@ exception
 
 #### mysql.log
 ------
+`type:bro_mysql`   
 `/etc/logstash/conf.d/1121_preprocess_bro_mysql.conf`
 
 ts => timestamp   
@@ -287,6 +298,7 @@ response
 
 #### notice.log
 ------
+`type:bro_notice`    
 `/etc/logstash/conf.d/1109_preprocess_bro_notice.conf`
 
 ts => timestamp   
@@ -318,6 +330,7 @@ destination_longitude
 
 #### pe.log
 -----
+`type:bro_pe`   
 `/etc/logstash/conf.d/1128_preprocess_bro_pe.conf`
 
 ts => timestamp   
@@ -340,6 +353,7 @@ section_names
 
 #### radius.log
 -----
+`type:bro_radius`    
 `/etc/logstash/conf.d/1127_preprocess_bro_radius.conf`
 
 ts => timestamp   
@@ -357,6 +371,7 @@ logged
 
 #### rdp.log
 ------
+`type:bro_rdp`   
 `/etc/logstash/conf.d/1110_preprocess_bro_rdp.conf`
 
 ts => timestamp   
@@ -383,6 +398,7 @@ encryption_method
 
 #### rfb.log
 -----
+`type:bro_rfb`   
 `/etc/logstash/conf.d/1129_preprocess_bro_rfb.conf`
 
 ts => timestamp   
@@ -404,6 +420,7 @@ height
 
 #### signatures.log
 -----
+`type:bro_ssl`   
 `/etc/logstash/conf.d/1111_preprocess_bro_signatures.conf`
 
 ts => timestamp   
@@ -421,6 +438,7 @@ host_count
 
 #### sip.log
 -----
+`type:bro_sip`   
 `/etc/logstash/conf.d/1126_preprocess_bro_sip.conf`
 
 ts => timestamp   
@@ -453,6 +471,7 @@ content_type
 
 #### smtp.log
 -----
+`type:bro_smtp`   
 `/etc/logstash/conf.d/1112_preprocess_bro_smtp.conf`
 
 ts => timestamp   
@@ -485,6 +504,7 @@ is_webmail
 
 #### snmp.log
 ------
+`type:bro_snmp`   
 `/etc/logstash/conf.d/1113_preprocess_bro_snmp.conf`
 
 ts => timestamp   
@@ -505,6 +525,7 @@ up_since
 
 #### socks.log
 ------
+`type:bro_socks`   
 `/etc/logstash/conf.d/1122_preprocess_bro_socks.conf`
 
 timestamp    
@@ -531,6 +552,7 @@ bound_p => bound_port
 
 #### software.log
 ------
+`type:bro_software`   
 `/etc/logstash/conf.d/1114_preprocess_bro_software.conf`
 
 ts => timestamp   
@@ -547,6 +569,7 @@ unparsed_version
 
 #### ssh.log
 ------
+`type:bro_ssh`   
 `/etc/logstash/conf.d/1115_preprocess_bro_ssh.conf`
 
 ts => timestamp
@@ -575,6 +598,7 @@ destination_longitude
 
 #### ssl.log
 ------
+`type:bro_ssl`   
 `/etc/logstash/conf.d/1116_preprocess_bro_ssl.conf`
 
 ts => timestamp   
@@ -631,6 +655,7 @@ ja3 (if JA3 enabled)
 
 #### syslog.log
 ------
+`type:bro_syslog`   
 `/etc/logstash/conf.d/1117_preprocess_bro_syslog.conf`
 
 ts => timestamp    
@@ -646,6 +671,7 @@ message
 
 #### tunnel.log
 ------
+`type:bro_tunnel`   
 `/etc/logstash/conf.d/1118_preprocess_bro_tunnel.conf`
 
 ts => timestamp   
@@ -659,6 +685,7 @@ action
 
 #### weird.log
 ------
+`type:bro_weird`   
 `/etc/logstash/conf.d/1119_preprocess_bro_weird.conf`
 
 ts => timestamp   
@@ -670,6 +697,7 @@ peer
 
 #### x509.log
 ------
+`type:bro_x509`   
 `/etc/logstash/conf.d/1123_preprocess_bro_x509.conf`
 
 ts => timestamp   
