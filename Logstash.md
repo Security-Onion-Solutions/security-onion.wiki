@@ -27,3 +27,6 @@ file, restart Logstash and check the log(s) for errors:
 
 * Logstash logs can be found in `/var/log/logstash/`.
 * Logging configuration can be found in `/etc/logstash/log4j2.properties`.
+
+### Bro Fields
+Bro writes raw logs to /nsm/bro/logs/current/.  For a complete listing of the fields written to those logs and how Logstash modifies them, please see [Bro Fields](Bro-Fields).
