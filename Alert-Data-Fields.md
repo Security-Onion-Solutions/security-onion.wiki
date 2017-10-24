@@ -17,7 +17,7 @@ priority
 protocol   
 rev   
 rule   (_added through augmenation_)   
-rule_type
+rule_type   
 severity   
 sid   
 Signature_Info (_added through augmentation_)
