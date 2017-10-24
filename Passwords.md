@@ -27,6 +27,16 @@ Squert authenticates against the Sguil user database, so you should be able to l
 #### ELSA ####
 ELSA authenticates against the Sguil user database, so you should be able to login to ELSA using the same username/password you use to login to Sguil.
 
+#### MySQL ####
+The MySQL root password is null to allow the NSMnow administration scripts to add/delete sensors properly. MySQL only allows connections from localhost.  If you need to look at the database manually, you can do so like this:
+```
+sudo mysql --defaults-file=/etc/mysql/debian.cnf
+```
+
+#### Xplico ####
+Xplico's default credentials are listed here:
+http://wiki.xplico.org/doku.php?id=interface
+
 #### Snorby ####
 **Please note**: Snorby has been removed in the new Security Onion 14.04, but this note is left here for legacy documentation purposes.<br/><br/>
 Snorby does not authenticate against the Sguil user database.  Log into Snorby using the EMAIL ADDRESS and password you specified in Setup.
@@ -45,13 +55,3 @@ u.password_confirmation="NewUnencryptedPassword123"
 u.save
 quit
 ```
-
-#### MySQL ####
-The MySQL root password is null to allow the NSMnow administration scripts to add/delete sensors properly. MySQL only allows connections from localhost.  If you need to look at the database manually, you can do so like this:
-```
-sudo mysql --defaults-file=/etc/mysql/debian.cnf
-```
-
-#### Xplico ####
-Xplico's default credentials are listed here:
-http://wiki.xplico.org/doku.php?id=interface
