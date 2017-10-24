@@ -29,4 +29,4 @@ file, restart Logstash and check the log(s) for errors:
 * Logging configuration can be found in `/etc/logstash/log4j2.properties`.
 
 ### Data Fields   
-Logstash process Bro logs, syslog, IDS alerts, etc., formatting them into many different data fields, as described on the [Data Fields](Data-Fields) page.
+Logstash process Bro logs, syslog, IDS alerts, etc., formatting said data into many different data fields, as described on the [Data Fields](Data-Fields) page.
