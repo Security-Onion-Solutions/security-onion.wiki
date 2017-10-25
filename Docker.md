@@ -9,6 +9,25 @@ To maintain a high level of stability, reliability, and support, our Elastic Doc
 
 To leverage a common core OS layer, all of our Docker images are then built on CentOS 7.
 
+### Registry
+From https://docs.docker.com/registry/recipes/mirror/:
+>If you have multiple instances of Docker running in your environment (e.g., multiple physical or virtual machines, all >running the Docker daemon), each time one of them requires an image that it doesn’t have it will go out to the internet >and fetch it from the public Docker registry. By running a local registry mirror, you can keep most of the redundant image >fetch traffic on your local network.
+
+We can leverage the Docker registry (as a pull-through cache) with our Security Onion Docker images.  As mentioned above, this will allow us to cut down on external requests and bandwidth, cache the images on a local server, and only pull new images when they are available.
+
+We can easily configure our Security Onion master server and sensor by running the following script on each machine :
+
+`wget https://raw.githubusercontent.com/weslambert/securityonion-docker-registry/master/so-docker-registry`   
+`sudo ./so-docker-registry`   
+
+After the script has completed (after running on both machines), the newest images from the `securityonionsolutions` repo should be locally cached on the master, and already pulled to the sensor.
+
+We can check this by running the following from the master (or sensor):
+
+`curl localhost:5000/v2/_catalog`   
+
+From here on, whenever `soup` checks for new images, it will pull them from the master server instead of Docker Hub. 
+
 ### Networking
 Our Docker containers all belong to a common Docker bridge network, called `so-elastic-net`.  Each container is also aliased, so that communication can occur between the different docker containers using said alias.  For example, communication to the `so-elasticsearch` container would occur through an alias of `elasticsearch`.
 
