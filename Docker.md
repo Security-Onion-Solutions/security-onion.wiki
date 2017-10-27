@@ -15,7 +15,7 @@ From https://docs.docker.com/registry/recipes/mirror/:
 
 We can leverage the Docker registry (as a pull-through cache) with our Security Onion Docker images.  As mentioned above, this will allow us to cut down on external requests and bandwidth, cache the images on a local server, and only pull new images when they are available.
 
-We can easily configure our Security Onion master server and sensor by running the following script on each machine :
+We can easily configure our Security Onion master server and sensor by running the following script on each machine (watch out for line-wrapping) :
 
 `wget https://raw.githubusercontent.com/weslambert/securityonion-docker-registry/master/so-docker-registry`   
 `sudo ./so-docker-registry`   
