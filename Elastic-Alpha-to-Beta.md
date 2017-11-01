@@ -2,7 +2,7 @@
 Our Elastic Alpha was released on 9/15/2017:<br>
 http://blog.securityonion.net/2017/09/elastic-stack-alpha-release-and.html
 
-Our Elastic Beta was released on 11/1/2017:
+Our Elastic Beta was released on 11/1/2017:<br>
 http://blog.securityonion.net/2017/11/elastic-stack-beta-release-and-security.html
 
 ### Warning
