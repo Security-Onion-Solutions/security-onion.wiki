@@ -1,14 +1,20 @@
+### Introduction
+Our Elastic Alpha was released on 9/15/2017:
+http://blog.securityonion.net/2017/09/elastic-stack-alpha-release-and.html
+
+Our Elastic Beta is scheduled for release on 11/1/2017.
+
 ### Warning
 Our Elastic integration is currently in Beta and so the usual warnings and disclaimers apply:
 
-Experimental Setup is BLEEDING EDGE and TOTALLY UNSUPPORTED!<br>
-If this breaks your system, you get to keep both pieces!<br>
-This is a work in progress and is in constant flux.<br>
-This is intended to build a quick prototype proof of concept so you can see what our ultimate Elastic configuration might look like. This configuration will change drastically over time leading up to the final release.<br>
-Do NOT run this on a system that you care about!<br>
-Do NOT run this on a system that has data that you care about!<br>
-This should only be run on a TEST box with TEST data!<br>
-Experimental Setup may result in nausea, vomiting, or a burning sensation.<br>
+Experimental Setup is BLEEDING EDGE and TOTALLY UNSUPPORTED!
+- If this breaks your system, you get to keep both pieces!
+- This is a work in progress and is in constant flux.
+- This is intended to build a quick prototype proof of concept so you can see what our ultimate Elastic configuration might look like. This configuration will change drastically over time leading up to the final release.
+- Do NOT run this on a system that you care about!
+- Do NOT run this on a system that has data that you care about!
+- This should only be run on a TEST box with TEST data!
+- Experimental Setup may result in nausea, vomiting, or a burning sensation.
 
 ### NOT Officially Supported
 Upgrading from Elastic Alpha to Elastic Beta is NOT officially supported, but here are the steps you can try.  If you encounter any issues, please perform a fresh installation of Elastic Beta.
