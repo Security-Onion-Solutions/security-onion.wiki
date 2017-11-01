@@ -24,7 +24,7 @@ sudo sed -i 's|DOMAIN_STATS_ENABLED="yes"|DOMAIN_STATS_ENABLED="no"|g' /etc/nsm/
 sudo so-elastic-restart
 ```
 
-In the upcoming Beta release, Setup will automatically check for Internet access and set `DOMAIN_STATS_ENABLED` appropriately.
+In the current Beta release, Setup will automatically check for Internet access and set `DOMAIN_STATS_ENABLED` appropriately.
 
 ##### Updating Top-1m file
 
