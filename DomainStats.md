@@ -12,7 +12,7 @@ From https://github.com/SMAPPER/docker_domain_stats:
 ### Configuration
 
 #### Internet Access
-DomainStats does whois lookups so it needs to connect outbound on port 43 to whois servers on the Internet.  If this traffic is not allowed through your firewall, then whois lookups will hang causing DomainStats to hang.  This results in the logstash pipeline backing up and Kibana showing no data.  In the current Beta release, Setup will automatically check for Internet access and set `DOMAIN_STATS_ENABLED` appropriately.
+DomainStats does whois lookups so it needs to connect outbound on port 43 to whois servers on the Internet.  If this traffic is not allowed through your firewall, then whois lookups will hang causing DomainStats to hang.  This results in the logstash pipeline backing up and Kibana showing no data.  In the current Beta release, Setup will automatically disable DomainStats if whois lookups fail.
 
 #### Disabling
 If you'd like to disable DomainStats, you can do the following:
