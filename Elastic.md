@@ -36,8 +36,8 @@ Please note the following MINIMUM requirements for the Elastic stack:
 - 8GB RAM
 
 ### Warning
-Our Elastic integration is currently in Alpha and so the usual warnings and disclaimers apply:
-- Experimental Setup is ALPHA, BLEEDING EDGE, and TOTALLY UNSUPPORTED!
+Our Elastic integration is currently in Beta and so the usual warnings and disclaimers apply:
+- Experimental Setup is BLEEDING EDGE and TOTALLY UNSUPPORTED!
 - If this breaks your system, you get to keep both pieces!
 - This is a work in progress and is in constant flux.
 - This is intended to build a quick prototype proof of concept so you can see what our ultimate Elastic configuration might look like.  This configuration will change drastically over time leading up to the final release.
