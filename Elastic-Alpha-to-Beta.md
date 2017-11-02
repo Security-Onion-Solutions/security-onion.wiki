@@ -28,6 +28,8 @@ sudo soup
 sudo so-elastic-configure
 ```
 
+You may also need to manually update other settings like `disk_space` in `/etc/curator/action/delete.yml`.
+
 ### Distributed Deployment
 
 #### Master Server
@@ -36,6 +38,9 @@ If you're upgrading a distributed deployment, first run the following on the mas
 sudo soup
 sudo so-elastic-configure
 ```
+
+You may also need to manually update other settings like `disk_space` in `/etc/curator/action/delete.yml`.
+
 #### Sensors
 Once the master is updated to Beta, then do the following on each sensor:
 - Update all files and Docker images:
@@ -55,3 +60,5 @@ transport.publish_port: $REVERSE_PORT
 ```
 sudo docker restart so-elasticsearch
 ```
+
+You may also need to manually update other settings like `disk_space` in `/etc/curator/action/delete.yml`.
