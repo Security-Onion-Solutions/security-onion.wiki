@@ -21,4 +21,5 @@ Since work has begun migrating to the Elastic Stack, Security Onion has maintain
 **[DomainStats](https://github.com/Security-Onion-Solutions/security-onion/wiki/DomainStats)** -  Get additional info about a domain by providing additional context, such as creation time, age, reputation, etc.  
 
 ### Detailed Data Flow Diagram
+(click for larger version)
 <a href="https://user-images.githubusercontent.com/16829864/30616042-e44326b8-9d5e-11e7-895b-2aa664ddef10.png"><img src="https://user-images.githubusercontent.com/16829864/30616042-e44326b8-9d5e-11e7-895b-2aa664ddef10.png"></a>
