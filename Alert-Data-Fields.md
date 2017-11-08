@@ -16,7 +16,7 @@ host
 priority   
 protocol   
 rev   
-rule   (_added through augmenation_)   
+rule   (_added through augmentation_)   
 rule_type   
 severity   
 sid   
