@@ -26,6 +26,25 @@ To have ElastAlert send to email, we could do something like the following:
     email:
     - "elastalert@example.com"
 
+If you need to use an external email provider, like Gmail, we can add something like the following:
+
+    alert:
+    - "email"
+
+    email:
+    - "youremail@company.com"
+    smtp_host: "smtp.gmail.com"
+    smtp_port: 465
+    smtp_ssl: true
+    from_addr: "youremail@gmail.com"
+    smtp_auth_file: '/etc/elastalert/rules/smtp_auth_file.txt'
+
+In the `smtp_auth_file.txt` add:
+
+    user: youremail@gmail.com
+    password: yourpassword
+
+
 ### More Information
 You can learn more about ElastAlert and its output types here:
 
