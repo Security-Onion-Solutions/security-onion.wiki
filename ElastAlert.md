@@ -30,7 +30,6 @@ If we need to use an external email provider like Gmail, we can add something li
 
     alert:
     - "email"
-
     email:
     - "youremail@gmail.com"
     smtp_host: "smtp.gmail.com"
