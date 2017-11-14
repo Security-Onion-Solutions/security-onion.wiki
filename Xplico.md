@@ -21,7 +21,7 @@ For more information, please see:
 http://www.xplico.org/
 
 ### Removing
-If you don't use Xplico, you should remove it as follows.
+If you don't use Xplico, you can remove it as follows.
 
 Ensure that Xplico is disabled in `/etc/nsm/securityonion.conf`:
 ```
