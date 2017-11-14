@@ -23,7 +23,7 @@ http://www.xplico.org/
 ### Removing
 If you don't use Xplico, you should remove it as follows.
 
-Disable Xplico in `/etc/nsm/securityonion.conf`:
+Ensure that Xplico is disabled in `/etc/nsm/securityonion.conf`:
 ```
 sudo sed -i 's|XPLICO_ENABLED=yes|XPLICO_ENABLED=no|g' /etc/nsm/securityonion.conf
 ```
