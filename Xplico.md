@@ -23,7 +23,7 @@ http://www.xplico.org/
 ### Removing
 If you don't use Xplico, you should remove it as follows.
 
-Install all updates:
+Install all updates to ensure you're running the latest version of the `securityonion-iso` metapackage:
 ```
 sudo soup
 ```
@@ -35,5 +35,5 @@ sudo apt purge lame libgeoip-dev libjson-c-dev libmp3lame0 librecode0 php5-sqlit
 
 Remove Xplico shortcuts:
 ```
-ls -alh /home/*/Desktop/securityonion-xplico*
+sudo rm /home/*/Desktop/securityonion-xplico*
 ```
