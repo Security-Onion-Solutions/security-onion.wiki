@@ -4,7 +4,7 @@ From http://www.xplico.org/about:
 For example, from a pcap file Xplico extracts each email (POP, IMAP, and SMTP protocols), all HTTP contents, each VoIP call (SIP), FTP, TFTP, and so on. Xplico isn’t a network protocol analyzer. Xplico is an open source Network Forensic Analysis Tool (NFAT).
 
 ### Enabling
-Xplico is enabled automatically if you choose Evaluation Mode.  Production Mode disables Xplico.  This is controlled by the `XPLICO_ENABLED` setting in `/etc/nsm/securityonion.conf`.
+Xplico is disabled by default by modern versions of Setup.  This is controlled by the `XPLICO_ENABLED` setting in `/etc/nsm/securityonion.conf`.
 
 ### Logging In
 From http://wiki.xplico.org/doku.php?id=interface:
@@ -12,10 +12,28 @@ From http://wiki.xplico.org/doku.php?id=interface:
 username: xplico  
 password: xplico  
 >  
-The default admin username and password are:  
+> The default admin username and password are:  
 username: admin  
 password: xplico
 
 ### More Information
 For more information, please see:  
 http://www.xplico.org/
+
+### Removing
+If you don't use Xplico, you should remove it as follows.
+
+Install all updates:
+```
+sudo soup
+```
+
+Remove Xplico and its dependencies:
+```
+sudo apt purge lame libgeoip-dev libjson-c-dev libmp3lame0 librecode0 php5-sqlite python3-httplib2 python3-psycopg2 recode securityonion-ndpi sqlite3 xplico
+```
+
+Remove Xplico shortcuts:
+```
+ls -alh /home/*/Desktop/securityonion-xplico*
+```
