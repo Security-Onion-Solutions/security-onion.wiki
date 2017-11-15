@@ -34,6 +34,9 @@ http://ossec-docs.readthedocs.org/en/latest/manual/agent/agent-management.html#m
 
 You may need to run [so-allow](https://github.com/Security-Onion-Solutions/security-onion/wiki/Firewall#so-allow) to allow traffic from the IP address of your OSSEC agent(s).
 
+#### Maximum Number of Agents ####
+Security Onion is configured to support a maximum number of `1024` OSSEC agents reporting to a single OSSEC manager.
+
 #### Automated Deployment ####
 
 Many individuals require or prefer the ability to automatically deploy OSSEC agents on endpoint machines.  Although **this is currently untested and unsupported**, Auto-OSSEC provides a method for achieving this goal.
