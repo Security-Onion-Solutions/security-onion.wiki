@@ -30,6 +30,12 @@ https://github.com/Security-Onion-Solutions/security-onion/wiki/ConnectingtoSgui
 * automatically pivot to ASCII transcript by middle-clicking the Alert ID.
 * pivot to ELSA by right-clicking an IP address and choosing "ELSA IP Lookup".
 
+### Agents ###
+Because Sguil is written in tcl/tk, it can only utilize`1024` sockets for receiving communication from various sensor agents (ossec_agent, pcap_agent, snort_agent).  Due to this restriction, you will want to keep in mind the number of sensors and sniffing interfaces you have connected to the master server/accessed by Sguil.
+
+See the following for more information:
+https://groups.google.com/d/msg/security-onion/DJ5NTLEu5MY/-tDQi_1eDQAJ  
+
 ### Management 
 * It is important to ensure events displayed in Sguil are regularly classified, or else it could cause problems with the Sguil database. Consider creating an [autocat rule](https://github.com/Security-Onion-Solutions/security-onion/wiki/ManagingAlerts#autocategorize-events) to assist with this.
 
