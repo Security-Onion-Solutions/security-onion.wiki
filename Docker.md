@@ -35,6 +35,32 @@ We can check this by running the following from the master (or sensor):
 From here on, whenever `soup` checks for new images, it will pull them from the master server instead of Docker Hub. 
 
 ### Networking
+#### Bridge
+By default, Docker configures it's bridge with an IP of `172.17.0.1`.   
+
+https://docs.docker.com/engine/userguide/networking/#default-networks
+
+For many folks this is fine, but what if we actually use the the `172.17.0.0/16` range within our internal network(s)?   
+This results in a conflict when trying to assign IP addresses to interfaces and trying to route outside of the host.   
+
+A simple solution to this is to do the following:   
+
+Create the following file - `/etc/docker/daemon.json`.   
+Inside of the file, place the following:   
+
+    {
+      "bip": "your_docker_bridge_ip/netmask"
+    }   
+
+Restart Docker:   
+`sudo service Docker restart`   
+
+Running `netstat -rn` should show that the range for the `docker0` bridge has changed.   
+
+For more information/options, see:   
+https://docs.docker.com/engine/userguide/networking/default_network/custom-docker0/   
+
+#### Containers
 Our Docker containers all belong to a common Docker bridge network, called `so-elastic-net`.  Each container is also aliased, so that communication can occur between the different docker containers using said alias.  For example, communication to the `so-elasticsearch` container would occur through an alias of `elasticsearch`.
 
 You may come across interfaces in `ifconfig` with the format `veth*`.  These are the external interfaces for each of the Docker containers.  These interfaces correspond to internal Docker container interfaces (within the Docker container itself). 
