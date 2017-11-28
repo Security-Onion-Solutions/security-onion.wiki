@@ -40,8 +40,9 @@ By default, Docker configures it's bridge with an IP of `172.17.0.1`.
 
 https://docs.docker.com/engine/userguide/networking/#default-networks
 
-For many folks this is fine, but what if we actually use the the `172.17.0.0/16` range within our internal network(s)?   
-This results in a conflict when trying to assign IP addresses to interfaces and trying to route outside of the host.   
+For many folks this is fine, but what if we actually use the the `172.17.0.0/16` range within our internal network(s)? 
+  
+This results in a **conflict** when trying to assign IP addresses to interfaces and trying to route outside of the host.
 
 A simple solution to this is to do the following:   
 
