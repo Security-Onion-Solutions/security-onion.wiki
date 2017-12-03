@@ -102,3 +102,6 @@ https://docs.docker.com/notary/getting_started/
 Any time we push an image to Docker Hub, we explicitly set `--disable-content-trust=false` to sign the image using Docker Notary.
 
 Any time we download an image from Docker Hub, we also explicitly set `--disable-content-trust=false` to verify that signature using Docker Notary.
+
+### VMware Tools
+If you have VMware Tools installed and you suspend and then resume, the Docker interfaces will no longer have IP addresses and the Elastic stack will no longer be able to communicate.  One workaround is to remove `/etc/vmware-tools/scripts/vmware/network` to prevent VMware suspend/resume from modifying your network configuration.
