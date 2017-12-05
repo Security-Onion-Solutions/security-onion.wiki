@@ -31,3 +31,7 @@ Please note that both of these options will cause netsniff-ng to consume more RA
 ### More Information
 For more information about netsniff-ng, please see:  
 http://netsniff-ng.org/
+
+### Reducing Storage
+Full packet capture obviously requires lots of disk space.  Trimming your pcaps can allow you to store pcap for longer periods of time.  For example, please see:
+https://www.netresec.com/?page=Blog&month=2017-12&post=Don%27t-Delete-PCAP-Files---Trim-Them
