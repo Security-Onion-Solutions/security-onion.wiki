@@ -3,6 +3,9 @@ From http://www.xplico.org/about:
 > The goal of Xplico is extract from an internet traffic capture the applications data contained.
 For example, from a pcap file Xplico extracts each email (POP, IMAP, and SMTP protocols), all HTTP contents, each VoIP call (SIP), FTP, TFTP, and so on. Xplico isn’t a network protocol analyzer. Xplico is an open source Network Forensic Analysis Tool (NFAT).
 
+### EOL
+Our Xplico package will reach EOL (End Of Life) on June 5, 2018.  After that date, we will no longer provide updates or support of any kind for Xplico.  To remove Xplico from your system, please see the steps at the bottom of this page.
+
 ### Enabling
 Xplico is disabled by default by modern versions of Setup.  This is controlled by the `XPLICO_ENABLED` setting in `/etc/nsm/securityonion.conf`.
 
