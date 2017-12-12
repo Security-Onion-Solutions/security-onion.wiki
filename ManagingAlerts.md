@@ -166,6 +166,20 @@ As mentioned before, take care in disabling signatures as it can be likely that 
      sudo rule-update
 ```
 
+#### Disable the category ####
+In `/etc/nsm/pulledpork/disablesid.conf`, instead of providing a sid, we can use a PCRE (Perl-compatible regular expression) or refer to the rule category (found in the header above the rule grouping in `/etc/nsm/rules/downloaded.rules`).      
+
+For example, if we wanted to disable the entire ET-emerging-misc category, we could do so by putting the following in `/etc/nsm/pulledpork/disablesid.conf`:   
+
+`ET-emerging-misc`   
+
+If we wanted to disable all rules with `ET MISC` in the rule description, we could put the following in `/etc/nsm/pulledpork/disablesid.conf`:   
+
+`pcre:ET MISC`
+
+Of course, after making changes to the file, if we want our changes to take effect immediately, we will need to run `rule-update` on the master server, and then on all remaining sensors.
+
+
 #### modifysid.conf ####
 PulledPork's modifysid.conf will allow you to write modifications to rules that are applied every time PulledPork downloads the latest ruleset.  There are several examples in the modifysid.conf file, so we won't repeat them here.  Edit the modifysid.conf configuration file:
 ```
