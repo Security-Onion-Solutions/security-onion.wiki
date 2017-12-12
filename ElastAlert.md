@@ -43,6 +43,11 @@ In the `smtp_auth_file.txt`, add:
     user: youremail@gmail.com
     password: yourpassword
 
+With Security Onion's example rules, Elastalert is configured by default to only count the number of hits for a particular match, and will not return the actual log entry for which an alert was generated.  
+
+This is governed by the use of `use_count_query: true` in `/etc/elastalert/rules/ids.yml` and `/etc/elastalert/rules/bro_conn.yml`.    
+
+If you would like to view the data for the match, you can simply remark this  line in the respective files.  Keep in mind, this may impact performance negatively, so testing the change in a single file at a time may be the best approach.
 
 ### More Information
 You can learn more about ElastAlert and its output types here:
