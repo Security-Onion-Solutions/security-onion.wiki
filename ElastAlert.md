@@ -12,20 +12,22 @@ ElastAlert rules are stored in `/etc/elastalert/rules/`.
 
 Security Onion's default ElastAlert rules are configured with an output type of "debug", which simply outputs all matches queries to a log file, found in `/var/log/elastalert/elastalert_stderr.log`.
 
+#### Slack
 To have ElastAlert send alerts to something like Slack, we can simply change the alert type and details for a rule like so:
 
     alert:
     - "slack":
         slack_webhook_url: "https://hooks.slack.com/services/YOUR_WEBHOOK_URI"
-
+#### Email - Internal
 To have ElastAlert send to email, we could do something like the following:
 
 
     alert:
     - "email"
     email:
-    - "youremail@example.com"
+    - "youremail@example.com"   
 
+#### Email - External
 If we need to use an external email provider like Gmail, we can add something like the following:
 
     alert:
@@ -41,8 +43,9 @@ If we need to use an external email provider like Gmail, we can add something li
 In the `smtp_auth_file.txt`, add:
 
     user: youremail@gmail.com
-    password: yourpassword
+    password: yourpassword   
 
+#### Defaults
 With Security Onion's example rules, Elastalert is configured by default to only count the number of hits for a particular match, and will not return the actual log entry for which an alert was generated.  
 
 This is governed by the use of `use_count_query: true` in `/etc/elastalert/rules/ids.yml` and `/etc/elastalert/rules/bro_conn.yml`.    
