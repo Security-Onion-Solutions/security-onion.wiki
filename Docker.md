@@ -54,7 +54,7 @@ Inside of the file, place the following:
     }   
 
 Restart Docker:   
-`sudo service Docker restart`   
+`sudo service docker restart`   
 
 Running `netstat -rn` should show that the range for the `docker0` bridge has changed.   
 
