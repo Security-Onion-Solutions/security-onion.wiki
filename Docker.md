@@ -34,6 +34,30 @@ We can check this by running the following from the master (or sensor):
 
 From here on, whenever `soup` checks for new images, it will pull them from the master server instead of Docker Hub. 
 
+### Sneakernet Updates
+If we need to perform offline updates of Docker images, we can do so by by cloning the `security-onion-docker-airgap` script(s) at https://github.com/weslambert/securityonion-docker-airgap    
+
+`git clone https://github.com/weslambert/securityonion-docker-airgap`   
+`cd securityonion-docker-airgap`
+
+The script(s) should be run first on a machine with internet access -- Docker images will be downloaded and saved to a single `images.tar` file.  
+
+`sudo ./so-elastic-airgap`
+
+Choose the `Save` option.
+
+From there, the `securityonion-docker-airgap` directory (including the `images.tar` file) should be copied to the destination machine.   
+
+Once there, change into the `securityonion-docker-airgap` directory:    
+`cd securityonion-docker-airgap`   
+
+Run the `so-elastic-airgap` script, and choose the `Load` option.    
+
+The Docker images should now be loaded.  We can verify this by running:   
+
+`sudo docker images` 
+
+
 ### Networking
 #### Bridge
 By default, Docker configures it's bridge with an IP of `172.17.0.1`.   
