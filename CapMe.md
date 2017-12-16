@@ -9,3 +9,7 @@ You can pivot to CapME from a NIDS alert in [Squert](Squert) or from any log in 
 
 ### Logging In
 When prompted for username/password, simply enter your normal Sguil/Squert/ELSA username/password.  
+
+### DNS lookups
+CapMe displays source IP address and destination IP address including their DNS lookups.  You can disable these DNS lookups as shown here:
+https://github.com/Security-Onion-Solutions/security-onion/issues/905  
