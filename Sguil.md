@@ -68,5 +68,7 @@ https://groups.google.com/d/msg/security-onion/DJ5NTLEu5MY/-tDQi_1eDQAJ
     set RTPANE_PRIORITY(1) "2 3"  
     set RTPANE_PRIORITY(2) "4 5"   
   ```
-
+### DNS Lookups
+When pivoting to transcript, the Sguil server performs DNS lookups on the source and destination IP addresses.  You can disable these DNS lookups as shown here:
+https://github.com/Security-Onion-Solutions/security-onion/issues/905  
 
