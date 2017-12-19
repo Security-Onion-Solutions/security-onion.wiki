@@ -96,7 +96,7 @@
   * [FAQ](FAQ)
   * [Passwords](Passwords)
   * [Mailing Lists](MailingLists)
-  * [Help Wanted](TeamMembers)
+  * [Help Wanted](HelpWanted)
   * [Security](Security)
 
 ## Known Issues / Roadmap ##
