@@ -12,6 +12,9 @@ Each component has its own [Docker](Docker) image.
 You can get an idea of what this whole integration might look like at a high-level by viewing our [proposed architecture diagram](https://github.com/Security-Onion-Solutions/security-onion/wiki/Elastic-Architecture).   
 
 ### Blog Posts
+Beta 3 Release:<br>
+http://blog.securityonion.net/2017/12/security-onion-elastic-stack-beta-3.html
+
 Beta 2 Release:<br>
 http://blog.securityonion.net/2017/11/elastic-stack-beta-2-release-and.html
 
