@@ -32,7 +32,7 @@ Here are some other common variables that will probably need to be tuned for you
 At boot time, MySQL checks all tables, which can take a long time.  If you wish to disable this check, comment out `check_for_crashed_tables` in `/etc/mysql/debian-start`.
 
 #### table_definition_cache
-MySQL defaults `table_definition_cache` to 400.  You may want to increase this value if one or more of the following conditions applies to you:
+MySQL defaults `table_definition_cache` to `400`.  You may want to increase this value if one or more of the following conditions applies to you:
 * you have more than 400 MySQL `.frm` files
 * you've increased `DAYSTOKEEP` in `/etc/nsm/securityonion.conf` above its default value of 30 (each day requires 5 `.frm` files for OSSEC and 5 `.frm` files for each sniffing interface)
 * you're running prepared statements
