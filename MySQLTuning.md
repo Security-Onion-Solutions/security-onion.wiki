@@ -60,6 +60,8 @@ table_definition_cache = 4000
 
 Reboot and then verify that `open_table_definitions` never gets limited by `table_definition_cache`.
 
-For more information, please see:<br>
-https://bugs.mysql.com/bug.php?id=42041<br>
+For more information, please see:
+
+https://bugs.mysql.com/bug.php?id=42041
+
 https://dev.mysql.com/doc/refman/5.7/en/server-system-variables.html#sysvar_table_definition_cache
