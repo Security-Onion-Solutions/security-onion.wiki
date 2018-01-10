@@ -30,3 +30,36 @@ Here are some other common variables that will probably need to be tuned for you
 #### MySQL slow to start on boot ####
 
 At boot time, MySQL checks all tables, which can take a long time.  If you wish to disable this check, comment out `check_for_crashed_tables` in `/etc/mysql/debian-start`.
+
+#### table_definition_cache
+MySQL defaults `table_definition_cache` to 400.  You may need to increase this value if one or more of the following conditions applies to you:
+* you've increased `DAYSTOKEEP` in `/etc/nsm/securityonion.conf` above its default value of 30
+* you have a high number of `.frm` files
+* you're running prepared statements
+
+Check mysql table_definition cache (defaults to 400):
+```
+mysql -uroot -e "show global variables like 'table_definition_cache'"
+```
+
+Check current open_table_definitions (probably maxed out at table_definition_cache):
+```
+mysql -uroot -e "show global status like 'open_table_definitions'"
+```
+
+Check number of frm files:
+```
+sudo find /var/lib/mysql/ -name "*frm" |wc -l
+```
+
+Increase table_definition_cache above number of frm files by adding the following to `/etc/mysql/conf.d/securityonion-table_definition_cache.cnf` (please note `.cnf` NOT `.conf`):
+```
+[mysqld]
+table_definition_cache = 4000
+```
+
+Reboot and then verify that `open_table_definitions` never gets limited by `table_definition_cache`.
+
+For more information, please see:
+https://bugs.mysql.com/bug.php?id=42041
+https://dev.mysql.com/doc/refman/5.7/en/server-system-variables.html#sysvar_table_definition_cache
