@@ -52,7 +52,7 @@ Check number of frm files:
 sudo find /var/lib/mysql/ -name "*frm" |wc -l
 ```
 
-Increase table_definition_cache above number of frm files by adding the following to `/etc/mysql/conf.d/securityonion-table_definition_cache.cnf` (please note `.cnf` NOT `.conf`):
+Increase table_definition_cache above number of frm files by adding the following to `/etc/mysql/conf.d/securityonion-table_definition_cache.cnf` (please note `.cnf` extension NOT `.conf`), replacing 4000 with your desired setting:
 ```
 [mysqld]
 table_definition_cache = 4000
