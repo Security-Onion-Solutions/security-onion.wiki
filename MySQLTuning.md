@@ -52,7 +52,7 @@ Check number of frm files:
 sudo find /var/lib/mysql/ -name "*frm" |wc -l
 ```
 
-Increase table_definition_cache above number of frm files by adding the following to `/etc/mysql/conf.d/securityonion-table_definition_cache.cnf` (please note `.cnf` extension NOT `.conf`), replacing 4000 with your desired setting:
+Increase table_definition_cache above number of `.frm` files by adding the following to `/etc/mysql/conf.d/securityonion-table_definition_cache.cnf` (please note `.cnf` extension NOT `.conf`), replacing `4000` with your desired setting:
 ```
 [mysqld]
 table_definition_cache = 4000
@@ -60,6 +60,6 @@ table_definition_cache = 4000
 
 Reboot and then verify that `open_table_definitions` never gets limited by `table_definition_cache`.
 
-For more information, please see:
-https://bugs.mysql.com/bug.php?id=42041
+For more information, please see:<br>
+https://bugs.mysql.com/bug.php?id=42041<br>
 https://dev.mysql.com/doc/refman/5.7/en/server-system-variables.html#sysvar_table_definition_cache
