@@ -1,6 +1,7 @@
 #### mysqltuner ####
 
-Run mysqltuner to get some initial recommendations:
+You can install and run mysqltuner to get some initial recommendations.
+
 Install mysqltuner if you haven't already:
 ```
 sudo apt update && sudo apt install mysqltuner
