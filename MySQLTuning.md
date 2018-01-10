@@ -34,7 +34,7 @@ At boot time, MySQL checks all tables, which can take a long time.  If you wish 
 #### table_definition_cache
 MySQL defaults `table_definition_cache` to 400.  You may need to increase this value if one or more of the following conditions applies to you:
 * you've increased `DAYSTOKEEP` in `/etc/nsm/securityonion.conf` above its default value of 30
-* you have a high number of `.frm` files
+* you have a high number of `.frm` files in /var/lib/mysql/
 * you're running prepared statements
 
 Check mysql table_definition cache (defaults to 400):
