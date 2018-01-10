@@ -37,19 +37,19 @@ MySQL defaults `table_definition_cache` to 400.  You may want to increase this v
 * you've increased `DAYSTOKEEP` in `/etc/nsm/securityonion.conf` above its default value of 30 (each day requires 5 `.frm` files for OSSEC and 5 `.frm` files for each sniffing interface)
 * you're running prepared statements
 
-Check mysql table_definition cache (defaults to 400):
+Check mysql `table_definition cache` (defaults to `400`):
 ```
 mysql -uroot -e "show global variables like 'table_definition_cache'"
 ```
 
-Check current open_table_definitions (probably maxed out at table_definition_cache):
+Check current `open_table_definitions` (probably maxed out at `table_definition_cache`):
 ```
 mysql -uroot -e "show global status like 'open_table_definitions'"
 ```
 
-Check number of frm files:
+Check number of `.frm` files:
 ```
-sudo find /var/lib/mysql/ -name "*frm" |wc -l
+sudo find /var/lib/mysql/ -name "*.frm" |wc -l
 ```
 
 Increase table_definition_cache above number of `.frm` files by adding the following to `/etc/mysql/conf.d/securityonion-table_definition_cache.cnf` (please note `.cnf` extension NOT `.conf`), replacing `4000` with your desired setting:
