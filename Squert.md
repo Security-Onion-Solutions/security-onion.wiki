@@ -44,6 +44,7 @@ This option refers to the grouping of the same type of event within a particular
 
 ### Alerts
 The alert pane consists of several columns, explained below:    
+
 `QUEUE` - refers to the number of grouped events in the queue    
 `SC` - number of distinct source IPs for the given alert    
 `DC` - number of distinct destination IPs for the given alert    
