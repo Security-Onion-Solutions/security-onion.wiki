@@ -23,6 +23,41 @@ Squert gives you access to the following data types:
 ### Time Interval
 The default view shows alerts from today.  To show older alerts, click "INTERVAL", then click the 2 right arrows, set your custom date, and click Squert's refresh button (two circular arrows).
 
+### Timeplot 
+The timeplot at the top of the EVENTS page, represents events as they occur each day.    
+In summary, the timeplot:     
+- plots the raw number of events on a per minute basis.    
+- uses the X-axis as the hour of the day and the Y-axis is the number of events minute.    
+- treats each region equivalent to one hour.    
+- plots and underlines the number of events in each region for that hour.      
+
+### Toggle Options
+`queue only`    
+Default is `on`.
+     
+This option refers to only showing events that are of a status of `0`, or uncategorized and still residing in the active queue.  If you would like to see all events, change it to `off`.        
+   
+`grouping`    
+Default is `on`.  
+    
+This option refers to the grouping of the same type of event within a particular timeframe.  If you would like to see the events as un-grouped, change this option to `off`.       
+
+### Alerts
+The alert pane consists of several columns, explained below:
+`Queue` - refers to the number of grouped events in the queue    
+`SC` - number of distinct source IPs for the given alert    
+`DC` - number of distinct destination IPs for the given alert    
+`ACTIVITY` - number of events for a given alert on a per hour basis, where:    
+  - white = 0 events occured    
+  - grey = 1 event occurred    
+  - black = 2 or more events occurred   
+    
+`LAST EVENT` - time event last occurred    
+`SIGNATURE` - event IDS signature    
+`ID` - event signature ID    
+`PROTO` - protocol relative/recognized within/in regard to event    
+`% TOTAL` - percentage of event grouping vs. entire event count    
+
 ### Pivoting to Full Packet Capture
 Squert can pivot to [CapMe](CapMe) for full packet capture.  To do this, drill into an event and click on the Event ID.
 
