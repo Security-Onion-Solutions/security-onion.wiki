@@ -43,8 +43,8 @@ Default is `on`.
 This option refers to the grouping of the same type of event within a particular timeframe.  If you would like to see the events as un-grouped, change this option to `off`.       
 
 ### Alerts
-The alert pane consists of several columns, explained below:
-`Queue` - refers to the number of grouped events in the queue    
+The alert pane consists of several columns, explained below:    
+`QUEUE` - refers to the number of grouped events in the queue    
 `SC` - number of distinct source IPs for the given alert    
 `DC` - number of distinct destination IPs for the given alert    
 `ACTIVITY` - number of events for a given alert on a per hour basis, where:    
