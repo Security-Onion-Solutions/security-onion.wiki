@@ -1,7 +1,11 @@
 ### Introduction
 We can easily pull in [Alienvault OTX](https://otx.alienvault.com) pulses into Security Onion and have Bro utilize them for the [Intel Framework](https://www.bro.org/sphinx-git/frameworks/intel.html) by leveraging [Stephen Hosom](https://github.com/hosom/bro-otx)'s work with Alienvault OTX integration.
 
-In order to do so, we will need to make sure we satisfy a few prerequisites:
+### Warning
+Please keep in mind we do not officially support use of this script, so installation is at your own risk.
+
+### Installation 
+In order to do begin, we will need to make sure we satisfy a few prerequisites:
 
 **Alienvault OTX API key** - can be obtained for free at: https://otx.alienvault.com   
 **Security Onion standalone/sensor** (running Bro)   
