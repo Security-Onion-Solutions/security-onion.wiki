@@ -15,7 +15,7 @@ Get the install script:
 `sudo wget https://raw.githubusercontent.com/weslambert/securityonion-grr/master/install_grr`
    
 Make the script executable :    
-`sudo chmod +x install-grr`   
+`sudo chmod +x install_grr`   
 
 Run the script:    
 `sudo ./install_grr`   
