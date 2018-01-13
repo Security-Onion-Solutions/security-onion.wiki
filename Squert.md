@@ -48,11 +48,7 @@ The alert pane consists of several columns, explained below:
 `QUEUE` - refers to the number of grouped events in the queue    
 `SC` - number of distinct source IPs for the given alert    
 `DC` - number of distinct destination IPs for the given alert    
-`ACTIVITY` - number of events for a given alert on a per hour basis, where:    
-  - white = 0 events occured    
-  - grey = 1 event occurred    
-  - black = 2 or more events occurred   
-    
+`ACTIVITY` - number of events for a given alert on a per hour basis  
 `LAST EVENT` - time event last occurred    
 `SIGNATURE` - event IDS signature    
 `ID` - event signature ID    
