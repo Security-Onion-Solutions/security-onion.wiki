@@ -28,7 +28,7 @@ Follow the prompts, and once finished, you should be able to navigate to FIR via
 
 Keep in mind, FIR is still accessible at `http://localhost:8001`, so you will want to make sure only port 443 is allowed externally, or alter your web server settings appropriately.
 
-Also note, to access GRR by the above name you will need to:  
+Also note, to access FIR by the above name you will need to:  
 
 * configure a hosts file on your local host  
 or   
