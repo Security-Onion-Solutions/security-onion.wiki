@@ -26,6 +26,12 @@ Follow the prompts, and once finished, you should be able to navigate to GRR via
 
 Keep in mind, GRR is still accessible at `http://localhost:8000`, so you will want to make sure only port 443 is allowed externally, or alter your web server settings appropriately.
 
+Also note, to access GRR by the above name you will need to:  
+
+* configure a hosts file on your local host  
+or   
+* create a DNS record pointing to it.   
+
 If you would like to add another user, aside from the default, you can follow the instructions here:
 
 https://github.com/google/grr-doc/blob/master/admin.adoc#user-management
