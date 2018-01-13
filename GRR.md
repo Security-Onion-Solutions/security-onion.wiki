@@ -5,7 +5,7 @@ From: https://github.com/google/grr
 We can add GRR to Security Onion as a Docker container to enhance its current capabilities and leverage the great work from the folks at [Google](https://github.com/google/grr).  
 
 ### Warning
-Please keep in mind we do not officially support GRR, so installation is at your own risk.
+Please keep in mind we do not officially support GRR, so installation is at your own risk.   
 Also, please keep in mind, this integration currently only works with Security Onion on the Elastic stack (w/ Docker installed). 
 
 ### Installation
