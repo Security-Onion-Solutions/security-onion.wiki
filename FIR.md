@@ -8,7 +8,7 @@ We can add FIR to Security Onion as a Docker container to enhance its current ca
 
 ### Warning
 Please keep in mind we do not officially support FIR, so installation is at your own risk.   
-Also, please keep in mind, this integration currently only works with Security Onion on the Elastic stack (w/ Docker installed). 
+Also, please keep in mind, this integration currently only works with [Security Onion on the Elastic stack](https://github.com/Security-Onion-Solutions/security-onion/wiki/Elastic) (w/ Docker installed). 
 
 ### Installation
 
