@@ -20,4 +20,5 @@ Update rules (if desired):
 Confirm rules in place:   
 `grep -i misp /etc/nsm/rules/downloaded.rules`
 
-You should now be up and running!  MISP rules will be downloaded via cron-job at the interval specified in `/etc/cron.d/download-misp`.
+You should now be up and running!   
+MISP rules will be downloaded via cron-job at the interval specified in `/etc/cron.d/download-misp`.
