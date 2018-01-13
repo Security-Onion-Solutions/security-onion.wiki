@@ -48,3 +48,6 @@ If you right click on the **Alert ID** column you can select "Transcript" and ve
 * You can learn more about snort and writing snort signatures from the [Snort Manual](http://manual.snort.org/node26.html)
 * You can learn more about scapy at [secdev.org](http://www.secdev.org/projects/scapy/) and [itgeekchronicles.co.uk](http://itgeekchronicles.co.uk/2012/05/31/scapy-guide-the-release/).
 
+### MISP
+If you would like to pull in NIDS rules from a MISP instance, please see:   
+[MISP Rules](https://github.com/Security-Onion-Solutions/security-onion/wiki/MISP)
