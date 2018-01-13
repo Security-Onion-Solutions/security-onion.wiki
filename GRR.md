@@ -21,7 +21,7 @@ Run the script:
 `sudo ./install_grr`   
 
 Follow the prompts, and once finished, you should be able to navigate to GRR via `https://domain.you.specified`.   
-(Note this address in also referenced in `/etc/apache2/sites-available/grr.conf`.
+(Note this address in also referenced in `/etc/apache2/sites-available/grr.conf`.)
 
 Keep in mind, GRR is still accessible at `http://localhost:8000`, so you will want to make sure only port 443 is allowed externally, or alter your web server settings appropriately.
 
