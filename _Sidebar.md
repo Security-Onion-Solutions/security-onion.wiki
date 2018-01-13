@@ -85,6 +85,7 @@
   * [ICMP Anomaly Detection](ICMP-Anomaly-Detection)
   * [Connecting to Sguild](ConnectingtoSguil)
   * [Pcaps for Testing](Pcaps)
+  * [Installing GRR](GRR)
   * [Installing NtopNG](DeployingNtopng)
   * [Installing RITA](RITA)
   * [Removing a Sensor](RemovingASensor)
