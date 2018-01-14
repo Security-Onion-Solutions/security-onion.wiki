@@ -32,6 +32,17 @@ Also note, to access GRR by the above name you will need to:
 or   
 * create a DNS record pointing to it.   
 
+### Firewall Rules
+   
+Analyst/Web Interface:      
+`sudo so-allow`     
+OR   
+`sudo ufw allow proto tcp from REMOTE_IP to any port 443`   
+
+GRR Client IP:   
+`sudo iptables -I DOCKER-USER ! -i docker0 -o docker0 -s ClIENT_IP -p tcp --dport 8080 -j ACCEPT`   
+
+### Management
 If you would like to add another user, aside from the default, you can follow the instructions here:
 https://github.com/google/grr-doc/blob/master/admin.adoc#user-management
 
