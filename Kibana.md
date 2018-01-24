@@ -14,7 +14,7 @@ From https://www.elastic.co/products/kibana :
 * Kibana logs can be found in `/var/log/kibana/`.
 
 ### Plugins
-To add a plugin to Kibana, you can expose the plugins directory to the host filesystem and then copy your plugins to that directory.  For example, to load the kbn_network plugin you can do something like this:
+To add a plugin to Kibana, you can expose the plugins directory to the host filesystem and then copy your plugins to that directory.  For example, to load the [kbn_network](https://github.com/dlumbrer/kbn_network) plugin you can do something like this:
 ```
 # Create a directory in the host filesystem to store plugins
 sudo mkdir -p /nsm/kibana/plugins
