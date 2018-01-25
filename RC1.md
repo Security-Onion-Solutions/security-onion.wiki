@@ -92,5 +92,5 @@ curl -XDELETE http://localhost:9200/elastalert_status_error
 curl -XDELETE http://localhost:9200/elastalert_status_status
 curl -XDELETE http://localhost:9200/elastalert_status_past
 curl -XDELETE http://localhost:9200/_template/elastalert
-sudo sed -i ‘s|ELASTALERT_ENABLED="yes"|ELASTALERT_ENABLED="no"|g’ /etc/nsm/securityonion.conf
+sudo sed -i 's|ELASTALERT_ENABLED="yes"|ELASTALERT_ENABLED="no"|g' /etc/nsm/securityonion.conf
 ```
