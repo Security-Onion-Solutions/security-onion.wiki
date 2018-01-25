@@ -20,7 +20,7 @@ If you're just upgrading a single standalone box, start with updating to the lat
 sudo soup
 ```
 
-Then delete Kibana index and index template:
+Then delete the Kibana index and index template:
 ```
 curl -XDELETE http://localhost:9200/_template/kibana
 curl -XDELETE http://localhost:9200/.kibana
@@ -47,7 +47,7 @@ If you're upgrading a distributed deployment, first run the following on the mas
 sudo soup
 ```
 
-Then delete Kibana index and index template:
+Then delete the Kibana index and index template:
 ```
 curl -XDELETE http://localhost:9200/_template/kibana
 curl -XDELETE http://localhost:9200/.kibana
