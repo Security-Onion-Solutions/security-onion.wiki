@@ -42,7 +42,9 @@ sudo docker start so-elastalert
 ### Distributed Deployment
 
 #### Master Server
-If you're upgrading a distributed deployment, first run the following on the master server:
+If you're upgrading a distributed deployment, please perform the following steps on the master server before upgrading any sensors.
+
+First, update all packages:
 ```
 sudo soup
 ```
