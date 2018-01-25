@@ -53,6 +53,7 @@ Then delete the Kibana index and index template:
 ```
 curl -XDELETE http://localhost:9200/_template/kibana
 curl -XDELETE http://localhost:9200/.kibana
+sudo so-elastic-configure-kibana
 ```
 
 Finally, delete ElastAlert indices and template:
@@ -80,7 +81,6 @@ Then delete the Kibana index and index template:
 ```
 curl -XDELETE http://localhost:9200/_template/kibana
 curl -XDELETE http://localhost:9200/.kibana
-sudo so-elastic-configure-kibana
 ```
 
 Finally, delete ElastAlert indices and template:
