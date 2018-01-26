@@ -20,14 +20,14 @@ If you're just upgrading a single standalone box, start with updating to the lat
 sudo soup
 ```
 
-Then delete the Kibana index and index template:
+Then delete the Kibana index and index template and reconfigure Kibana:
 ```
 curl -XDELETE http://localhost:9200/_template/kibana
 curl -XDELETE http://localhost:9200/.kibana
 sudo so-elastic-configure-kibana
 ```
 
-Finally, delete ElastAlert indices and template:
+Finally, delete ElastAlert indices and template and restart ElastAlert:
 ```
 sudo docker stop so-elastalert
 curl -XDELETE http://localhost:9200/elastalert_status
@@ -49,14 +49,14 @@ First, update all packages:
 sudo soup
 ```
 
-Then delete the Kibana index and index template:
+Then delete the Kibana index and index template and reconfigure Kibana:
 ```
 curl -XDELETE http://localhost:9200/_template/kibana
 curl -XDELETE http://localhost:9200/.kibana
 sudo so-elastic-configure-kibana
 ```
 
-Finally, delete ElastAlert indices and template:
+Finally, delete ElastAlert indices and template and restart ElastAlert:
 ```
 sudo docker stop so-elastalert
 curl -XDELETE http://localhost:9200/elastalert_status
@@ -83,7 +83,7 @@ curl -XDELETE http://localhost:9200/_template/kibana
 curl -XDELETE http://localhost:9200/.kibana
 ```
 
-Finally, delete ElastAlert indices and template:
+Finally, delete ElastAlert indices and template and disable ElastAlert:
 ```
 sudo docker stop so-elastalert
 curl -XDELETE http://localhost:9200/elastalert_status
