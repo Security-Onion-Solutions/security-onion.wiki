@@ -31,16 +31,7 @@ Modify Kibana options to mount that directory into the container:
 sudo sed -i 's|KIBANA_OPTIONS=""|KIBANA_OPTIONS="--volume /nsm/kibana/plugins:/usr/share/kibana/plugins:ro"|g' /etc/nsm/securityonion.conf
 ```
 
-Stop the Kibana container:
+Restart Kibana:
 ```
-sudo docker stop so-kibana
-```
-
-Destroy the Kibana container:
-```
-sudo docker rm so-kibana
-```
-Start a new Kibana container:
-```
-sudo so-elastic-start-kibana
+sudo docker stop so-kibana && sudo docker rm so-kibana && sudo so-elastic-start-kibana
 ```
