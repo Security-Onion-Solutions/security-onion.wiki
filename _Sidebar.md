@@ -53,6 +53,7 @@
   * [DomainStats](DomainStats)
   * [Docker](Docker)
   * [Alpha to Beta](Elastic-Alpha-to-Beta)
+  * [RC1](Elastic-RC1)
 
 ## Customizing for your network ##
   * [Network Configuration](NetworkConfiguration)
