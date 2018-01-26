@@ -20,7 +20,7 @@ If you're just upgrading a single standalone box, start with updating to the lat
 sudo soup
 ```
 
-Then delete the Kibana index and index template and reconfigure Kibana:
+Then delete the Kibana index and template and reconfigure Kibana:
 ```
 curl -XDELETE http://localhost:9200/_template/kibana
 curl -XDELETE http://localhost:9200/.kibana
@@ -49,7 +49,7 @@ First, update all packages:
 sudo soup
 ```
 
-Then delete the Kibana index and index template and reconfigure Kibana:
+Then delete the Kibana index and template and reconfigure Kibana:
 ```
 curl -XDELETE http://localhost:9200/_template/kibana
 curl -XDELETE http://localhost:9200/.kibana
@@ -77,7 +77,7 @@ First, update all packages:
 sudo soup
 ```
 
-Then delete the Kibana index and index template:
+Then delete the Kibana index and template:
 ```
 curl -XDELETE http://localhost:9200/_template/kibana
 curl -XDELETE http://localhost:9200/.kibana
