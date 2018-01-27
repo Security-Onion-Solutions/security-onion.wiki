@@ -42,7 +42,7 @@ Please note the following MINIMUM requirements for the Elastic stack:
 - 8GB RAM
 
 ### Warning
-Our Elastic integration is currently in Beta and so the usual warnings and disclaimers apply:
+Our Elastic integration is still considered EXPERIMENTAL and so the usual warnings and disclaimers apply:
 - Experimental Setup is BLEEDING EDGE and TOTALLY UNSUPPORTED!
 - If this breaks your system, you get to keep both pieces!
 - This is a work in progress and is in constant flux.
@@ -53,10 +53,10 @@ Our Elastic integration is currently in Beta and so the usual warnings and discl
 - Experimental Setup may result in nausea, vomiting, or a burning sensation.
 
 ### Installation
-The easiest way to try the new Elastic integration is using our 14.04.5.5 (or newer) ISO image:
-http://blog.securityonion.net/2017/11/elastic-stack-beta-2-release-and.html
+The easiest way to try the new Elastic integration is using our 14.04.5.6 (or newer) ISO image:
+http://blog.securityonion.net/2017/12/security-onion-elastic-stack-beta-3.html
 
-Alternatively, if you have an existing TEST installation or if you want to install using an ISO image other than our 14.04.5.5 (or newer), you can install the `securityonion-elastic` package and then run `so-elastic-download` as follows:
+Alternatively, if you have an existing TEST installation or if you want to install using an ISO image other than our 14.04.5.6 (or newer), you can install the `securityonion-elastic` package and then run `so-elastic-download` as follows:
 ```
 sudo soup
 sudo apt install securityonion-elastic
