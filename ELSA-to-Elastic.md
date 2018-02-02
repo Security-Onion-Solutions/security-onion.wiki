@@ -1,5 +1,5 @@
 ## Introduction
-If you have an existing ELSA deployment, you can perform an in-place upgrade to the Elastic Stack.  This will disable ELSA and enable the Elastic Stack.
+For best results with the Elastic Stack, we recommend performing a fresh installation.  If, however, you need to perform an in-place upgrade from ELSA to the Elastic Stack, this page will provide an overview of steps necessary.
 
 ## Warning
 The in-place upgrade process is still considered EXPERIMENTAL and so the usual warnings and disclaimers apply:
