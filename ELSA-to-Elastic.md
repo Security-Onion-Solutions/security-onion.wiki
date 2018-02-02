@@ -32,6 +32,12 @@ sudo so-elastic-configure
 For distributed deployments consisting of a master server and one or more sensor boxes, start the upgrade process with the master server.  Once the master server has been fully converted to the Elastic Stack, then start updating sensors one at a time.  
 
 #### Master Server
+Before initiating the upgrade process on the master server, run sostat to get a list of sensors and their reverse ports:
+```
+sudo sostat
+```
+
+Now start the upgrade process:
 ```
 sudo soup
 sudo reboot
@@ -41,10 +47,7 @@ sudo so-elastic-download
 sudo so-elastic-configure
 ```
 
-Run sostat to get a list of sensors and their reverse ports:
-```
-sudo sostat
-```
+
 
 For each sensor, add a line to `/etc/nsm/crossclustertab` like the following (replacing `sensorX` with the actual sensor name and `5000X` with the actual reverse port):
 ```
