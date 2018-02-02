@@ -56,10 +56,15 @@ For each sensor, add a firewall rule (replacing `5000X` with the actual reverse 
 sudo ufw allow proto tcp from 172.18.0.0/24 to 172.18.0.1 port 50000
 ```
 
-For each sensor ssh account, add lines to `/etc/ssh/sshd_config` like the following (replacing $SSH_USERNAME with the actual sensor ssh account):
+For each sensor ssh account, add lines to `/etc/ssh/sshd_config` like the following (replacing `$SSH_USERNAME` with the actual sensor ssh account):
 ```
 Match User $SSH_USERNAME
    GatewayPorts clientspecified
+```
+
+Restart `sshd`:
+```
+sudo service ssh restart
 ```
 
 #### Sensors
@@ -77,7 +82,7 @@ sudo so-elastic-configure
 sudo so-autossh-restart
 ```
 
-Manually add transport settings to `/etc/elasticsearch/elasticsearch.yml` (replacing $REVERSE_PORT with the actual reverse port):
+Manually add transport settings to `/etc/elasticsearch/elasticsearch.yml` (replacing `$REVERSE_PORT` with the actual reverse port):
 ```
 transport.bind_host: 0.0.0.0
 transport.publish_host: 172.18.0.1
