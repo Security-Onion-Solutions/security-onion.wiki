@@ -49,8 +49,6 @@ sudo sostat
 For each sensor, add a line to `/etc/nsm/crossclustertab` like the following (replacing `sensorX` with the actual sensor name and `5000X` with the actual reverse port):
 ```
 sensor1 172.18.0.1 50000
-sensor2 172.18.0.1 50001
-sensor3 172.18.0.1 50002
 ```
 
 For each sensor, add a firewall rule (replacing `5000X` with the actual reverse port):
