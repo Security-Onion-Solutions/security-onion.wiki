@@ -19,9 +19,19 @@ The export script provides information on how to import the data into Elastic.  
 ## Upgrade Process
 ### Standalone
 For a single standalone box that doesn't have any separate sensor boxes connected to it:
+
+Install all updates:
 ```
 sudo soup
+```
+
+Reboot:
+```
 sudo reboot
+```
+
+Install and configure Elastic:
+```
 sudo apt update
 sudo apt install securityonion-elastic
 sudo so-elastic-download
@@ -38,17 +48,23 @@ sudo sostat
 ```
 At the very end of the sostat output, look for the section entitled "ELSA Log Node SSH Tunnels".  Save the information in this section as you will need it later in this procedure.
 
-Now start the upgrade process:
+Install all updates:
 ```
 sudo soup
+```
+
+Reboot:
+```
 sudo reboot
+```
+
+Install and configure Elastic:
+```
 sudo apt update
 sudo apt install securityonion-elastic
 sudo so-elastic-download
 sudo so-elastic-configure
 ```
-
-
 
 For each sensor, add a line to `/etc/nsm/crossclustertab` like the following (replacing `sensorX` with the actual sensor name and `5000X` with the actual reverse port):
 ```
@@ -74,9 +90,18 @@ sudo service ssh restart
 #### Sensors
 Perform the following steps on each sensor box, one at a time (finish the first sensor before starting the second sensor, etc.).
 
+Install all updates:
 ```
 sudo soup
+```
+
+Reboot:
+```
 sudo reboot
+```
+
+Install and configure Elastic:
+```
 sudo apt update
 sudo apt install securityonion-elastic
 sudo so-elastic-download
