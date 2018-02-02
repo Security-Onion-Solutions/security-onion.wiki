@@ -16,7 +16,8 @@ The export script provides information on how to import the data into Elastic.  
 * this creates yet another copy of the data and so it is essential that you have plenty of free space
 * Logstash only has parsers for the current version of Bro, so older Bro logs may not parse correctly
 
-## Standalone
+## Upgrade Process
+### Standalone
 For a single standalone box that doesn't have any separate sensor boxes connected to it:
 ```
 sudo soup
@@ -27,10 +28,10 @@ sudo so-elastic-download
 sudo so-elastic-configure
 ```
 
-## Distributed Deployment
+### Distributed Deployment
 For distributed deployments consisting of a master server and one or more sensor boxes, start the upgrade process with the master server.  Once the master server has been fully converted to the Elastic Stack, then start updating sensors one at a time.  
 
-### Master Server
+#### Master Server
 ```
 sudo soup
 sudo reboot
@@ -63,7 +64,7 @@ Match User $SSH_USERNAME
    GatewayPorts clientspecified
 ```
 
-### Sensors
+#### Sensors
 Perform the following steps on each sensor box, one at a time (finish the first sensor before starting the second sensor, etc.).
 
 ```
