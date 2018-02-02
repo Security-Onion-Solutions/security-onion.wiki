@@ -52,7 +52,7 @@ sudo so-elastic-configure
 
 For each sensor, add a line to `/etc/nsm/crossclustertab` like the following (replacing `sensorX` with the actual sensor name and `5000X` with the actual reverse port):
 ```
-sensor1 172.18.0.1 50000
+sensor1 172.18.0.1:50000
 ```
 
 For each sensor, add a firewall rule (replacing `5000X` with the actual reverse port):
@@ -101,7 +101,7 @@ sudo docker restart so-elasticsearch
 On the master server, run:
 ```
 sudo so-crossclustercheck
-curl http://localhost:9200/_cluster/settings
+curl http://localhost:9200/_cluster/settings?pretty
 ```
 
 If everything worked, then you should see the new sensor listed in the output.
