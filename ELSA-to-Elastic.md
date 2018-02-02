@@ -9,7 +9,7 @@ The in-place upgrade process is still considered EXPERIMENTAL and so the usual w
 * This may result in nausea, vomiting, or a burning sensation.
 
 ## Exporting Data from ELSA
-By default, this process does NOT export data from ELSA.  If you need the data that is in ELSA, there is an experimental script that can export data from ELSA to raw logs in the filesystem.  Before running this script, please check your disk space as this will duplicate all your logs.  Once exported, you may want to move these logs off to a separate system for archival.  They are standard cleartext logs so you can standard command line tools to search through them if necessary.
+By default, this process does NOT export data from ELSA.  If you need the data that is in ELSA, there is an experimental script that can export data from ELSA to raw logs in the filesystem.  Before running this script, please check your disk space as this will duplicate all your logs.  Once exported, you may want to move these logs off to a separate system for archival.  They are standard cleartext logs so you can use standard command line tools such as `grep`, `awk`, and `sed` to search through them if necessary.
 
 ## Importing Data to Elastic
 The export script provides information on how to import the data into Elastic.  However, please note the following caveats:
@@ -96,6 +96,7 @@ On the master server, run:
 sudo so-crossclustercheck
 curl http://localhost:9200/_cluster/settings
 ```
+
 If everything worked, then you should see the new sensor listed in the output.
 
 Check Kibana and search for logs from the new sensor.
