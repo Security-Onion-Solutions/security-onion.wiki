@@ -32,10 +32,11 @@ sudo so-elastic-configure
 For distributed deployments consisting of a master server and one or more sensor boxes, start the upgrade process with the master server.  Once the master server has been fully converted to the Elastic Stack, then start updating sensors one at a time.  
 
 #### Master Server
-Before initiating the upgrade process on the master server, run sostat to get a list of sensors and their reverse ports:
+Before initiating the upgrade process on the master server, run sostat:
 ```
 sudo sostat
 ```
+At the very end of the sostat output, look for the section entitled "ELSA Log Node SSH Tunnels".  Save the information in this section as you will need it later in this procedure.
 
 Now start the upgrade process:
 ```
