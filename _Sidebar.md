@@ -54,6 +54,7 @@
   * [Docker](Docker)
   * [Alpha to Beta](Elastic-Alpha-to-Beta)
   * [RC1](Elastic-RC1)
+  * [ELSA to Elastic](ELSA-to-Elastic)
 
 ## Customizing for your network ##
   * [Network Configuration](NetworkConfiguration)
