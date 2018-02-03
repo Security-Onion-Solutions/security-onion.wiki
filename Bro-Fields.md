@@ -38,7 +38,7 @@ local_orig
 local_resp => local_respond   
 missed_bytes   
 history  
-orig_pkts => riginal_packets   
+orig_pkts => original_packets   
 orig_ip_bytes => original_ipbytes   
 resp_pkts => respond_packets   
 resp_ip_bytes => respond_ipbytes   
