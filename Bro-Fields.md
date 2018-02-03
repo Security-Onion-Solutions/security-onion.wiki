@@ -79,7 +79,7 @@ transaction_id
 rtt   
 query   
 qclass => query_class   
-qclass_name => query_class_name
+qclass_name => query_class_name  
 qtype => query_type   
 qtype_name => query_type_name   
 rcode   
