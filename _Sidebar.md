@@ -56,6 +56,7 @@
   * [RC1](Elastic-RC1)
   * [ELSA to Elastic](ELSA-to-Elastic)
   * [Data Fields](Data-Fields)
+  * [Beats](Beats)
 
 ## Customizing for your network ##
   * [Network Configuration](NetworkConfiguration)
