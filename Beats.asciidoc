@@ -34,3 +34,6 @@ Linux: `/var/log/filebeat/filebeat`
 
 ### Data
 Beats data can be viewed via the `Beats` dashboard, (or through the selection of the `\*:logstash-beats-*` index pattern in `Discover`) in Kibana.
+
+### Encryption
+Beats communication with Elasticsearch/Logstash is `not encrypted` by default.  If you require encryption, please consult the appropriate Elastic documentation to configure the use of TLS.
