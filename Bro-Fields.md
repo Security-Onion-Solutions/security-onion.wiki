@@ -75,7 +75,7 @@ id.orig_p => source_port
 id.resp_h => destination_ip    
 id.resp_p => destination_port   
 proto => protocol      
-transaction_id   
+trans_id => transaction_id   
 rtt   
 query   
 qclass => query_class   
@@ -120,7 +120,7 @@ rx_hosts => destination_ip
 conn_uids => connection_uids   
 source   
 depth   
-analyzer   
+analyzers => analyzer   
 mime_type => mimetype   
 filename => file_name   
 duration   
@@ -135,7 +135,9 @@ parent_fuid
 md5   
 sha1   
 sha256   
-extracted   
+extracted  
+extracted_cutoff  
+extracted_size   
 
 #### ftp.log
 ------
@@ -156,10 +158,10 @@ mime_type => mimetype
 file_size   
 reply_code   
 reply_msg => reply_message   
-passive => data_channel_passive   
-orig_h => data_channel_source_ip   
-resp_h => data_channel_destination_ip   
-resp_h => data_channel_destination_port   
+data_channel.passive => data_channel_passive   
+data_channel.orig_h => data_channel_source_ip   
+data_channel.resp_h => data_channel_destination_ip   
+data_channel.resp_h => data_channel_destination_port   
 fuid   
 
 #### http.log
@@ -186,7 +188,7 @@ status_code
 status_message   
 info_code   
 info_msg => info_message   
-tags   
+tags (removed)   
 username => user   
 password   
 proxied   
@@ -208,10 +210,10 @@ id.orig_h => source_ip
 id.orig_p => source_port   
 id.resp_h => destination_ip    
 id.resp_p => destination_port   
-indicator   
-indicator_type    
-where => seen_where   
-node => seen_node   
+seen.indicator => indicator   
+seen.indicator_type => indicator_type    
+seen.where => seen_where   
+seen.node => seen_node   
 matched      
 sources    
 fuid   
@@ -256,7 +258,7 @@ service
 success => kerberos_success   
 error_msg => error_message   
 from => email_from   
-till    
+till => valid_till    
 cipher   
 forwardable      
 renewable      
@@ -310,7 +312,7 @@ id.resp_p => destination_port
 fuid   
 mime => file_mime_type   
 desc => file_description   
-protocol   
+proto => protocol   
 note => note   
 msg => msg   
 sub => sub_msg    
