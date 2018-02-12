@@ -26,6 +26,11 @@ curl -XDELETE http://localhost:9200/.kibana
 sudo so-elastic-configure-kibana
 ```
 
+Then clear Logstash:
+```
+sudo so-elastic-clear-queue
+```
+
 Finally, delete ElastAlert indices and template and restart ElastAlert:
 ```
 sudo docker stop so-elastalert
@@ -55,6 +60,11 @@ curl -XDELETE http://localhost:9200/.kibana
 sudo so-elastic-configure-kibana
 ```
 
+Then clear Logstash:
+```
+sudo so-elastic-clear-queue
+```
+
 Finally, delete ElastAlert indices and template and restart ElastAlert:
 ```
 sudo docker stop so-elastalert
@@ -80,6 +90,11 @@ Then delete the Kibana index and template:
 ```
 curl -XDELETE http://localhost:9200/_template/kibana
 curl -XDELETE http://localhost:9200/.kibana
+```
+
+Then clear Logstash:
+```
+sudo so-elastic-clear-queue
 ```
 
 Finally, delete ElastAlert indices and template and disable ElastAlert:
