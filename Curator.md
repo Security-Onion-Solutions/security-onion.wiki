@@ -8,30 +8,8 @@ From: https://www.elastic.co/guide/en/elasticsearch/client/curator/5.1/about.htm
 >  as needed.   
 >  3. Perform various actions on the items which remain in the actionable list.
 
-Curator runs as a Docker container within Security Onion, and, by default, is configured to perform a dry run of closing and deleting of indices after two days.
+Curator runs as a Docker container within Security Onion.  It runs every minute and is controlled by cron jobs defined in `/etc/cron.d/`.  When Curator completes an action, it logs such activity in a log file found in `/var/log/curator/curator.log`. 
 
-### Configuration
-The default configuration for Curator can be modified by making changes to the "action" files located in `/etc/curator/action`.
+Curator defaults to closing indices older than 30 days.  To modify this, change `CURATOR_CLOSE_DAYS` in `/etc/nsm/securityonion.conf`.
 
-When Curator completes an action, it logs such activity in a log file found in `/var/log/curator/curator.log`. 
-
-Curator runs every minute, and is controlled by cron jobs defined in `/etc/cron.d/`.
-
-To allow Curator to run without the `--dry-run` option, simply remove it from the respective `/etc/cron.d/curator-[action]` file.
-
-    #/etc/cron.d/curator-close
-    #
-    #crontab entry curator 'close' action
-
-    SHELL=/bin/sh
-    PATH=/usr/local/sbin:/usr/localbin:/sbin:/bin?usr/sbin:/usr/bin
-    0 1 * * * root docker exec so-curator curator --config /etc/curator/config/curator.yml 
-    /etc/curator/action/close.yml > /dev/null 2>&1
-
-
-To change the number of days for which Curator might close/delete indices modify the value for `unit_count` in the respective .yml file:
-
-      unit: days
-      unit_count: 7
-
-
+As your disk reaches capacity, Curator starts deleting old indices to prevent your disk from filling up.  To change the limit, modify `LOG_SIZE_LIMIT` in `/etc/nsm/securityonion.conf`.
