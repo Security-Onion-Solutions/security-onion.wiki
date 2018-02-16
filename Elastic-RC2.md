@@ -23,7 +23,7 @@ sudo soup
 
 Then restart services:
 ```
-sudo so-elastic-restart
+sudo so-restart
 ```
 
 ### Bro Logs
