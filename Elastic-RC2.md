@@ -21,14 +21,9 @@ First, update all packages:
 sudo soup
 ```
 
-Then restart Logstash (not necessary on forward-only sensors since they don't run Logstash):
+Then restart services:
 ```
-sudo docker restart so-logstash
-```
-
-Depending on when you update, you may also get new Bro packages and so you may need to restart Bro as well:
-```
-sudo nsm_sensor_ps-restart --only-bro
+sudo so-elastic-restart
 ```
 
 ### Bro Logs
