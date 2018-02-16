@@ -10,7 +10,7 @@ Experimental Setup is BLEEDING EDGE and TOTALLY UNSUPPORTED!
 - Experimental Setup may result in nausea, vomiting, or a burning sensation.
 
 ### NOT Officially Supported
-Performing an in-place upgrade from previous Alpha/Beta/RC releases to the current Release Candidate is NOT officially supported, but here are the steps you can try.  If you encounter any issues, please perform a fresh installation of the current Release Candidate.
+Performing an in-place upgrade from previous Alpha/Beta/RC releases to the current Release Candidate is NOT officially supported.  If you're currently running RC1, here are the steps you can try to update to RC2.  If you encounter any issues, please perform a fresh installation of the current Release Candidate.
 
 ### Update
 If you're updating a distributed deployment, please perform the following steps on the master server before upgrading any sensors.
@@ -23,4 +23,14 @@ sudo soup
 Then restart Logstash (not necessary on forward-only sensors since they don't run Logstash):
 ```
 sudo docker restart so-logstash
+```
+
+### Bro Logs
+Please note that RC2 configures Bro to output in JSON for higher performance and better parsing.  If for some reason you need the traditional Bro tab separate values (TSV) format, you can disable JSON:
+```
+sudo sed -i 's|@load json-logs|#@load json-logs|g' /opt/bro/share/bro/site/local.bro
+```
+and then restart Bro:
+```
+sudo nsm_sensor_ps-restart --only-bro
 ```
