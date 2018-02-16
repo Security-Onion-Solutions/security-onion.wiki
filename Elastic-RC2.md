@@ -39,7 +39,7 @@ Then restart Logstash:
 sudo docker restart so-logstash
 ```
 
-#### Sensors
+#### Sensors running Logstash
 Once the master is updated, then perform the following steps on each sensor.
 
 First, update all packages:
@@ -50,4 +50,12 @@ sudo soup
 Then restart Logstash:
 ```
 sudo docker restart so-logstash
+```
+
+#### Forward-only Sensors (not running Logstash)
+Once the master is updated, then perform the following steps on each sensor.
+
+First, update all packages:
+```
+sudo soup
 ```
