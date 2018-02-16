@@ -12,50 +12,15 @@ Experimental Setup is BLEEDING EDGE and TOTALLY UNSUPPORTED!
 ### NOT Officially Supported
 Performing an in-place upgrade from previous Alpha/Beta/RC releases to the current Release Candidate is NOT officially supported, but here are the steps you can try.  If you encounter any issues, please perform a fresh installation of the current Release Candidate.
 
-### Single Standalone Box
-
-If you're just upgrading a single standalone box, start with updating to the latest packages:
-```
-sudo soup
-```
-
-Then restart Logstash:
-```
-sudo docker restart so-logstash
-```
-
-### Distributed Deployment
-
-#### Master Server
-If you're upgrading a distributed deployment, please perform the following steps on the master server before upgrading any sensors.
+### Update
+If you're updating a distributed deployment, please perform the following steps on the master server before upgrading any sensors.
 
 First, update all packages:
 ```
 sudo soup
 ```
 
-Then restart Logstash:
+Then restart Logstash (not necessary on forward-only sensors since they don't run Logstash):
 ```
 sudo docker restart so-logstash
-```
-
-#### Sensors running Logstash
-Once the master is updated, then perform the following steps on each sensor.
-
-First, update all packages:
-```
-sudo soup
-```
-
-Then restart Logstash:
-```
-sudo docker restart so-logstash
-```
-
-#### Forward-only Sensors (not running Logstash)
-Once the master is updated, then perform the following steps on each sensor.
-
-First, update all packages:
-```
-sudo soup
 ```
