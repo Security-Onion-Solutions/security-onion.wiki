@@ -12,9 +12,10 @@ Experimental Setup is BLEEDING EDGE and TOTALLY UNSUPPORTED!
 ### NOT Officially Supported
 Performing an in-place upgrade from previous Alpha/Beta/RC releases to the current Release Candidate is NOT officially supported.  If you're currently running RC1, here are the steps you can try to update to RC2.  If you encounter any issues, please perform a fresh installation of the current Release Candidate.
 
-### Update
+### Distributed Deployments
 If you're updating a distributed deployment, please perform the following steps on the master server before upgrading any sensors.
 
+### Updating
 First, update all packages:
 ```
 sudo soup
