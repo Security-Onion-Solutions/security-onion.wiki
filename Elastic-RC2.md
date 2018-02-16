@@ -26,6 +26,11 @@ Then restart Logstash (not necessary on forward-only sensors since they don't ru
 sudo docker restart so-logstash
 ```
 
+Depending on when you update, you may also get new Bro packages and so you may need to restart Bro as well:
+```
+sudo nsm_sensor_ps-restart --only-bro
+```
+
 ### Bro Logs
 Please note that RC2 configures Bro to output in JSON for higher performance and better parsing.  If for some reason you need the traditional Bro tab separate values (TSV) format, you can disable JSON:
 ```
