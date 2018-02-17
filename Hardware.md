@@ -33,6 +33,8 @@ RAM usage is highly dependent on several variables:
   * the **actual amount of traffic** you're monitoring (example: you may be monitoring a 1Gbps link but it's only using 200Mbps most of the time)
   * the amount of packet loss that is "acceptable" to your organization
 
+For best performance, over provision RAM so that you can fully disable swap.
+
 The following RAM estimates are a rough guideline and assume that you're going to be running Snort/Suricata, Bro, and netsniff-ng (full packet capture) and want to minimize/eliminate packet loss.  Your mileage may vary!
 
 If you just want to quickly evaluate Security Onion in a VM, the bare minimum amount of RAM needed is 3GB.  More is obviously better!
