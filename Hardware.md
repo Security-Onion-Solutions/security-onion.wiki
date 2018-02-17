@@ -7,6 +7,8 @@ Like most IT systems, Security Onion has databases and those databases don't lik
 #### Elastic Stack
 If you're trying the new Elastic Stack Alpha Release, please note that the MINIMUM requirements are 2 CPU cores and 8GB RAM.
 
+We recommend placing all Elastic storage on SSD.  This includes `/nsm/elasticsearch` and `/nsm/logstash`.
+
 #### Standalone Deployments
 In a standalone deployment, you're running the master server components and the sensor components all on one box, so your hardware requirements will reflect that.
 
