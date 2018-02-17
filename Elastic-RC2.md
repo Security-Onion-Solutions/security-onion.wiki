@@ -27,7 +27,7 @@ sudo so-restart
 ```
 
 ### Bro Logs
-Please note that RC2 configures Bro to output in JSON for higher performance and better parsing.  If for some reason you need the traditional Bro tab separate values (TSV) format, you can disable JSON:
+Please note that RC2 configures Bro to output in JSON for higher performance and better parsing.  We recommend that most folks leave Bro configured for JSON output, but if for some reason you need the traditional Bro tab separate values (TSV) format, you can disable JSON:
 ```
 sudo sed -i 's|@load json-logs|#@load json-logs|g' /opt/bro/share/bro/site/local.bro
 ```
