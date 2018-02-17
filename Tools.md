@@ -12,7 +12,7 @@ Security Onion would like to thank the following open-source projects for their 
 <h4>Bro</h4>
 <a href='http://bro-ids.org/'><a href='http://bro-ids.org/'>http://bro-ids.org/</a></a><br>
 "Bro is a powerful network analysis framework that is much different from the typical IDS you may know."<br>
-https://github.com/Security-Onion-Solutions/security-onion/wiki/Bro  
+<a href='https://github.com/Security-Onion-Solutions/security-onion/wiki/Bro'>https://github.com/Security-Onion-Solutions/security-onion/wiki/Bro</a><br>  
 <br>
 <h4>chaosreader</h4>
 <a href='http://chaosreader.sourceforge.net/'><a href='http://chaosreader.sourceforge.net/'>http://chaosreader.sourceforge.net/</a></a><br>
