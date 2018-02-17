@@ -31,8 +31,9 @@ https://github.com/Security-Onion-Solutions/security-onion/wiki/Bro
 "dsniff is a collection of tools for network auditing and penetration testing. dsniff, filesnarf, mailsnarf, msgsnarf, urlsnarf, and webspy passively monitor a network for interesting data (passwords, e-mail, files, etc.). arpspoof, dnsspoof, and macof facilitate the interception of network traffic normally unavailable to an attacker (e.g, due to layer-2 switching). sshmitm and webmitm implement active monkey-in-the-middle attacks against redirected SSH and HTTPS sessions by exploiting weak bindings in ad-hoc PKI."<br>
 <br>
 <h4>Elastic Stack</h4>
-<a href='https://www.elastic.co/'>https://www.elastic.co/</a>
-The Elastic Stack consists of Elasticsearch, Logstash, and Kibana and replaces ELSA.
+<a href='https://www.elastic.co/'>https://www.elastic.co/</a><br>
+The Elastic Stack consists of Elasticsearch, Logstash, and Kibana and replaces ELSA.<br>
+<br>
 <h4>ELSA</h4>
 <a href='https://github.com/mcholste/elsa'>https://github.com/mcholste/elsa</a><br>
 "ELSA is a centralized syslog framework built on Syslog-NG, MySQL, and Sphinx full-text search. It provides a fully asynchronous web-based query interface that normalizes logs and makes searching billions of them for arbitrary strings as easy as searching the web. It also includes tools for assigning permissions for viewing the logs as well as email based alerts, scheduled queries, and graphing."<br>
