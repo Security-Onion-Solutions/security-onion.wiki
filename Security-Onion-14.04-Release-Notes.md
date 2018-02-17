@@ -7,6 +7,10 @@ https://github.com/Security-Onion-Solutions/security-onion/blob/master/Verify_IS
 
 - On the "Installation type" screen, you may want to select the "Use LVM" option, as this will automatically create a /boot partition at the beginning of the drive and will give you more flexibility later.  Check to see if the installer allocates a large amount of space to /home. If this is the case, you may want to shrink /home to give more space to /.
 
+- If prompted with an encrypt home folder or encrypt partition option, DO NOT enable this feature. 
+
+- If asked about automatic updates, DO NOT enable automatic updates. 
+
 - The Keyboard Layout screen may be larger than your screen resolution and so the Continue button may be off the screen to the right like this:  
 https://launchpadlibrarian.net/207213663/Screenshot_wilyi386deskmanual_2015-05-22_13%3A05%3A41.png  
 You can simply slide the window over until you see the Continue button.  For more information, please see:  
@@ -18,7 +22,7 @@ https://bugs.launchpad.net/ubuntu/+source/ubiquity/+bug/1458039
 
 - When you run Setup, the Quick Setup and Advanced Setup options have been renamed.  Quick Setup is now called Evaluation Mode.  Advanced Setup is now called Production Mode.  
 
-- When choosing Evaluation Mode, the following services are enabled by default: Snort, Bro, netsniff-ng, pcap_agent, snort_agent, barnyard2, ELSA, Xplico.  The following services are disabled by default: argus, prads, pads_agent, sancp_agent, http_agent. 
+- When choosing Evaluation Mode, the following services are enabled by default: Snort, Bro, netsniff-ng, pcap_agent, snort_agent, barnyard2, ELSA.  The following services are disabled by default: argus, prads, pads_agent, sancp_agent, http_agent. 
 
 - When choosing Production Mode, you then have the option of Best Practices or Custom.  Best Practices asks a smaller number of questions and chooses the services that most folks want (Snort, Bro, netsniff-ng, pcap_agent, snort_agent, barnyard2, ELSA, salt).  Custom asks all questions just as Advanced Setup used to.
 
