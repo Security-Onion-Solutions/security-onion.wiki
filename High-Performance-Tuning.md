@@ -1,6 +1,8 @@
 First, make sure you're following [Best Practices](Best-Practices).
 
 **Tune Disk/Memory**:   
+If you have plenty of RAM, disable swap altogether.
+
 Use `hdparm` to gather drive statistics and alter settings, as described here:   
 http://www.linux-magazine.com/Online/Features/Tune-Your-Hard-Disk-with-hdparm   
 
