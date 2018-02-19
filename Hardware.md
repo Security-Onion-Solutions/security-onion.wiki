@@ -5,7 +5,7 @@ For the last few years, our Ubuntu packages have been available in both 32-bit a
 Like most IT systems, Security Onion has databases and those databases don't like power outages or other ungraceful shutdowns.  To avoid power outages and having to manually repair databases, please consider a UPS.
 
 #### Elastic Stack
-If you're trying the new Elastic Stack Alpha Release, please note that the MINIMUM requirements are 2 CPU cores and 8GB RAM.
+If you're trying the new Elastic Stack, please note that the MINIMUM requirements are 2 CPU cores and 8GB RAM.  Those requirements increase as you monitor more traffic and consume more logs.
 
 We recommend placing all Elastic storage on SSD.  This includes `/nsm/elasticsearch` and `/nsm/logstash`.
 
