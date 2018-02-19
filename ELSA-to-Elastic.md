@@ -1,5 +1,5 @@
 ## Introduction
-For best results with the Elastic Stack, we recommend performing a fresh installation.  If, however, you need to perform an in-place upgrade from ELSA to the Elastic Stack, this page will provide an overview of steps necessary.
+The Elastic Stack typically requires more CPU and more RAM than ELSA.  In addition, you will most likely want SSD storage for Elastic data if at all possible.  For best results, we recommend performing a fresh installation on new hardware designed to meet these requirements.  If your ELSA hardware already meets these requirements and you really need to perform an in-place upgrade from ELSA to Elastic, this page will provide an overview of steps necessary.
 
 ## Warning
 The in-place upgrade process is still considered EXPERIMENTAL and so the usual warnings and disclaimers apply:
