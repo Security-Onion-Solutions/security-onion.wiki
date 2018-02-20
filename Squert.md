@@ -13,6 +13,13 @@ Squert is a PHP web interface to the [Sguil](Sguil) database and works best with
 ### Authentication
 Squert authenticates against the Sguil user database, so you should be able to login to Squert using the same username/password you use to login to Sguil.
 
+### Prepared Statements
+Squert was recently updated to use prepared statements:
+http://blog.securityonion.net/2018/01/security-advisory-for-squert.html
+
+If you start seeing "Prepared statement needs to be re-prepared" in /var/log/apache2/error.log, please see the following:
+https://github.com/Security-Onion-Solutions/security-onion/wiki/MySQLTuning#table_definition_cache
+
 ### Data Types
 Squert gives you access to the following data types:
   * [NIDS](NIDS) alerts
