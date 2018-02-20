@@ -28,5 +28,24 @@ file, restart Logstash and check the log(s) for errors:
 * Logstash logs can be found in `/var/log/logstash/`.
 * Logging configuration can be found in `/etc/logstash/log4j2.properties`.
 
+### Queue
+#### Memory-backed
+From: https://www.elastic.co/guide/en/logstash/current/persistent-queues.html
+> By default, Logstash uses in-memory bounded queues between pipeline stages (inputs → pipeline workers) to buffer events. > The size of these in-memory queues is fixed and not configurable.   
+
+#### Persistent
+From: https://www.elastic.co/guide/en/logstash/current/persistent-queues.html
+> In order to protect against data loss during abnormal termination, Logstash has a persistent queue feature which will > > store the message queue on disk. Persistent queues provide durability of data within Logstash.
+
+If you experience adverse effects using the default memory-backed queue, you can configure a disk-based persistent queue by un-remarking the following lines in `/etc/logstash/logstash.yaml`, modifying the values as appropriate, and restarting Logstash:
+
+    #queue.type: persisted
+    #queue.max_bytes: 1gb
+
+`sudo docker stop so-logstash && sudo so-elastic-start`
+
+More information:   
+https://www.elastic.co/guide/en/logstash/current/persistent-queues.html
+
 ### Data Fields   
 Logstash process Bro logs, syslog, IDS alerts, etc., formatting said data into many different data fields, as described on the [Data Fields](Data-Fields) page.
