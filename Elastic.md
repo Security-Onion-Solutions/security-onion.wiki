@@ -12,6 +12,9 @@ Each component has its own [Docker](Docker) image.
 You can get an idea of what this whole integration might look like at a high-level by viewing our [proposed architecture diagram](https://github.com/Security-Onion-Solutions/security-onion/wiki/Elastic-Architecture).   
 
 ### Blog Posts
+Release Candidate 2:<br>
+http://blog.securityonion.net/2018/02/security-onion-elastic-stack-release.html
+
 Release Candidate 1:<br>
 http://blog.securityonion.net/2018/01/security-onion-elastic-stack-release.html
 
@@ -56,10 +59,10 @@ Our Elastic integration is still considered EXPERIMENTAL and so the usual warnin
 - Experimental Setup may result in nausea, vomiting, or a burning sensation.
 
 ### Installation
-The easiest way to try the new Elastic integration is using our 14.04.5.7 (or newer) ISO image:
+The easiest way to try the new Elastic integration is using our 14.04.5.8 (or newer) ISO image:
 http://blog.securityonion.net/2018/01/security-onion-elastic-stack-release.html
 
-Alternatively, if you have an existing TEST installation or if you want to install using an ISO image other than our 14.04.5.7 (or newer), you can install the `securityonion-elastic` package and then run `so-elastic-download` as follows:
+Alternatively, if you have an existing TEST installation or if you want to install using an ISO image other than our 14.04.5.8 (or newer), you can install the `securityonion-elastic` package and then run `so-elastic-download` as follows:
 ```
 sudo soup
 sudo apt install securityonion-elastic
