@@ -27,7 +27,7 @@ The above command would increase the field limit for the `logstash-syslog-*` ind
 Keep in mind, this setting only applies to the current index, so when the index rolls over and a new one is created, your new settings will not apply.
 
 ##### Persistent
-If you need this change to be persistent, you can modify the "settings" stanza for the matched indices in `/etc/logstash/logstash-template.json`.
+If you need this change to be persistent, you can modify the `settings` stanza for the matched indices in `/etc/logstash/logstash-template.json`.
 
     "settings" : {
         "number_of_replicas": 0,
