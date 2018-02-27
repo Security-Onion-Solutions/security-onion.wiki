@@ -18,7 +18,7 @@ From: https://www.elastic.co/products/elasticsearch
   You may need to adjust the value for `ELASTICSEARCH_HEAP` depending on your system's performance (running `sudo so-elastic-restart` after).
 
 #### Field limit
-Security Onion currently utilizes the default field limit for Elasticsearch indices (1000).  If you receive error messages from Logstash, or you would simply like to increase this, you can do so with the following:
+Security Onion currently utilizes the default field limit for Elasticsearch indices (`1000`).  If you receive error messages from Logstash, or you would simply like to increase this, you can do so with the following:
 
 ##### Temporary
 `curl -XPUT -H'Content-Type: application/json' localhost:9200/logstash-syslog-*/_settings -d'{ "index.mapping.total_fields.limit": 2000 }'`
