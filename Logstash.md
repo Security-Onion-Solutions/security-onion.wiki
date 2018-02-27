@@ -47,5 +47,19 @@ If you experience adverse effects using the default memory-backed queue, you can
 More information:   
 https://www.elastic.co/guide/en/logstash/current/persistent-queues.html
 
+#### Dead Letter Queue
+If you want to check for dropped events, you can enable the dead letter queue.  This will write all records that are not able to make it into Elasticsearch into a sequentially-numbered file (for each start/restart of Logstash).   
+
+This can be achieved by adding the following to `/etc/logstash/logstash.yml`:   
+
+`dead_letter_queue.enable: true`
+
+and restarting Logstash:   
+
+`sudo docker stop so-logstash && sudo so-elastic-start`
+
+More information:    
+https://www.elastic.co/guide/en/logstash/current/dead-letter-queues.html
+
 ### Data Fields   
 Logstash process Bro logs, syslog, IDS alerts, etc., formatting said data into many different data fields, as described on the [Data Fields](Data-Fields) page.
