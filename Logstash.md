@@ -58,6 +58,8 @@ and restarting Logstash:
 
 `sudo docker stop so-logstash && sudo so-elastic-start`
 
+The dead letter queue files are located in `/nsm/logstash/dead_letter_queue/main/`.
+
 More information:    
 https://www.elastic.co/guide/en/logstash/current/dead-letter-queues.html
 
