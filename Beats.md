@@ -33,7 +33,7 @@ Linux: `/var/log/filebeat/filebeat`
 `C:\\Program Files\Winlogbeat\winlogbeat.log`   
 
 ### Data
-Beats data can be viewed via the `Beats` dashboard, (or through the selection of the `\*:logstash-beats-*` index pattern in `Discover`) in Kibana.
+Beats data can be viewed via the `Beats` dashboard, (or through the selection of the `*:logstash-beats-*` index pattern in `Discover`) in Kibana.
 
 If you access the Beats dashboard and see logs but the visualizations have errors, you may need to refresh the `logstash-beats-*` field list as follows:
 - On the sidebar on the left, click `Management`.
