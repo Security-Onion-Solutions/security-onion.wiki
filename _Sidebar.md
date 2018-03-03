@@ -53,6 +53,7 @@
   * [FreqServer](FreqServer)
   * [DomainStats](DomainStats)
   * [Docker](Docker)
+  * [Redis](Redis)
   * [Alpha to Beta](Elastic-Alpha-to-Beta)
   * [Beta to RC1](Elastic-RC1)
   * [RC1 to RC2](Elastic-RC2)
