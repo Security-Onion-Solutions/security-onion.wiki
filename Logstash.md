@@ -6,27 +6,44 @@ From https://www.elastic.co/products/logstash :
 >Logstash is an open source, server-side data processing pipeline that ingests data from a multitude of sources simultaneously, transforms it, and then sends it to your favorite “stash".
 ### Configuration
 
-* Configuration files for Logstash can be found in `/etc/logstash/`.
+#### Performance
+`pipeline.workers`   
+> The number of workers that will, in parallel, execute the filter and output stages of the pipeline. If you find that events are backing up, or that the CPU is not saturated, consider increasing this number to better utilize machine processing power.  
 
-* Configuration files for custom parsing can be placed in `/etc/logstash/conf.d/`.   
+https://www.elastic.co/guide/en/logstash/current/logstash-settings-file.html
+   
+
+This setting can be adjusted in `/etc/logstash/logstash.yml`.
+
+`LOGSTASH_HEAP`    
+     
+By default, if total available memory is 8GB or greater, `LOGSTASH_HEAP` in `/etc/nsm/securityonion.conf` is configured (during setup) to equal 25% of available memory, but no greater than 31GB.
+
+See https://www.elastic.co/guide/en/elasticsearch/guide/current/heap-sizing.html#compressed_oops for more details.  
+
+You may need to adjust the value for `LOGSTASH_HEAP` depending on your system's performance (running `sudo so-elastic-restart` after).
+
+#### Parsing     
+Configuration files for custom parsing can be placed in `/etc/logstash/custom`.  These will automatically get copied over to `/etc/logstash/conf.d` during the starting of Logstash.
+   
 After adding your custom configuration 
-file, restart Logstash and check the log(s) for errors:
+file(s), restart Logstash and check the log(s) for errors:
 
   `sudo docker restart so-logstash && sudo tail -f /var/log/logstash/logstash.log`
 
-* Other configuration options for Logstash can be found in `/etc/nsm/securityonion.conf`.
 
+#### Logging
+Log file settings can be adjusted in `/etc/logstash/log4j2.properties`.  Currently, logs are set to rollover daily, and configured to be deleted after 7 days.    
+
+#### `/etc/nsm/securityonion.conf`     
 * By default, if total available memory is 8GB or greater, `LOGSTASH_HEAP` in `/etc/nsm/securityonion.conf` is configured (during setup) to equal 25% of available memory, but no greater than 31GB.
 
   See https://www.elastic.co/guide/en/elasticsearch/guide/current/heap-sizing.html#compressed_oops for more details.  
 
   You may need to adjust the value for `LOGSTASH_HEAP` depending on your system's performance (running `sudo so-elastic-restart` after).
 
-* Logstash `pipeline.workers` can be adjusted in `/etc/logstash/logstash.yml`.
-* Logstash `queue.max_bytes` can be adjusted in `/etc/logstash/logstash.yml`.
-
-* Logstash logs can be found in `/var/log/logstash/`.
-* Logging configuration can be found in `/etc/logstash/log4j2.properties`.
+#### Options
+You can specify your own custom options to be appended to the Logstash startup command, by editing `LOGSTASH_OPTIONS` in `/etc/nsm/securityonion.conf`.
 
 ### Queue
 #### Memory-backed
@@ -47,6 +64,8 @@ If you experience adverse effects using the default memory-backed queue, you can
 More information:   
 https://www.elastic.co/guide/en/logstash/current/persistent-queues.html
 
+##### Queue Max Bytes  
+>The total capacity of the queue in number of bytes. Make sure the capacity of your disk drive is greater than the value >you specify here. If both queue.max_events and queue.max_bytes are specified, Logstash uses whichever criteria is reached >first.
 #### Dead Letter Queue
 If you want to check for dropped events, you can enable the dead letter queue.  This will write all records that are not able to make it into Elasticsearch into a sequentially-numbered file (for each start/restart of Logstash).   
 
@@ -65,3 +84,6 @@ https://www.elastic.co/guide/en/logstash/current/dead-letter-queues.html
 
 ### Data Fields   
 Logstash process Bro logs, syslog, IDS alerts, etc., formatting said data into many different data fields, as described on the [Data Fields](Data-Fields) page.
+
+### Log   
+The Logstash log is located at `/var/log/logstash/logstash.log`.
