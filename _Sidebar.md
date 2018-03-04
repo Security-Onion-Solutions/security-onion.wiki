@@ -37,6 +37,7 @@
   * [Full Packet Capture](netsniff-ng)
 
 ## Host Visibility ##
+  * [Beats](Beats)
   * [OSSEC HIDS](OSSEC)
   * [Sysmon](Sysmon)
   * [Autoruns](Autoruns)
