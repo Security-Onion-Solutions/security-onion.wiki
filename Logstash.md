@@ -31,6 +31,19 @@ file(s), restart Logstash and check the log(s) for errors:
 
   `sudo docker restart so-logstash && sudo tail -f /var/log/logstash/logstash.log`
 
+#### Mapping Templates
+Logstash loads default mapping templates for Elasticsearch to use from `/etc/logstash`.  
+
+The two templates currently being used include:    
+
+`logstash-template.json` - applies to `logstash-*` indices 
+
+`beats-template.json` - applies to `logstash-beats-*` indices     
+
+
+You can check to see if these templates are loaded by typing something like the following at a command prompt:
+
+`curl localhost:9200/_template/logstash?pretty` 
 
 #### Logging
 Log file settings can be adjusted in `/etc/logstash/log4j2.properties`.  Currently, logs are set to rollover daily, and configured to be deleted after 7 days.    
