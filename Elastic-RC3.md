@@ -13,7 +13,7 @@ Experimental Setup is BLEEDING EDGE and TOTALLY UNSUPPORTED!
 Performing an in-place upgrade from previous Alpha/Beta/RC releases to the current Release Candidate is NOT officially supported.  If you're currently running RC2, here are the steps you can try to update to RC3.  If you encounter any issues, please perform a fresh installation of the current Release Candidate.
 
 ### Distributed Deployments
-If you're updating a distributed deployment, please perform the following steps on the master server before upgrading any sensors.
+If you're updating a distributed deployment, please perform the following steps on the master server before upgrading any nodes.  Any nodes running logstash/elasticsearch will need to perform these steps as well.
 
 ### Updating
 First, delete logstash templates before updating:
