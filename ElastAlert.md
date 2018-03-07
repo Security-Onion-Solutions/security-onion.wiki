@@ -25,8 +25,11 @@ To have ElastAlert send to email, we could do something like the following:
     alert:
     - "email"
     email:
-    - "youremail@example.com"   
-
+    - "youremail@yourcompany.com"
+    smtp_host: "your_company_smtp_server"
+    smtp_port: 25
+    from_addr: "elastalert@yourcompany.com"
+   
 #### Email - External
 If we need to use an external email provider like Gmail, we can add something like the following:
 
