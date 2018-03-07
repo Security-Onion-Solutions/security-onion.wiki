@@ -8,7 +8,7 @@ The Twitter hashtag is #socAugusta:
 https://twitter.com/search?q=socaugusta
 
 ### Security Onion Conference 2018
-Stay tuned for more information about Security Onion Conference 2018!
+Security Onion Conference 2018 is scheduled for Friday, October 19, 2018 in beautiful Augusta GA! Please mark your calendars!
 
 ### Security Onion Conference 2017
 
