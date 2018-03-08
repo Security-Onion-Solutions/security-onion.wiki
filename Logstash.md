@@ -29,7 +29,7 @@ Configuration files for custom parsing can be placed in `/etc/logstash/custom`. 
 After adding your custom configuration 
 file(s), restart Logstash and check the log(s) for errors:
 
-  `sudo docker restart so-logstash && sudo tail -f /var/log/logstash/logstash.log`
+  `sudo docker stop so-logstash && sudo so-elastic-start && sudo tail -f /var/log/logstash/logstash.log`
 
 #### Mapping Templates
 Logstash loads default mapping templates for Elasticsearch to use from `/etc/logstash`.  
