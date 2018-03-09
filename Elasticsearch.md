@@ -49,18 +49,25 @@ Note, that the change to the field limit will not occur immediately -- only upon
 
 
 ### Distributed
-Security Onion implements distributed deployments using Elasticsearch's [cross cluster search](https://www.elastic.co/guide/en/elasticsearch/reference/current/modules-cross-cluster-search.html).  When you run Setup and choose Sensor, it will create a local Elasticsearch instance and then configure the master server to query that instance (similar to ELSA distributed deployments).  This is done by constructing an autossh tunnel from the sensor to the master server, configuring reverse port forwarding to allow the master server to connect to the local Elasticsearch instance, and updating _cluster/settings on the master server so that it will query the local Elasticsearch instance.
+#### Forward Nodes
+When using a `forward node`, Elastic Stack components are not installed.  Syslog-NG forwards all logs to Logstash on the master server via an autossh tunnel.
 
-#### Removing a sensor
+#### Heavy Nodes
+When using a `heavy node`, Security Onion implements distributed deployments using Elasticsearch's [cross cluster search](https://www.elastic.co/guide/en/elasticsearch/reference/current/modules-cross-cluster-search.html).  When you run Setup and choose `Heavy Node`, it will create a local Elasticsearch instance and then configure the master server to query that instance (similar to ELSA distributed deployments).  This is done by constructing an autossh tunnel from the heavy node to the master server, configuring reverse port forwarding to allow the master server to connect to the local Elasticsearch instance, and updating _cluster/settings on the master server so that it will query the local Elasticsearch instance.
 
-If you need to remove a sensor from your cross cluster search configuration, send the following to Elasticsearch on your master server (replacing "sensor2" with the actual sensor you'd like to remove and noting that null must be in square brackets):
+#### Storage Nodes
+Storage nodes extend the storage and processing capabilities of the master server, and run Elasticsearch, Logstash, and Curator.  Just like heavy nodes, storage nodes are added to the master's cluster search configuration, so the data that resides on the nodes can be queried from the master.
+
+#### Removing a node from the master
+
+If you need to remove a node (such as a `heavy node` or a `storage node`) from your cross cluster search configuration, send the following to Elasticsearch on your master server (replacing "node1" with the actual node you'd like to remove and noting that null must be in square brackets):
 ```
 PUT _cluster/settings
 {
 "persistent": {
 "search": {
 "remote": {
-"sensor2": {
+"node1": {
 "seeds": [null]
 }
 }
