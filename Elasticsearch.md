@@ -56,7 +56,7 @@ When using a `forward node`, Elastic Stack components are not installed.  Syslog
 When using a `heavy node`, Security Onion implements distributed deployments using Elasticsearch's [cross cluster search](https://www.elastic.co/guide/en/elasticsearch/reference/current/modules-cross-cluster-search.html).  When you run Setup and choose `Heavy Node`, it will create a local Elasticsearch instance and then configure the master server to query that instance (similar to ELSA distributed deployments).  This is done by constructing an autossh tunnel from the heavy node to the master server, configuring reverse port forwarding to allow the master server to connect to the local Elasticsearch instance, and updating _cluster/settings on the master server so that it will query the local Elasticsearch instance.
 
 #### Storage Nodes
-Storage nodes extend the storage and processing capabilities of the master server, and run Elasticsearch, Logstash, and Curator.  Just like heavy nodes, storage nodes are added to the master's cluster search configuration, so the data that resides on the nodes can be queried from the master.
+`Storage nodes` extend the storage and processing capabilities of the master server, and run Elasticsearch, Logstash, and Curator.  Just like heavy nodes, storage nodes are added to the master's cluster search configuration, so the data that resides on the nodes can be queried from the master.
 
 #### Removing a node from the master
 
