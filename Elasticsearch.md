@@ -53,7 +53,7 @@ Note, that the change to the field limit will not occur immediately -- only upon
 The `master server` runs it's own local copy of Elasticsearch, which manages cross-cluster search configuration for the deployment.  This includes configuration for `heavy nodes` and `storage nodes` (where applicable), but not `forward nodes`, as they do not run Elastic Stack components.
 
 #### Forward Nodes
-When using a `forward node`, Elastic Stack components are not installed.  Syslog-NG forwards all logs to Logstash on the master server via an autossh tunnel.
+When using a `forward node`, Elastic Stack components are not installed.  Syslog-NG forwards all logs to Logstash on the master server via an autossh tunnel, where they are stored in Elasticsearch on the master server, or forwarded to storage node's Elasticsearch instance (if the master server has been configured to use a storage node).  From there, the data can be queried through the use of cross-cluster search.
 
 #### Heavy Nodes
 When using a `heavy node`, Security Onion implements distributed deployments using Elasticsearch's [cross cluster search](https://www.elastic.co/guide/en/elasticsearch/reference/current/modules-cross-cluster-search.html).  When you run Setup and choose `Heavy Node`, it will create a local Elasticsearch instance and then configure the master server to query that instance (similar to ELSA distributed deployments).  This is done by constructing an autossh tunnel from the heavy node to the master server, configuring reverse port forwarding to allow the master server to connect to the local Elasticsearch instance, and updating _cluster/settings on the master server so that it will query the local Elasticsearch instance.
