@@ -5,3 +5,6 @@ To see how many logs are in the redis queue:
 ```
 redis-cli LLEN logstash:redis
 ```
+
+If the queue is backed up and doesn't seem to be draining, try stopping Logstash on the master server, and see if it drains.
+`sudo docker stop so-logstash && watch 'redis-cli llen logstash-redis'`
