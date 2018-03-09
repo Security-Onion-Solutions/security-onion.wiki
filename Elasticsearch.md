@@ -49,6 +49,9 @@ Note, that the change to the field limit will not occur immediately -- only upon
 
 
 ### Distributed
+#### Master
+The `master server` runs it's own local copy of Elasticsearch, which manages cross-cluster search configuration for the deployment.  This includes configuration for `heavy nodes` and `storage nodes` (where applicable), but not `forward nodes`, as they do not run Elastic Stack components.
+
 #### Forward Nodes
 When using a `forward node`, Elastic Stack components are not installed.  Syslog-NG forwards all logs to Logstash on the master server via an autossh tunnel.
 
