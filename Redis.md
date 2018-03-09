@@ -8,3 +8,5 @@ redis-cli LLEN logstash:redis
 
 If the queue is backed up and doesn't seem to be draining, try stopping Logstash on the master server, and see if it drains.
 `sudo docker stop so-logstash && watch 'redis-cli llen logstash-redis'`
+
+If the Redis queue looks okay, but you are still having issues with logs getting indexed into Elasticsearch, you will want to check the Logstash statistics on the storage node(s).
