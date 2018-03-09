@@ -88,6 +88,9 @@ The dead letter queue files are located in `/nsm/logstash/dead_letter_queue/main
 More information:    
 https://www.elastic.co/guide/en/logstash/current/dead-letter-queues.html
 
+#### Redis
+When using storage nodes, Logstash on the master server outputs to [Redis](Redis) (on the master server).  Redis queues events from the Logstash output (on the master) and the Logstash input on the storage node(s) pull(s) from Redis.  If you notice new events aren't making it into Kibana, you may want to first check Logstash on the master, then the redis [queue](Redis#queue).
+
 ### Data Fields   
 Logstash process Bro logs, syslog, IDS alerts, etc., formatting said data into many different data fields, as described on the [Data Fields](Data-Fields) page.
 
