@@ -21,21 +21,21 @@ FreqServer's logs can be found in `/var/log/freq_server/`.
 
 ### Kibana
 
-You can find FreqServer data on the DNS, HTTP, SSL, and X.509 dashboards.  
+You can find FreqServer data on the Frequency Analysis dashboard.  
 
-#### DNS Dashboard
+#### DNS Frequency Analysis
 ![freq1-dns](https://user-images.githubusercontent.com/1659467/30856300-e60be17a-a285-11e7-87fc-acc27665cd7e.PNG)
 ![freq2-dns](https://user-images.githubusercontent.com/1659467/30856292-e5d0b186-a285-11e7-875e-7e55c4684507.PNG)
 
-#### HTTP Dashboard
+#### HTTP Frequency Analysis
 ![freq3-http](https://user-images.githubusercontent.com/1659467/30856293-e5d0d47c-a285-11e7-8c91-af45cab8276e.PNG)
 
-#### SSL Dashboard
+#### SSL Frequency Analysis
 ![freq4-ssl](https://user-images.githubusercontent.com/1659467/30856295-e5d1014a-a285-11e7-9dd4-19a2844dc824.PNG)
 ![freq5-ssl](https://user-images.githubusercontent.com/1659467/30856296-e5d1f320-a285-11e7-8892-86f6a0f599f1.PNG)
 ![freq6-ssl](https://user-images.githubusercontent.com/1659467/30856294-e5d0dd0a-a285-11e7-8186-179e52c49383.PNG)
 
-#### X.509 Dashboard
+#### X.509 Frequency Analysis
 ![freq7-x509](https://user-images.githubusercontent.com/1659467/30856297-e5e2bbc4-a285-11e7-9cc4-87781d3d7768.PNG)
 ![freq8-x509](https://user-images.githubusercontent.com/1659467/30856299-e5e41500-a285-11e7-937b-dda97690c386.PNG)
 ![freq9-x509](https://user-images.githubusercontent.com/1659467/30856298-e5e2f9f4-a285-11e7-9c95-b24f44199701.PNG)
