@@ -47,5 +47,5 @@ https://github.com/SMAPPER/docker_domain_stats
 DomainStats logs can be found in `/var/log/domain_stats/`.
 
 ### Kibana
-You can find DomainStats data by going to the DNS dashboard in Kibana:
+You can find DomainStats data by going to the Domain Stats dashboard in Kibana:
 ![domain1-dns](https://user-images.githubusercontent.com/1659467/30856291-e5c2d8e0-a285-11e7-9230-36c190329be7.PNG)
