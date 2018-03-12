@@ -4,7 +4,7 @@ From https://technet.microsoft.com/en-us/sysinternals/bb963902.aspx:
 
 ### Integration
 #### OSSEC
-Currently, our Autoruns dashboard in Kibana works only with Autoruns logs shipped via OSSEC. If you are trying to ship Autoruns logs via Winlogbeat, you can create a custom dashboard and visualizations that refrence the logstash-beats-* indices, or view Autoruns logs via the Beats dashboard.
+Currently, our Autoruns dashboard in Kibana works only with Autoruns logs shipped via OSSEC. If you are trying to ship Autoruns logs via Winlogbeat, you can create a custom dashboard and visualizations that reference the `logstash-beats-*` indices, or view Autoruns logs via the `Beats` dashboard.
 
 #### Pertinax
 Josh Brower developed a great project called Pertinax to normalize autoruns data and integrate it into Security Onion:  
