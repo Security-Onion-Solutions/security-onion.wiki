@@ -27,6 +27,9 @@ Squert authenticates against the Sguil user database, so you should be able to l
 #### ELSA ####
 ELSA authenticates against the Sguil user database, so you should be able to login to ELSA using the same username/password you use to login to Sguil.
 
+#### Kibana ####
+When you access Kibana, you are prompted to login using Apache Single Sign On (SSO).  This SSO authenticates against the Sguil user database, so you should be able to login to Kibana using the same username/password you use to login to Sguil.
+
 #### MySQL ####
 The MySQL root password is null to allow the NSMnow administration scripts to add/delete sensors properly. MySQL only allows connections from localhost.  If you need to look at the database manually, you can do so like this:
 ```
@@ -36,6 +39,8 @@ sudo mysql --defaults-file=/etc/mysql/debian.cnf
 #### Xplico ####
 Xplico's default credentials are listed here:
 http://wiki.xplico.org/doku.php?id=interface
+
+Please note that Xplico is no longer included in Security Onion by default and will reach EOL soon.
 
 #### Snorby ####
 **Please note**: Snorby has been removed in the new Security Onion 14.04, but this note is left here for legacy documentation purposes.<br/><br/>
