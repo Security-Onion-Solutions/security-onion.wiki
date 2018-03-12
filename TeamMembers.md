@@ -19,6 +19,7 @@ Most of our code is on github.  Please feel free to submit pull requests!
 #### Thanks
 The following folks have made significant contributions to Security Onion.  Thanks!
   * Wes Lambert
+  * Mike Reeves
   * Phil Plantamura
   * Scott Runnels
   * Brad Shoop
