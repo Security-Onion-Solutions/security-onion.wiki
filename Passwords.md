@@ -40,7 +40,8 @@ sudo mysql --defaults-file=/etc/mysql/debian.cnf
 Xplico's default credentials are listed here:
 http://wiki.xplico.org/doku.php?id=interface
 
-Please note that Xplico is no longer included in Security Onion by default and will reach EOL soon.
+Please note that Xplico is no longer included in Security Onion by default and will reach EOL soon:<br>
+https://securityonion.net/wiki/xplico
 
 #### Snorby ####
 **Please note**: Snorby has been removed in the new Security Onion 14.04, but this note is left here for legacy documentation purposes.<br/><br/>
