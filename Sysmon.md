@@ -7,7 +7,7 @@ Josh Brower wrote a great paper on integrating sysmon into Security Onion:
 https://digital-forensics.sans.org/community/papers/gcfa/sysmon-enrich-security-onions-host-level-capabilities_10612
 
 #### OSSEC
-Currently, our Sysmon dashboard in Kibana works only with Sysmon logs shipped via OSSEC. If you are trying to ship Sysmon logs via Winlogbeat, you can create a custom dashboard and visualizations that refrence the `logstash-beats-*` indices, or view Sysmon logs via the `Beats` dashboard.
+Currently, our Sysmon dashboard in Kibana works only with Sysmon logs shipped via OSSEC. If you are trying to ship Sysmon logs via Winlogbeat, you can create a custom dashboard and visualizations that reference the `logstash-beats-*` indices, or view Sysmon logs via the `Beats` dashboard.
 
 ### Configuration
 SwiftOnSecurity has a great sysmon config file to use as a starting point:  
