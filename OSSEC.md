@@ -26,6 +26,8 @@ this from occurring:<br/>
 #### Tuning OSSEC Rules
 You can add new rules and modify existing rules in /var/ossec/rules/local_rules.xml.
 
+OSSEC alerts of a level of `5` or greater will be populated in the Sguil database, and viewable via Sguil and/or Squert.  If you would like to change the level for which alerts are send to sguild, you can modify the value for `OSSEC_AGENT_LEVEL` in `/etc/nsm/securityonion.conf` and restart NSM services. 
+
 #### Adding Agents ####
 
 The OSSEC agent is cross platform and you can download agents for Windows/Unix/Linux/FreeBSD from the OSSEC website.  Once you've installed the OSSEC agent on the host(s) to be monitored, then perform the steps defined here:
