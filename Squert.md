@@ -17,7 +17,7 @@ Squert authenticates against the Sguil user database, so you should be able to l
 Squert was recently updated to use prepared statements:
 http://blog.securityonion.net/2018/01/security-advisory-for-squert.html
 
-If you start seeing "Prepared statement needs to be re-prepared" in /var/log/apache2/error.log, please see the following:
+If you start seeing "Prepared statement needs to be re-prepared" in `/var/log/apache2/error.log`, please see the following:
 https://github.com/Security-Onion-Solutions/security-onion/wiki/MySQLTuning#table_definition_cache
 
 ### Data Types
