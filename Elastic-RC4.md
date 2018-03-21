@@ -31,6 +31,17 @@ Next, update to new packages and images:
 sudo soup
 ```
 
+If your hostname has capital letters in it, remove the old listing in `_cluster/settings`.  For example, suppose that your hostname is `SecurityOnion`.  You would have previously had an entry in `_cluster/settings` for `SecurityOnion`.  Our new standard is to lowercase these settings so you'll now have a new entry for `securityonion`.  You'll need to remove the old `SecurityOnion` entry.  Paste the following into Kibana Dev Tools (replacing "SecurityOnion" with the actual node you'd like to remove and noting that null must be in square brackets):
+```
+PUT _cluster/settings
+{
+"persistent": {
+"search": {
+"remote": {
+"SecurityOnion": {
+"seeds": null}}}}}
+```
+
 Remove all so-crossclustercheck references:
 ```
 sudo rm -f /etc/cron.d/crossclustercheck
