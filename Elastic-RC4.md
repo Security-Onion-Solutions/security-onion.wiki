@@ -42,18 +42,10 @@ Finally, if you have mapping conflicts in Kibana, then delete old indices (this 
 curl -XDELETE localhost:9200/logstash-*
 ```
 
-### Update _cluster/settings
-If you're running a master server and one or more nodes, then once all nodes have been updated using the steps above, log into Kibana, click Dev Tools, and then paste the following:
+### Updating _cluster/settings
+Once all nodes have been updated using the steps above, log into Kibana, click Dev Tools, and then paste the following:
 ```
 GET _cluster/settings
-```
-
-Any remote nodes will need to be updated with a new option called `skip_unavailable` (this replaces our old so-crossclustercheck workaround).  So for each remote node, paste the following (replacing "remotenode1" with the name of the node you're updating):
-```
-PUT _cluster/settings
-{
-"persistent": {
-"search.remote.remotenode1.skip_unavailable": true}}
 ```
 
 If any of your node names have capital letters in them, remove the old listing in `_cluster/settings`.  For example, suppose that your hostname is `SecurityOnion`.  You would have previously had an entry in `_cluster/settings` for `SecurityOnion`.  Our new standard is to lowercase these settings so you'll now have a new entry for `securityonion`.  You'll need to remove the old `SecurityOnion` entry.  Paste the following into Kibana Dev Tools (replacing "SecurityOnion" with the actual node you'd like to remove and noting that null must be in square brackets):
@@ -66,3 +58,12 @@ PUT _cluster/settings
 "SecurityOnion": {
 "seeds": null}}}}}
 ```
+
+Any remote nodes will need to be updated with a new option called `skip_unavailable` (this replaces our old so-crossclustercheck workaround).  So for each remote node, paste the following (replacing "remotenode1" with the name of the node you're updating):
+```
+PUT _cluster/settings
+{
+"persistent": {
+"search.remote.remotenode1.skip_unavailable": true}}
+```
+
