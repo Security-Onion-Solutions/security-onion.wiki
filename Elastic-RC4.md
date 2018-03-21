@@ -68,4 +68,4 @@ PUT _cluster/settings
 "search.remote.remotenode1.skip_unavailable": true}}
 ```
 
-When finished, you should have one entry for the master server and one entry for each remote node and all entries should be lowercase.
+When finished, `GET _cluster/settings` should show one entry for the master server and one entry for each remote node and all entries should be lowercase.
