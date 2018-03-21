@@ -15,6 +15,13 @@ Here are a few tips from https://www.elastic.co/blog/how-many-shards-should-i-ha
 
 >TIP: The number of shards you can hold on a node will be proportional to the amount of heap you have available, but there is no fixed limit enforced by Elasticsearch. A good rule-of-thumb is to ensure you keep the number of shards per node below 20 to 25 per GB heap it has configured. A node with a 30GB heap should therefore have a maximum of 600-750 shards, but the further below this limit you can keep it the better. This will generally help the cluster stay in good health.
 
+To see your existing shards:
+```
+curl localhost:9200/_cat/shards
+```
+
+To modify your number of shards, you can change `number_of_shards` in `/etc/logstash/*-template.json` and then restart Logstash.
+
 #### Files
 * Configuration files for Elasticsearch can be found in `/etc/elasticsearch/`.
 
