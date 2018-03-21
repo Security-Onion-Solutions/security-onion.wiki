@@ -7,6 +7,9 @@ From: https://www.elastic.co/products/elasticsearch
 
 ### Configuration
 #### Shards
+From https://www.elastic.co/guide/en/elasticsearch/reference/current/_basic_concepts.html:
+>Each Elasticsearch shard is a Lucene index. There is a maximum number of documents you can have in a single Lucene index. As of LUCENE-5843, the limit is 2,147,483,519 (= Integer.MAX_VALUE - 128) documents.
+
 Here are a few tips from https://www.elastic.co/blog/how-many-shards-should-i-have-in-my-elasticsearch-cluster:
 
 >TIP: Avoid having very large shards as this can negatively affect the cluster's ability to recover from failure. There is no fixed limit on how large shards can be, but a shard size of 50GB is often quoted as a limit that has been seen to work for a variety of use-cases.
