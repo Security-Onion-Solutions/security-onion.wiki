@@ -1,3 +1,5 @@
+PLEASE NOTE!  RC4 has not been released yet!
+
 ### Warning
 Our Elastic integration is still considered experimental and so the usual warnings and disclaimers apply:
 
