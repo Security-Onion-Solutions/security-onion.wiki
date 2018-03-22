@@ -51,7 +51,7 @@ GET _cluster/settings
 ```
 The output pane on the right will then display `_cluster/settings` which will list the master server and any remote nodes.
 
-If any of your hostnames have capital letters, you may see duplicate entries for them.  For example, suppose that your hostname is `SecurityOnion`.  You would have previously had an entry in `_cluster/settings` for `SecurityOnion`.  Our new standard is to lowercase these settings so you'll now have a new entry for `securityonion`.  You'll need to remove the old `SecurityOnion` entry.  Paste the following into Dev Tools (replacing "SecurityOnion" with the actual node name you'd like to remove):
+If any of your hostnames have capital letters, you may see duplicate entries for them.  For example, suppose that your hostname is `SecurityOnion`.  You would have previously had an entry in `_cluster/settings` for `SecurityOnion`.  Our new standard is to lowercase these settings so you'll now have a new entry for `securityonion`.  You'll need to remove the old `SecurityOnion` entry.  Paste the following into Dev Tools and replace "SecurityOnion" with the actual node name you'd like to remove:
 ```
 PUT _cluster/settings
 {
@@ -62,7 +62,7 @@ PUT _cluster/settings
 "seeds": null}}}}}
 ```
 
-Also, any remote nodes (heavy nodes or storage nodes) will need to be updated with a new option called `skip_unavailable` (this replaces our old `so-crossclustercheck` workaround).  So for each remote node, paste the following (replacing `remotenode1` with the name of the node you're updating):
+Also, any remote nodes (heavy nodes or storage nodes) will need to be updated with a new option called `skip_unavailable` (this replaces our old `so-crossclustercheck` workaround).  So for each remote node, paste the following and replace `remotenode1` with the name of the node you're updating:
 ```
 PUT _cluster/settings
 {
