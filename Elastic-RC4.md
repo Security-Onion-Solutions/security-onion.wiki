@@ -62,7 +62,7 @@ PUT _cluster/settings
 "seeds": null}}}}}
 ```
 
-Also, any remote nodes (heavy nodes or storage nodes) will need to be updated with a new option called `skip_unavailable` (this replaces our old so-crossclustercheck workaround).  So for each remote node, paste the following (replacing "remotenode1" with the name of the node you're updating):
+Also, any remote nodes (heavy nodes or storage nodes) will need to be updated with a new option called `skip_unavailable` (this replaces our old `so-crossclustercheck` workaround).  So for each remote node, paste the following (replacing `remotenode1` with the name of the node you're updating):
 ```
 PUT _cluster/settings
 {
@@ -70,4 +70,4 @@ PUT _cluster/settings
 "search.remote.remotenode1.skip_unavailable": true}}
 ```
 
-When finished, `GET _cluster/settings` should show one entry for the master server and one entry for each remote node and all entries should be lowercase.
+When finished, `GET _cluster/settings` should show one entry for the master server and one entry for each remote node.  Remote nodes should show `"skip_unavailable": "true"` and all entries should be lowercase.
