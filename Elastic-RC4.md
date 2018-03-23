@@ -1,4 +1,6 @@
-PLEASE NOTE!  RC4 is still in testing and has not been released yet!  Docker images for Elastic 6.2.3 and securityonion-elastic - 20180130-1ubuntu1securityonion75 are scheduled for public release on Monday 3/26.
+PLEASE NOTE!  RC4 is still in testing and has not been released yet!  
+
+Docker images for Elastic 6.2.3 and securityonion-elastic - 20180130-1ubuntu1securityonion75 are scheduled for public release on Monday 3/26.
 
 ### Warning
 Our Elastic integration is still considered experimental and so the usual warnings and disclaimers apply:
