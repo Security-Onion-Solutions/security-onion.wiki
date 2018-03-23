@@ -52,7 +52,7 @@ Elasticsearch heap size is no longer controlled in `/etc/nsm/securityonion.conf`
 sudo so-elasticsearch-restart
 ```
 
-To avoid confusion, you can remove the old ELASTICSEARCH_HEAP option from your `/etc/nsm/securityonion.conf` as follows:
+To avoid confusion, you can remove the old `ELASTICSEARCH_HEAP` option from your `/etc/nsm/securityonion.conf` as follows:
 ```
 sudo sed -i '/ELASTICSEARCH_HEAP=/d' /etc/nsm/securityonion.conf
 ```
@@ -63,7 +63,7 @@ Logstash heap size is no longer controlled in `/etc/nsm/securityonion.conf`.  It
 sudo so-logstash-restart
 ```
 
-To avoid confusion, you can remove the old LOGSTASH_HEAP option from your `/etc/nsm/securityonion.conf` as follows:
+To avoid confusion, you can remove the old `LOGSTASH_HEAP` option from your `/etc/nsm/securityonion.conf` as follows:
 ```
 sudo sed -i '/LOGSTASH_HEAP=/d' /etc/nsm/securityonion.conf
 ```
