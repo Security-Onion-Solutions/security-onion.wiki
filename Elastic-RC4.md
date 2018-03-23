@@ -39,6 +39,7 @@ Remove all so-crossclustercheck references:
 ```
 sudo rm -f /etc/cron.d/crossclustercheck
 sudo rm -f /etc/logrotate.d/crossclustercheck
+sudo rm -f /etc/nsm/crossclustertab
 ```
 
 If you have mapping conflicts in Kibana, then delete old indices (this will delete all logstash data in Elasticsearch):
