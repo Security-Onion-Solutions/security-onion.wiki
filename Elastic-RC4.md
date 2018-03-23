@@ -17,7 +17,7 @@ Performing an in-place upgrade from previous Alpha/Beta/RC releases to the curre
 ### Distributed Deployments
 If you're updating a distributed deployment, please perform the following steps on the master server before upgrading any nodes.  Any nodes running logstash/elasticsearch will need to perform these steps as well.
 
-### Updating
+### Prepare to Update
 First, delete logstash templates before updating:
 ```
 curl -XDELETE localhost:9200/_template/logstash*
@@ -28,11 +28,13 @@ Back up Logstash config:
 sudo mv /etc/logstash/conf.d /etc/logstash/conf.d.prerc4
 ```
 
+### Update
 Next, update to new packages and images:
 ```
 sudo soup
 ```
 
+### Clean Up
 Remove all so-crossclustercheck references:
 ```
 sudo rm -f /etc/cron.d/crossclustercheck
@@ -42,6 +44,28 @@ sudo rm -f /etc/logrotate.d/crossclustercheck
 If you have mapping conflicts in Kibana, then delete old indices (this will delete all logstash data in Elasticsearch):
 ```
 curl -XDELETE localhost:9200/logstash-*
+```
+
+### Elasticsearch heap size
+Elasticsearch heap size is no longer controlled in `/etc/nsm/securityonion.conf`.  It is now controlled in the standard `/etc/elasticsearch/jvm.options` file.  The default of 25% of RAM up to 25GB should be a sane default for most deployments.  If you need to modify this default, you can modify `-Xms` and `-Xmx` in `/etc/elasticsearch/jvm.options` but make sure they are set to the same value.  Then restart Elasticsearch:
+```
+sudo so-elasticsearch-restart
+```
+
+To avoid confusion, you can remove the old ELASTICSEARCH_HEAP option from your `/etc/nsm/securityonion.conf` as follows:
+```
+sudo sed -i '/ELASTICSEARCH_HEAP=/d' /etc/nsm/securityonion.conf
+```
+
+### Logstash heap size
+Logstash heap size is no longer controlled in `/etc/nsm/securityonion.conf`.  It is now controlled in the standard `/etc/logstash/jvm.options` file.  The default of 25% of RAM up to 4GB should be a sane default for most deployments.  If you need to modify this default, you can modify `-Xms` and `-Xmx` in `/etc/logstash/jvm.options` but make sure they are set to the same value.  Then restart Logstash:
+```
+sudo so-logstash-restart
+```
+
+To avoid confusion, you can remove the old LOGSTASH_HEAP option from your `/etc/nsm/securityonion.conf` as follows:
+```
+sudo sed -i '/LOGSTASH_HEAP=/d' /etc/nsm/securityonion.conf
 ```
 
 ### Updating _cluster/settings
