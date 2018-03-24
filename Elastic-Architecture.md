@@ -25,6 +25,25 @@ Since work has begun migrating to the Elastic Stack, Security Onion has maintain
 
 <a href="https://user-images.githubusercontent.com/16829864/34129803-738b3b12-e413-11e7-875b-52c857168640.png"><img src="https://user-images.githubusercontent.com/16829864/34129803-738b3b12-e413-11e7-875b-52c857168640.png"></a>
 
+### Deployment Types
+#### Distributed
+- Recommended deployment type
+- Consists of a master server, one or more forward nodes, and one or more storage nodes.
+
+![distrib_fn](https://user-images.githubusercontent.com/16829864/37864097-2b7afe3e-2f40-11e8-86f6-fd1e1dcc416d.png)
+
+#### Heavy Distributed
+- Recommended only if a standard distributed deployment is not possible.  
+- Consists of a master server, and one or more heavy nodes.
+
+![heavy_node_distrib 1](https://user-images.githubusercontent.com/16829864/37864098-2d001424-2f40-11e8-86bd-2614b5ea5528.png)
+
+#### Standalone
+- Not recommended for monitoring high-throughput links
+- Consists of a single server running master server components, sensor, and Elastic stack components.
+
+![standalone 1](https://user-images.githubusercontent.com/16829864/37864101-2eedcd3a-2f40-11e8-919a-ce2c80628688.png)
+
 ### Node Types
 #### Master
 The `master server` runs it's own local copy of Elasticsearch, which manages cross-cluster search configuration for the deployment.  This includes configuration for `heavy nodes` and `storage nodes` (where applicable), but not `forward nodes`, as they do not run Elastic Stack components.  
@@ -70,4 +89,4 @@ Storage Nodes run the following components (Production Mode w/ Best Practices):
 - Elasticsearch
 - Logstash
 - Curator
-- OSSEC 
+- OSSEC  
