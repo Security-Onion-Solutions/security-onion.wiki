@@ -36,7 +36,7 @@ Since work has begun migrating to the Elastic Stack, Security Onion has maintain
 - Recommended only if a standard distributed deployment is not possible.  
 - Consists of a master server, and one or more heavy nodes.
 
-![heavy_node_distrib 1](https://user-images.githubusercontent.com/16829864/37864098-2d001424-2f40-11e8-86bd-2614b5ea5528.png)
+![heavy_distrib](https://user-images.githubusercontent.com/16829864/37864263-a0e57a26-2f42-11e8-93c2-1f8ba5c55f17.png)
 
 #### Standalone
 - Not recommended for monitoring high-throughput links
