@@ -59,6 +59,7 @@
   * [Beta to RC1](Elastic-RC1)
   * [RC1 to RC2](Elastic-RC2)
   * [RC2 to RC3](Elastic-RC3)
+  * [RC3 to RC4](Elastic-RC4)
   * [ELSA to Elastic](ELSA-to-Elastic)
   * [Data Fields](Data-Fields)
   * [Beats](Beats)
