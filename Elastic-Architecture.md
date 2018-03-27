@@ -30,19 +30,19 @@ Since work has begun migrating to the Elastic Stack, Security Onion has maintain
 - Recommended deployment type
 - Consists of a master server, one or more forward nodes, and one or more storage nodes.
 
-![distrib_fn](https://user-images.githubusercontent.com/16829864/37864097-2b7afe3e-2f40-11e8-86f6-fd1e1dcc416d.png)
+<a href="https://user-images.githubusercontent.com/16829864/37864097-2b7afe3e-2f40-11e8-86f6-fd1e1dcc416d.png"><img src="https://user-images.githubusercontent.com/16829864/37864097-2b7afe3e-2f40-11e8-86f6-fd1e1dcc416d.png"></a>
 
 #### Heavy Distributed
 - Recommended only if a standard distributed deployment is not possible.  
 - Consists of a master server, and one or more heavy nodes.
 
-![heavy_distrib](https://user-images.githubusercontent.com/16829864/37864263-a0e57a26-2f42-11e8-93c2-1f8ba5c55f17.png)
+<a href="https://user-images.githubusercontent.com/16829864/37864263-a0e57a26-2f42-11e8-93c2-1f8ba5c55f17.png"><img src="https://user-images.githubusercontent.com/16829864/37864263-a0e57a26-2f42-11e8-93c2-1f8ba5c55f17.png"></a>
 
 #### Standalone
 - Not recommended for monitoring high-throughput links
 - Consists of a single server running master server components, sensor, and Elastic stack components.
 
-![standalone 1](https://user-images.githubusercontent.com/16829864/37864101-2eedcd3a-2f40-11e8-919a-ce2c80628688.png)
+<a href="https://user-images.githubusercontent.com/16829864/37864101-2eedcd3a-2f40-11e8-919a-ce2c80628688.png"><img src="https://user-images.githubusercontent.com/16829864/37864101-2eedcd3a-2f40-11e8-919a-ce2c80628688.png"></a>
 
 ### Node Types
 #### Master
