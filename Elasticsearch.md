@@ -25,6 +25,8 @@ curl localhost:9200/_cat/shards
 
 To modify your number of shards, you can change `number_of_shards` in `/etc/logstash/*-template.json` and then restart Logstash.
 
+Keep in mind, old indices will retain previous shard settings, and the above settings will only be applied to newly created indices.
+
 #### Files
 * Configuration files for Elasticsearch can be found in `/etc/elasticsearch/`.
 
