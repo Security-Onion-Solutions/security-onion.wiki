@@ -32,11 +32,11 @@ Keep in mind, old indices will retain previous shard settings, and the above set
 
 * Other configuration options for Elasticsearch can be found in `/etc/nsm/securityonion.conf`.
 
-* By default, if total available memory is 8GB or greater, `ELASTICSEARCH_HEAP` in `/etc/nsm/securityonion.conf` is configured (during setup) to equal 25% of available memory, but no greater than 31GB.
+* By default, if total available memory is 8GB or greater, the heap size in `/etc/elasticsearch/jvm.options` is configured (during setup) to equal 25% of available memory, but no greater than 31GB.
 
   See https://www.elastic.co/guide/en/elasticsearch/guide/current/heap-sizing.html#compressed_oops for more details.  
 
-  You may need to adjust the value for `ELASTICSEARCH_HEAP` depending on your system's performance (running `sudo so-elastic-restart` after).
+  You may need to adjust the value for heap size depending on your system's performance (running `sudo so-elastic-restart` after).
 
 #### Field limit
 Security Onion currently utilizes the default field limit for Elasticsearch indices (`1000`).  If you receive error messages from Logstash, or you would simply like to increase this, you can do so with the following:
