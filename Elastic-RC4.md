@@ -68,7 +68,12 @@ sudo sed -i '/LOGSTASH_HEAP=/d' /etc/nsm/securityonion.conf
 ```
 
 ### Updating _cluster/settings
-Once all nodes have been updated using the steps above, log into Kibana, click Dev Tools, paste the following, and then click the green triangle to send the request:
+Once all nodes have been updated using the steps above, log into Kibana on the master server.  If Kibana shows an error with index patterns, you may need to run the following on the master server:
+```
+so-elastic-configure-kibana
+```
+
+Once logged into Kibana, click Dev Tools, paste the following, and then click the green triangle to send the request:
 ```
 GET _cluster/settings
 ```
