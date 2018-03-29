@@ -11,7 +11,7 @@ To leverage a common core OS layer, all of our Docker images are then built on C
 
 ### Registry
 From https://docs.docker.com/registry/recipes/mirror/:
->If you have multiple instances of Docker running in your environment (e.g., multiple physical or virtual machines, all >running the Docker daemon), each time one of them requires an image that it doesn’t have it will go out to the internet >and fetch it from the public Docker registry. By running a local registry mirror, you can keep most of the redundant image >fetch traffic on your local network.
+>If you have multiple instances of Docker running in your environment (e.g., multiple physical or virtual machines, all running the Docker daemon), each time one of them requires an image that it doesn’t have it will go out to the internet and fetch it from the public Docker registry. By running a local registry mirror, you can keep most of the redundant image fetch traffic on your local network.
 
 We can leverage the Docker registry (as a [pull-through cache](https://docs.docker.com/registry/recipes/mirror/)) with our Security Onion Docker images.  As mentioned above, this will allow us to cut down on external requests and bandwidth, cache the images on a local server, and only pull new images when they are available.
 
