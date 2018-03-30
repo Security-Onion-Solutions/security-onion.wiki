@@ -16,34 +16,34 @@ Release Candidate 4:<br>
 https://blog.securityonion.net/2018/03/security-onion-elastic-stack-release_28.html
 
 Release Candidate 3:<br>
-http://blog.securityonion.net/2018/03/security-onion-elastic-stack-release.html
+https://blog.securityonion.net/2018/03/security-onion-elastic-stack-release.html
 
 Release Candidate 2:<br>
-http://blog.securityonion.net/2018/02/security-onion-elastic-stack-release.html
+https://blog.securityonion.net/2018/02/security-onion-elastic-stack-release.html
 
 Release Candidate 1:<br>
-http://blog.securityonion.net/2018/01/security-onion-elastic-stack-release.html
+https://blog.securityonion.net/2018/01/security-onion-elastic-stack-release.html
 
 Beta 3 Release:<br>
-http://blog.securityonion.net/2017/12/security-onion-elastic-stack-beta-3.html
+https://blog.securityonion.net/2017/12/security-onion-elastic-stack-beta-3.html
 
 Beta 2 Release:<br>
-http://blog.securityonion.net/2017/11/elastic-stack-beta-2-release-and.html
+https://blog.securityonion.net/2017/11/elastic-stack-beta-2-release-and.html
 
 Beta Release:<br>
-http://blog.securityonion.net/2017/11/elastic-stack-beta-release-and-security.html
+https://blog.securityonion.net/2017/11/elastic-stack-beta-release-and-security.html
 
 Alpha Release:<br>
-http://blog.securityonion.net/2017/09/elastic-stack-alpha-release-and.html
+https://blog.securityonion.net/2017/09/elastic-stack-alpha-release-and.html
 
 Technology Preview 3:<br>
-http://blog.securityonion.net/2017/07/towards-elastic-on-security-onion.html
+https://blog.securityonion.net/2017/07/towards-elastic-on-security-onion.html
 
 Technology Preview 2:<br>
-http://blog.securityonion.net/2017/06/towards-elastic-on-security-onion.html
+https://blog.securityonion.net/2017/06/towards-elastic-on-security-onion.html
 
 Technology Preview 1:<br>
-http://blog.securityonion.net/2017/03/towards-elk-on-security-onion.html
+https://blog.securityonion.net/2017/03/towards-elk-on-security-onion.html
 
 ### Videos
 [Doug Burks - State of the Onion](https://www.youtube.com/watch?v=N1jmk7L4jj0&index=7&list=PLljFlTO9rB15jhnSfR6shBEskTgGbta2k)
