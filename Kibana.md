@@ -33,5 +33,5 @@ sudo sed -i 's|KIBANA_OPTIONS=""|KIBANA_OPTIONS="--volume /nsm/kibana/plugins:/u
 
 Restart Kibana:
 ```
-sudo docker stop so-kibana && sudo docker rm so-kibana && sudo so-elastic-start-kibana
+sudo so-kibana-restart
 ```
