@@ -6,7 +6,7 @@ Squert was originally developed by Paul Halliday:
 http://www.squertproject.org/
 
 Security Onion maintains its own fork of Squert:  
-http://blog.securityonion.net/2016/09/squert-development.html
+https://blog.securityonion.net/2016/09/squert-development.html
 
 Squert is a PHP web interface to the [Sguil](Sguil) database and works best with Chromium/Chrome browsers.
 
@@ -15,7 +15,7 @@ Squert authenticates against the Sguil user database, so you should be able to l
 
 ### Prepared Statements
 Squert was recently updated to use prepared statements:
-http://blog.securityonion.net/2018/01/security-advisory-for-squert.html
+https://blog.securityonion.net/2018/01/security-advisory-for-squert.html
 
 If you start seeing "Prepared statement needs to be re-prepared" in `/var/log/apache2/error.log`, please see the following:<br>
 https://github.com/Security-Onion-Solutions/security-onion/wiki/MySQLTuning#table_definition_cache
