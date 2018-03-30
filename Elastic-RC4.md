@@ -99,3 +99,15 @@ PUT _cluster/settings
 ```
 
 When finished, `GET _cluster/settings` should show one entry for the master server and one entry for each remote node.  Remote nodes should show `"skip_unavailable": "true"` and all entries should be lowercase.
+
+### Logstash Failures
+If you updated without first running the `sudo mv /etc/logstash/conf.d /etc/logstash/conf.d.prerc4` command at the top of this page, then you may get Logstash failures that look like this:
+```
+An unexpected error occurred! {:error=>#<NoMethodError: undefined method `tr'
+```
+
+Since `/etc/logstash/conf.d` wasn't renamed, it now has a broken configuration.  Try resolving as follows:
+```
+sudo mv /etc/logstash/conf.d /etc/logstash/conf.d.broken
+sudo so-elastic-configure
+``` 
