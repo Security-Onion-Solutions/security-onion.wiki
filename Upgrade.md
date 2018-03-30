@@ -5,7 +5,7 @@ We recommend using our `soup` script to update.  `Soup` will automatically insta
 ```
 sudo soup
 ```
-Please pay attention to the output of this command as it may request that you take specific action, such as manually restarting services.  Also refer to the relevant blog entry for the update as there may be additional information there:  http://blog.securityonion.net
+Please pay attention to the output of this command as it may request that you take specific action, such as manually restarting services.  Also refer to the relevant blog entry for the update as there may be additional information there:  https://blog.securityonion.net
 
 #### Snort/Suricata
 Snort package upgrades will back up each of your existing snort.conf files to snort.conf.bak and migrate your HOME_NET and EXTERNAL_NET variables.  
