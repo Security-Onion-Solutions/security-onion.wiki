@@ -58,7 +58,7 @@ If you need this change to be persistent, you can modify the `settings` stanza f
     },
 
 Then restart Logstash with:  
-`sudo docker stop so-logstash && sudo so-elastic-start`
+`sudo so-logstash-restart`
 
 Note, that the change to the field limit will not occur immediately -- only upon index creation.  Therefore, it is recommended to run the previously mentioned temporary command and modify the template file.
 
