@@ -43,7 +43,7 @@ For example, if you installed your system using our older Security Onion 14.04 I
 ### More information
 For more information, please see:  
 
-http://blog.securityonion.net/2016/09/securityonion-sostat-20120722.html
+https://blog.securityonion.net/2016/09/securityonion-sostat-20120722.html
 
 https://lists.ubuntu.com/archives/ubuntu-security-announce/2016-July/003493.html
 
