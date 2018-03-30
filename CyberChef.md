@@ -1,5 +1,5 @@
 CyberChef is now a part of Security Onion!<br>
-http://blog.securityonion.net/2018/02/cyberchef-now-included-in-security-onion.html
+https://blog.securityonion.net/2018/02/cyberchef-now-included-in-security-onion.html
 
 ### Description
 From https://github.com/gchq/CyberChef :
