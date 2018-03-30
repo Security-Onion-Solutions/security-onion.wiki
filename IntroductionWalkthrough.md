@@ -62,7 +62,7 @@ When setup is finished you'll see several informative prompts providing you valu
     * sancp.conf - configuration file used to define variables and configuration settings specific to SANCP.
     * prads.conf - configuration file used to define variables and configuration settings specific to PRADS.
   * "If you have any questions or problems, please visit our website where you can find the following links: FAQ, Wiki, Mailing Lists, IRC channel and more!" - If you need help or assistance, it's not far away. The Security Onion Mailing List is the most efficient means of getting community support or help if you experience problems or have questions.
-    * Security Onion - http://blog.securityonion.net/
+    * Security Onion - https://blog.securityonion.net/
     * Security Onion on Github - https://github.com/Security-Onion-Solutions/security-onion
     * FAQ - https://github.com/Security-Onion-Solutions/security-onion/wiki/FAQ
     * Wiki - https://github.com/Security-Onion-Solutions/security-onion/wiki
