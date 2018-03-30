@@ -15,13 +15,13 @@ https://www.elastic.co/guide/en/logstash/current/logstash-settings-file.html
 
 This setting can be adjusted in `/etc/logstash/logstash.yml`.
 
-`LOGSTASH_HEAP`    
+`Logstash Heap`    
      
-By default, if total available memory is 8GB or greater, `LOGSTASH_HEAP` in `/etc/nsm/securityonion.conf` is configured (during setup) to equal 25% of available memory, but no greater than 31GB.
+By default, if total available memory is 8GB or greater, the Logstash heap size in `/etc/logstash/jvm.options` is configured (during setup) to equal 25% of available memory, but no greater than 4GB.
 
 See https://www.elastic.co/guide/en/elasticsearch/guide/current/heap-sizing.html#compressed_oops for more details.  
 
-You may need to adjust the value for `LOGSTASH_HEAP` depending on your system's performance (running `sudo so-elastic-restart` after).
+You may need to adjust the value depending on your system's performance (running `sudo so-logstash-restart` after).
 
 #### Parsing     
 Configuration files for custom parsing can be placed in `/etc/logstash/custom`.  These will automatically get copied over to `/etc/logstash/conf.d` during the starting of Logstash.
@@ -29,7 +29,7 @@ Configuration files for custom parsing can be placed in `/etc/logstash/custom`. 
 After adding your custom configuration 
 file(s), restart Logstash and check the log(s) for errors:
 
-  `sudo docker stop so-logstash && sudo so-elastic-start && sudo tail -f /var/log/logstash/logstash.log`
+  `sudo so-logstash-restart && sudo tail -f /var/log/logstash/logstash.log`
 
 #### Mapping Templates
 Logstash loads default mapping templates for Elasticsearch to use from `/etc/logstash`.  
@@ -66,7 +66,7 @@ If you experience adverse effects using the default memory-backed queue, you can
     #queue.type: persisted
     #queue.max_bytes: 1gb
 
-`sudo docker stop so-logstash && sudo so-elastic-start`
+`sudo so-logstash-restart`
 
 More information:   
 https://www.elastic.co/guide/en/logstash/current/persistent-queues.html
@@ -82,7 +82,7 @@ This can be achieved by adding the following to `/etc/logstash/logstash.yml`:
 
 and restarting Logstash:   
 
-`sudo docker stop so-logstash && sudo so-elastic-start`
+`sudo so-logstash-restart`
 
 The dead letter queue files are located in `/nsm/logstash/dead_letter_queue/main/`.
 
