@@ -8,6 +8,9 @@ Install Security Onion.  Run Setup and configure network interfaces.  Reboot, ru
 For more information, please see:  
 https://github.com/Security-Onion-Solutions/security-onion/wiki/QuickISOImage
 
+### Pcap Forensics
+Need to review a pcap with original timestamps preserved?  Install Security Onion in Evaluation Mode as described above and then run [so-import-pcap](so-import-pcap).  
+
 ### Production Server - Standalone
 Install Security Onion.  Run Setup and configure network interfaces.  Reboot, run Setup, choose Production Mode, and then choose Standalone.  
 
