@@ -1,23 +1,87 @@
 #### 32-bit vs 64-bit ####
-For the last few years, our Ubuntu packages have been available in both 32-bit and 64-bit versions, but we are starting to phase out 32-bit support.  Our Security Onion ISO image is a 64-bit ISO image.  Our new Elastic integration is 64-bit only.
+Starting with our new Elastic integration, Security Onion is 64-bit only.
 
 #### UPS
 Like most IT systems, Security Onion has databases and those databases don't like power outages or other ungraceful shutdowns.  To avoid power outages and having to manually repair databases, please consider a UPS.
 
 #### Elastic Stack
-If you're trying the new Elastic Stack, please note that the MINIMUM requirements are 2 CPU cores and 8GB RAM.  Those requirements increase as you monitor more traffic and consume more logs.
+With the introduction of the Elastic Stack, please note that the MINIMUM requirements are 4 CPU cores and 8GB RAM.  Those requirements increase as you monitor more traffic and consume more logs. 
 
-We recommend placing all Elastic storage on SSD.  This includes `/nsm/elasticsearch` and `/nsm/logstash`.
+Please refer to our [Architecture Page](https://github.com/Security-Onion-Solutions/security-onion/wiki/Elastic-Architecture) for detailed deployment scenarios.
+
+**We recommend placing all Elastic storage on SSD or fast spinning disk in RAID 10.**  This includes `/nsm/elasticsearch` and `/nsm/logstash`.
 
 #### Standalone Deployments
-In a standalone deployment, you're running the master server components and the sensor components all on one box, so your hardware requirements will reflect that.
+In a standalone deployment, you're running the master server components and the sensor components all on one box, so your hardware requirements will reflect that. This is recommended for proof of concepts and evaluation purposes. Although you can deploy SO this way it is recommended that you separate the components. 
 
-#### Master server only
-In an enterprise distributed deployment, a master server should just be a master server and leave the sniffing and log collection to the separate sensor boxes.  In that scenario, a master server doesn't require nearly as much hardware as a sensor.  An enterprise master server should have 1-4 CPU cores, 8-16GB RAM, and 100GB to 1TB of disk space.  Many folks choose to host their master server in their VM farm since it has lower hardware requirements than sensors but needs higher reliability and availability.
+| Resource | Description |
+| --- | --- |
+| CPU | Used to parse incoming events, index incoming events, search meta data, capture PCAP, analyze packets, and run the front end components. The more data and events the more CPU will be required. |
+| RAM | Used for Logstash, Elasticsearch, disk cache for Lucene, Snort/Suricata, Bro, Sguil, etc. This will directly impact search speeds and reliability as well as ability to process and capture traffic. |
+| Disk | Used for storage of indexed metadata. The more storage the longer the retention. We recommend no more than 30 days of hot ES indices. |
 
-#### Sensors
+Please refer to our [Architecture Page](https://github.com/Security-Onion-Solutions/security-onion/wiki/Elastic-Architecture) for detailed deployment scenarios.
 
-The following hardware requirements apply to sensors.  They do not apply to master-only installations as described above.
+#### Master server with local log storage
+In an enterprise distributed deployment, a master server will store logs from itself and forward nodes. It can also act as a syslog destination for other log sources to be indexed into ES. An enterprise master server should have 8 CPU cores at a minimum, 16-128GB RAM, and enough Terabytes of disk space to meet your retention requirements.  
+
+| Resource | Description |
+| --- | --- |
+| CPU | Used to parse incoming events, index incoming events, search meta data. The more data and events the more CPU will be required. |
+| RAM | Used for Logstash, Elasticsearch, and disk cache for Lucene. This will directly impact search speeds and reliability. |
+| Disk | Used for storage of indexed metadata. The more storage the longer the retention. We recommend no more than 30 days of hot ES indices. |
+
+Please refer to our [Architecture Page](https://github.com/Security-Onion-Solutions/security-onion/wiki/Elastic-Architecture) for detailed deployment scenarios.
+
+#### Master server with storage nodes
+Since the storage nodes in this deployment scenario will be handling the parsing and indexing of events, the hardware requirements of the master are reduced. An enterprise master server should have 4-8 CPU cores, 8-16GB RAM, and 100GB to 1TB of disk space.  Many folks choose to host their master server in their VM farm since it has lower hardware requirements than sensors but needs higher reliability and availability. 
+
+
+| Resource | Description |
+| --- | --- |
+| CPU | Used to recieve incoming events and place them into REDIS. Used to run all the front end web components and correlate search results from the storage nodes. |
+| RAM | Used for Logstash and REDIS. The more RAM in this scenario increases the REDIS queue length allowing for larger queues. |
+| Disk | Used for general purposes as well as the dashboards and Sguil components. |
+
+Please refer to our [Architecture Page](https://github.com/Security-Onion-Solutions/security-onion/wiki/Elastic-Architecture) for detailed deployment scenarios.
+
+#### Storage Node
+Storage Nodes are a way to increase your search and retention capacity with Elasticsearch. They do the parsing and indexing allowing you to scale horizontally to meet the needs of your data intake. 
+
+| Resource | Description |
+| --- | --- |
+| CPU | Used to parse incoming events and index incoming events. The more data and events the more CPU will be required. |
+| RAM | Used for Logstash, Elasticsearch, and disk cache for Lucene. This will directly impact search speeds and reliability. |
+| Disk | Used for storage of indexed metadata. The more storage the longer the retention. We recommend no more than 30 days of hot ES indices. |
+
+Please refer to our [Architecture Page](https://github.com/Security-Onion-Solutions/security-onion/wiki/Elastic-Architecture) for detailed deployment scenarios.
+
+#### Forward Node (Sensor)
+Runs just the sensor components and forwards the meta data to the master. All PCAP stays local to the sensor and is accessed through use of and agent.
+
+| Resource | Description |
+| --- | --- |
+| CPU | Used for analyzing and storing network traffic. The more bandwidth you are monitoring, the more CPU will be required. See below. |
+| RAM | Used for write cache and processing traffic. |
+| Disk | Used for storage of PCAP and metadata. Increase storage to extend your retention. |
+
+Please refer to our [Architecture Page](https://github.com/Security-Onion-Solutions/security-onion/wiki/Elastic-Architecture) for detailed deployment scenarios.
+
+#### Heavy Node (Sensor with ES components)
+Runs all the sensor components AND Elastic components locally. This dramatically increases the hardware needs. All indexed meta data and PCAP are retained locally. The master then searches this node when doing a search in Kibana.
+
+| Resource | Description |
+| --- | --- |
+| CPU | Used to parse incoming events, index incoming events, search meta data. The more data and events the more CPU will be required. |
+| RAM | Used for Logstash, Elasticsearch, and disk cache for Lucene. This will directly impact search speeds and reliability. |
+| Disk | Used for storage of indexed metadata. The more storage the longer the retention. We recommend no more than 30 days of hot ES indices. |
+
+Please refer to our [Architecture Page](https://github.com/Security-Onion-Solutions/security-onion/wiki/Elastic-Architecture) for detailed deployment scenarios.
+
+
+
+#### Sensor Hardware Considerations
+The following hardware considerations apply to sensors. If you are using a heavy node or standalone deployment type, please note that it will dramatically increase these needs.
 
 ##### Virtualization
 We recommend dedicated physical hardware (especially if you're monitoring lots of traffic) to avoid competing for resources.  Sensors can be virtualized, but you'll have to ensure that they are allocated sufficient resources.
@@ -48,9 +112,9 @@ If you're deploying Security Onion in production to a large network (500Mbps - 1
 If you're buying a new server, go ahead and max out the RAM (it's cheap!).  As always, more is obviously better!
 
 ##### Storage
-Sensors that have full packet capture (and/or ELSA) enabled need LOTS of storage. For example, suppose you are monitoring a link that averages 50Mbps, here are some quick calculations: 50Mb/s = 6.25 MB/s = 375 MB/minute = 22,500 MB/hour = 540,000 MB/day. So you're going to need about 540GB for one day's worth of pcaps (multiply this by the number of days you want to keep on disk for investigative/forensic purposes). Note that this is just pcaps and ELSA will need disk space as well.  By default, Setup will set ELSA's log_size_limit to be about 50% of your disk space leaving about the other half of your disk for full packet capture, so you may want to double your pcap calculation to ensure sufficient storage for pcap and a long ELSA archive. The more disk space you have, the more log retention you'll have for doing investigations after the fact. Disk is cheap, get all you can!
+Sensors that have full packet capture enabled need LOTS of storage. For example, suppose you are monitoring a link that averages 50Mbps, here are some quick calculations: 50Mb/s = 6.25 MB/s = 375 MB/minute = 22,500 MB/hour = 540,000 MB/day. So you're going to need about 540GB for one day's worth of pcaps (multiply this by the number of days you want to keep on disk for investigative/forensic purposes).  The more disk space you have, the more PCAP retention you'll have for doing investigations after the fact. Disk is cheap, get all you can!
 
-We highly recommend using local storage whenever possible!  SAN/iSCSI/FibreChannel can be made to work, but they increase complexity and points of failure.  By using local storage, you keep everything self-contained and you don't have to worry about competing for resources.
+We highly recommend using local storage whenever possible!  SAN/iSCSI/FibreChannel/NFS can be made to work, but they increase complexity, points of failure and have serious performance implications.  By using local storage, you keep everything self-contained and you don't have to worry about competing for resources. Local storage is most times the most cost efficient solution as well.
 
 ##### NIC
 You'll need at least two wired network interfaces: one for management (preferably connected to a dedicated management network) and then one or more for sniffing (connected to tap or span).  Make sure you get good quality network card, especially for sniffing.  Most users report good experiences with Intel cards.
