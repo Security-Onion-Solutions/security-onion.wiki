@@ -12,7 +12,7 @@ Please refer to our [Architecture Page](https://github.com/Security-Onion-Soluti
 **We recommend placing all Elastic storage on SSD or fast spinning disk in a RAID 10 configuration.**  This includes `/nsm/elasticsearch` and `/nsm/logstash`.
 
 #### Standalone Deployments
-In a standalone deployment, the master server components and the sensor components all run on a single box, therefore, your hardware requirements will reflect that. This deployment type is recommended for evaluation purposes, POCs (proof-of-concept) and small to medium single deployments. Although you can deploy Security Onion in this manner, it is recommended that you separate the backend components and sensor components. 
+In a standalone deployment, the master server components and the sensor components all run on a single box, therefore, your hardware requirements will reflect that. This deployment type is recommended for evaluation purposes, POCs (proof-of-concept) and small to medium size single sensor deployments. Although you can deploy Security Onion in this manner, it is recommended that you separate the backend components and sensor components. 
 
 | Resource | Description |
 | --- | --- |
