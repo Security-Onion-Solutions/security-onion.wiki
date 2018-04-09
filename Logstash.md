@@ -40,7 +40,7 @@ The two templates currently being used include:
 
 `beats-template.json` - applies to `logstash-beats-*` indices     
 
-Currently, new fields that do not match the template are automatically created in Elasticsearch, however, in the future, new fields may be ignored, unless provided in the mapping template(s).
+Currently, new fields that do not match the template are stored in Elasticsearch, however, they are not indexed, unless provided in a mapping template.
 
 You can check to see if these templates are loaded by typing something like the following at a command prompt:
 
