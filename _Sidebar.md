@@ -55,14 +55,10 @@
   * [DomainStats](DomainStats)
   * [Docker](Docker)
   * [Redis](Redis)
-  * [Alpha to Beta](Elastic-Alpha-to-Beta)
-  * [Beta to RC1](Elastic-RC1)
-  * [RC1 to RC2](Elastic-RC2)
-  * [RC2 to RC3](Elastic-RC3)
-  * [RC3 to RC4](Elastic-RC4)
-  * [ELSA to Elastic](ELSA-to-Elastic)
   * [Data Fields](Data-Fields)
   * [Beats](Beats)
+  * [Pre-Releases](Elastic-Pre-Releases)
+  * [ELSA to Elastic](ELSA-to-Elastic)
 
 ## Customizing for your network ##
   * [Network Configuration](NetworkConfiguration)
