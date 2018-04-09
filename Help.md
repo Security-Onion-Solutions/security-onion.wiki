@@ -2,7 +2,7 @@
 
   * Are you running the [latest version of Security Onion](Upgrade)?
   * Check the [FAQ](FAQ).
-  * Search the [Security Onion Mailing Lists](MailingLists).
+  * Search the [Security Onion Mailing List](MailingLists).
   * Search the documentation and mailing lists of the tools contained within Security Onion: [Tools](Tools)
   * Run `sostat` for some diagnostics:
 ```
