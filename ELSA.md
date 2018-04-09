@@ -23,7 +23,7 @@ https://github.com/mcholste/elsa/wiki/Documentation
 * When you query the ELSA web interface, it queries all ELSA databases in parallel and then gives you the aggregate results
 
 ### EOL
-ELSA will reach End Of Life on October 9, 2018.  After that date, we will not provide any updates or any support for ELSA.  Please plan to migrate from ELSA to Elastic at your earliest convenience.
+ELSA will reach End Of Life on October 9, 2018.  After that date, we will not provide any updates or any support for ELSA.  Please plan to migrate from ELSA to [Elastic](Elastic) at your earliest convenience.
 
 ### Pivoting
 ELSA can pivot to [CapME](CapMe) to access full packet capture.  For any log relating to TCP traffic that has timestamp; src ip; source port; destination ip; and destination port, you can click Info, Plugin, getPcap to pivot to CapMe.  Enter your username and password and CapMe will retrieve the pcap and render it as an ASCII transcript.  If ELSA doesn't show the getPcap plugin, then the log you were trying to pivot from didn't contain all of the fields listed above that are necessary to active the getPcap plugin.
