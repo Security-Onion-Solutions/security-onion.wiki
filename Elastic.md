@@ -12,6 +12,9 @@ Each component has its own [Docker](Docker) image.
 You can get an idea of what this whole integration might look like at a high-level by viewing our [proposed architecture diagram](https://github.com/Security-Onion-Solutions/security-onion/wiki/Elastic-Architecture).   
 
 ### Blog Posts
+General Availability:<br>
+https://blog.securityonion.net/2018/04/security-onion-elastic-stack-general.html
+
 Release Candidate 4:<br>
 https://blog.securityonion.net/2018/03/security-onion-elastic-stack-release_28.html
 
@@ -53,22 +56,11 @@ Please note the following MINIMUM requirements for the Elastic stack:
 - 2 CPU cores
 - 8GB RAM
 
-### Warning
-Our Elastic integration is still considered EXPERIMENTAL and so the usual warnings and disclaimers apply:
-- Experimental Setup is BLEEDING EDGE and TOTALLY UNSUPPORTED!
-- If this breaks your system, you get to keep both pieces!
-- This is a work in progress and is in constant flux.
-- This is intended to build a quick prototype proof of concept so you can see what our ultimate Elastic configuration might look like.  This configuration will change drastically over time leading up to the final release.
-- Do NOT run this on a system that you care about!
-- Do NOT run this on a system that has data that you care about!
-- This should only be run on a TEST box with TEST data!
-- Experimental Setup may result in nausea, vomiting, or a burning sensation.
-
 ### Installation
-The easiest way to try the new Elastic integration is using our 14.04.5.10 (or newer) ISO image:
-https://blog.securityonion.net/2018/03/security-onion-elastic-stack-release_28.html
+The easiest way to try the new Elastic integration is using our 14.04.5.11 (or newer) ISO image:
+https://blog.securityonion.net/2018/04/security-onion-elastic-stack-general.html
 
-Alternatively, if you have an existing TEST installation or if you want to install using an ISO image other than our 14.04.5.10 (or newer), you can install the `securityonion-elastic` package and then run `so-elastic-download` as follows:
+Alternatively, if you have an existing TEST installation or if you want to install using an ISO image other than our 14.04.5.11 (or newer), you can install the `securityonion-elastic` package and then run `so-elastic-download` as follows:
 ```
 sudo soup
 sudo apt install securityonion-elastic
