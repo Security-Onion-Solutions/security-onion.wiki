@@ -1,4 +1,4 @@
-We are currently working on integrating the Elastic Stack ([Elasticsearch](Elasticsearch), [Logstash](Logstash), and [Kibana](Kibana))!
+We've completed our initial integration of the Elastic Stack ([Elasticsearch](Elasticsearch), [Logstash](Logstash), and [Kibana](Kibana))!
 
 In addition, we've added the following:
 
