@@ -1,3 +1,7 @@
+### GA now available
+Our Elastic Stack integration has reached General Availability!  We highly recommend performing a fresh installation rather than trying to upgrade pre-release installations!
+https://blog.securityonion.net/2018/04/security-onion-elastic-stack-general.html
+
 ### Warning
 Our Elastic integration is still considered experimental and so the usual warnings and disclaimers apply:
 
