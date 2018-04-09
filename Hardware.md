@@ -23,7 +23,7 @@ In a standalone deployment, the master server components and the sensor componen
 Please refer to our [Architecture Page](https://github.com/Security-Onion-Solutions/security-onion/wiki/Elastic-Architecture) for detailed deployment scenarios.
 
 #### Master server with local log storage
-In an enterprise distributed deployment, a master server will store logs from itself and forward nodes. It can also act as a syslog destination for other log sources to be indexed into Elasticsearch. An enterprise master server should have 8 CPU cores at a minimum, 16-128GB RAM, and enough of disk space (multiple terabytes recommended) to meet your retention requirements.  
+In an enterprise distributed deployment, a master server will store logs from itself and forward nodes. It can also act as a syslog destination for other log sources to be indexed into Elasticsearch. An enterprise master server should have 8 CPU cores at a minimum, 16-128GB RAM, and enough disk space (multiple terabytes recommended) to meet your retention requirements.  
 
 | Resource | Description |
 | --- | --- |
