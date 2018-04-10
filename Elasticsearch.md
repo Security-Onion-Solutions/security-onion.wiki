@@ -34,7 +34,9 @@ Keep in mind, old indices will retain previous shard settings, and the above set
 
 * By default, if total available memory is 8GB or greater, the heap size in `/etc/elasticsearch/jvm.options` is configured (during setup) to equal 25% of available memory, but no greater than 25GB.
 
-  See https://www.elastic.co/guide/en/elasticsearch/guide/current/heap-sizing.html#compressed_oops for more details.  
+  For more information, please see:<br>
+https://www.elastic.co/guide/en/elasticsearch/guide/current/heap-sizing.html#compressed_oops
+https://www.elastic.co/guide/en/elasticsearch/reference/current/heap-size.html
 
   You may need to adjust the value for heap size depending on your system's performance (running `sudo so-elastic-restart` after).
 
