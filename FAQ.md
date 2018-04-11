@@ -66,7 +66,7 @@ No, we only support x86 and x86-64 architectures.  Please see the [hardware](htt
 Definition: A physical or virtual machine running the Security Onion operating system.<br>
 <br>
 **server** <br>
-Definition: A set of processes that receive data from sensors and allow analysts to see and investigate that data.  The set of processes includes sguild, mysql, and optionally ELSA.  The server is also responsible for ruleset management.<br>
+Definition: A set of processes that receive data from sensors and allow analysts to see and investigate that data.  The set of processes includes sguild, mysql, and optionally the Elastic stack (Elasticsearch, Logstash, Kibana) and Curator.  The server is also responsible for ruleset management.<br>
 Naming convention: The collection of server processes has a server name separate from the hostname of the box.  Security Onion always sets the server name to `securityonion`.<br>
 Configuration files: `/etc/nsm/securityonion/`<br>
 Controlled by:  `/usr/sbin/nsm_server` <br>
@@ -93,10 +93,10 @@ Example: A machine named `sensor1` having sensors `sensor1-eth0` and `sensor1-et
 <a name="passwords"></a>
 ### Users / Passwords
 ---
-#### What is the password for `root/mysql/Sguil/Squert/ELSA`? ####
+#### What is the password for `root/mysql/Sguil/Squert/Kibana`? ####
 [Passwords](Passwords)
 
-#### How do I add a new user account for logging into Sguil/Squert/ELSA? ####
+#### How do I add a new user account for logging into Sguil/Squert/Kibana? ####
 [Adding Sguil accounts](Passwords#sguil)<br>
 <br>
 [back to top](#top)
