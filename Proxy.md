@@ -10,7 +10,7 @@ export no_proxy="localhost,127.0.0.1"
 ```
 
 #### Docker
-To configure Docker proxy settings, you should modify `/etc/default/docker` and add the appropriate proxy information, like so:
+To configure Docker proxy settings, modify `/etc/default/docker` and add the appropriate proxy information, like so:
 
     export http_proxy="http://server:port/"
     export https_proxy="https://server:port/"
