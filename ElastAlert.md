@@ -1,4 +1,3 @@
-We're currently working on integrating ElastAlert into Security Onion with our move to the [Elastic](https://github.com/Security-Onion-Solutions/security-onion/wiki/Elastic) stack.
 ### Description
 From http://elastalert.readthedocs.io/en/latest/elastalert.html#overview:
 > ElastAlert is a simple framework for alerting on anomalies, spikes, or other patterns of interest from data in Elasticsearch.
