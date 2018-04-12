@@ -9,6 +9,18 @@ export PERL_LWP_ENV_PROXY=https://server:port
 export no_proxy="localhost,127.0.0.1"
 ```
 
+#### Docker
+To configure Docker proxy settings, you should modify `/etc/default/docker` and add the appropriate proxy information, like so:
+
+    export http_proxy="http://server:port/"
+    export https_proxy="https://server:port/"
+
+Then restart Docker with:
+
+    sudo so-elastic-stop 
+    sudo service docker restart
+    sudo so-elastic-start
+
 #### sudo
 If you're going to run something using sudo, remember to use the "-i" option to force it to process the environment variables.  For example:<br>
 ```
