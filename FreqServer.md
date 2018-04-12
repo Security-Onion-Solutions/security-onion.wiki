@@ -1,9 +1,6 @@
-We're currently working on integrating FreqServer, (a dockerized version of Mark Baggett's freq_server.py, found at https://github.com/MarkBaggett/MarkBaggett/blob/master/freq/freq_server.py) into Security Onion with our move to the [Elastic](Elastic) stack.
-
-Thanks to Justin Henderson for all his work with the FreqServer docker image!
-
 ### Description
 FreqServer is based on freq.py and freq_server.py (originally created by Mark Baggett).
+Thanks to Justin Henderson for all his work with the FreqServer docker image!
 
 From https://github.com/sans-blue-team/freq.py:
 > Mark Baggett's (@MarkBaggett - GSE #15, SANS SEC573 Author) Awesome-Sauce tool for detecting randomness using NLP techniques rather than pure entropy calculations. Uses character pair frequency analysis to determine the likelihood of tested strings of characters occurring based upon the chosen frequency tables (some prebuilt English text freq tables provided). Extremely useful for detecting high entropy where it shouldn't be. Especially powerful for discovering DNS based DGAs commonly used for malware C2 and exfiltration. Think bigger than DGAs though. Random file names, script names, process names, service names, workstation names, TLS certificate subjects and issuer subjects, etc.
