@@ -1,5 +1,3 @@
-We are currently working on integrating the [Elastic](Elastic) stack!
-
 ### Description
 From https://www.elastic.co/products/kibana :
 
