@@ -101,7 +101,7 @@ For best performance, over provision RAM so that you can fully disable swap.
 
 The following RAM estimates are a rough guideline and assume that you're going to be running Snort/Suricata, Bro, and netsniff-ng (full packet capture) and want to minimize/eliminate packet loss.  Your mileage may vary!
 
-If you just want to quickly evaluate Security Onion in a VM, the bare minimum amount of RAM needed is 3GB.  More is obviously better!
+If you just want to quickly evaluate Security Onion in a VM, the bare minimum amount of RAM needed is 8GB.  More is obviously better!
 
 If you're deploying Security Onion in production on a small network (50Mbps or less), you should plan on 8GB RAM or more.  Again, more is obviously better!
 
