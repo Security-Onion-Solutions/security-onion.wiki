@@ -11,7 +11,7 @@
   * [VirtualBox Walkthrough](IntroductionWalkthrough)
   * [VMWare Walkthrough](VMWare-Walkthrough)
   * [Videos](Videos)
-  * [Architecture](Architecture)
+  * [Architecture](Elastic-Architecture)
   * [Cheat Sheet](Cheat-Sheet)
   * [Conference](Conference)
 
