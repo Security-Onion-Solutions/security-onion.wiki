@@ -41,11 +41,11 @@ log {
 
 Please note that this option requires `set DEBUG 2` in /etc/sguild/sguild.conf.
 
-#### FIR   
+#### Installing FIR on Security Onion   
 Please see: [Installing FIR](FIR)   
-#### GRR   
+#### Installing GRR on Security Onion   
 Please see: [Installing GRR](GRR)   
-#### NtopNG
+#### Installing NtopNG on Security Onion
 Please see: [Installing NtopNG](DeployingNtopng)   
-#### RITA   
+#### Installing RITA on Security Onion   
 Please see: [Installing RITA](RITA)
