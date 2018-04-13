@@ -40,3 +40,12 @@ log {
 ```
 
 Please note that this option requires `set DEBUG 2` in /etc/sguild/sguild.conf.
+
+#### FIR   
+Please see: [Installing FIR](FIR)   
+#### GRR   
+Please see: [Installing GRR](GRR)   
+#### NtopNG
+Please see: [Installing NtopNG](DeployingNtopng)   
+#### RITA   
+Please see: [Installing RITA](RITA)
