@@ -12,7 +12,7 @@ sudo apt update && sudo apt install securityonion-desktop-gnome
 ```
 
 ### Converting to Gnome Flashback
-Run the script:
+Run the `so-desktop-gnome` script:
 ```
 sudo so-desktop-gnome
 ```
