@@ -21,6 +21,6 @@ Press Enter to continue and review all output.  When the script is finished, pre
 ### Resolution
 To change your display resolution:
 - Click `Applications` → `System Tools` → `Preferences` → `Displays`
-- Set your desired resolution
-- If the `Apply` button is off the screen, press `Alt-F7` and then use arrow keys to move window until `Apply` is visible, then press Enter
+- Click the `Resolution` drop-down box and set your desired resolution
+- If you don't see the `Apply` button, press `Alt-F7` and then use your arrow keys to move the window until `Apply` is visible, then press Enter
 - Click the `Apply` button
