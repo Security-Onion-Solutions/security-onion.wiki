@@ -93,6 +93,7 @@
   * [Pcaps for Testing](Pcaps)
   * [Removing a Sensor](RemovingASensor)
   * [Airgapped Networks](Airgapped-Networks)
+  * [Desktop](Desktop)
 
 ## Help ##
   * [Support](Support)
