@@ -2,7 +2,7 @@
 Below are several diagrams to represent the current architecture and deployment scenarios for Security Onion on the Elastic Stack.
 
 ### High-Level Architecture Diagram
-<a href="https://user-images.githubusercontent.com/16829864/29040605-aa0f9f60-7b7d-11e7-9b2c-e740c29ba63f.png"><img src="https://user-images.githubusercontent.com/16829864/29040605-aa0f9f60-7b7d-11e7-9b2c-e740c29ba63f.png"></a>
+<a href="https://user-images.githubusercontent.com/16829864/38870831-025d1ae2-421d-11e8-9b68-ac1d7d8113a6.png"><img src="https://user-images.githubusercontent.com/16829864/38870831-025d1ae2-421d-11e8-9b68-ac1d7d8113a6.png"></a>
 
 ### Core Components    
 **[Logstash](https://github.com/Security-Onion-Solutions/security-onion/wiki/Logstash)** - Parse and format logs.   
