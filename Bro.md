@@ -3,7 +3,16 @@ From https://www.bro.org/:
 > Bro is a powerful network analysis framework that is much different from the typical IDS you may know.  While focusing on network security monitoring, Bro provides a comprehensive platform for more general network traffic analysis as well. 
 
 #### Logs
-Bro logs are stored in `/nsm/bro/logs`.  They are consumed by [syslog-ng](syslog) and stored in [ELSA](ELSA).
+Bro logs are stored in `/nsm/bro/logs`.  They are consumed by [syslog-ng](syslog), parsed and augmented by [Logstash](Logstash) and stored in [Elasticsearch](Elasticsearch).
+
+Our Elastic integration configures Bro to output in JSON for higher performance and better parsing.  We recommend that most folks leave Bro configured for JSON output.  If you really need the traditional Bro TSV (Tab Separated Values) format, you can disable JSON:
+```
+sudo sed -i 's|@load json-logs|#@load json-logs|g' /opt/bro/share/bro/site/local.bro
+```
+and then restart Bro:
+```
+sudo nsm_sensor_ps-restart --only-bro
+```
 
 Bro monitors your network traffic and creates logs, such as:  
 ##### conn.log
