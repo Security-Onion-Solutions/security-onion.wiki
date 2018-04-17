@@ -67,10 +67,7 @@ sudo apt install securityonion-elastic
 sudo so-elastic-download
 ```
 
-If you've already run Setup, you can then convert the box from ELSA to Elastic using so-elastic-configure:
-```
-sudo so-elastic-configure
-```
+If you've already run Setup, you can then convert the box from ELSA to Elastic using the steps on the [ELSA-to-Elastic](ELSA-to-Elastic) page.
 
 If this is a fresh installation where you haven't run Setup yet, then you can instead run sosetup:
 ```
