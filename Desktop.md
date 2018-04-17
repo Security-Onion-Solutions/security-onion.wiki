@@ -16,7 +16,7 @@ Run the `so-desktop-gnome` script:
 ```
 sudo so-desktop-gnome
 ```
-Press Enter to continue and review all output.  When the script is finished, press Enter to reboot.
+The script will notify you that it is about to remove all XFCE packages and install Gnome Flashback.  Press Enter to continue.  When the script is finished, review all output for any error messages and then press Enter to reboot.
 
 ### Resolution
 Once you've rebooted and logged into the new Gnome Flashback session, you may want to change your display resolution:
