@@ -3,7 +3,7 @@ If you are running a production deployment and don't need the desktop environmen
 http://askubuntu.com/questions/16371/how-do-i-disable-x-at-boot-time-so-that-the-system-boots-in-text-mode
 
 ### Support
-If you need to keep running the desktop environment and you're running XFCE, LXDE, or another desktop environment that is on the 3-year support cycle, you will most likely want to switch to a fully supported desktop environment until we're ready to move off of Ubuntu 14.04.  We've prepared a package to make it easy to switch to Gnome Flashback.
+If you need to keep running the desktop environment and you're running XFCE, LXDE, or another desktop environment that is on the 3-year support cycle, you will most likely want to switch to a fully supported desktop environment until we're ready to move off of Ubuntu 14.04.  We've prepared a package to make it easy to switch to Gnome Flashback, which is a lightweight environment that is similar to XFCE or LXDE.
 
 ### Installing
 Install the new `securityonion-desktop-gnome` package:
