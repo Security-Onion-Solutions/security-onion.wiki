@@ -17,3 +17,10 @@ Run the `so-desktop-gnome` script:
 sudo so-desktop-gnome
 ```
 Press Enter to continue and review all output.  When the script is finished, press Enter to reboot.
+
+### Resolution
+To change your display resolution:
+- Click Application → System Tools → Preferences → Displays
+- Set your desired resolution
+- If the “Apply” button is off the screen, press Alt-F7 and then use arrow keys to move window until “Apply” is visible, then press Enter
+- Click the “Apply” button
