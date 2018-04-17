@@ -3,7 +3,7 @@ From https://syslog-ng.org:
 > syslog-ng allows you to flexibly collect, parse, classify, and correlate logs from across your infrastructure and store or route them to log analysis tools.
 
 ### Usage
-Security Onion uses syslog-ng as its primary syslog collector and to send logs to [ELSA](ELSA).
+Security Onion uses syslog-ng as its primary syslog collector and to send logs to [Logstash](Logstash) where they are parsed and augmented before being written to [Elasticsearch](Elasticsearch).
 
 ### Configuration
 syslog-ng's configuration file is located at `/etc/syslog-ng/syslog-ng.conf`
