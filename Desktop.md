@@ -19,7 +19,7 @@ sudo so-desktop-gnome
 Press Enter to continue and review all output.  When the script is finished, press Enter to reboot.
 
 ### Resolution
-Once you've rebooted and logged back in, you may want to change your display resolution:
+Once you've rebooted and logged into the new Gnome Flashback session, you may want to change your display resolution:
 - Click `Applications` → `System Tools` → `Preferences` → `Displays`
 - Click the `Resolution` drop-down box and set your desired resolution
 - If you don't see the `Apply` button, press `Alt-F7` and then use your arrow keys to move the window until `Apply` is visible, then press Enter
