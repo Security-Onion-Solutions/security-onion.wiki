@@ -25,7 +25,7 @@ Below are several diagrams to represent the current architecture and deployment 
 - Recommended deployment type
 - Consists of a master server, one or more forward nodes, and one or more storage nodes.
 
-<a href="https://user-images.githubusercontent.com/16829864/37864097-2b7afe3e-2f40-11e8-86f6-fd1e1dcc416d.png"><img src="https://user-images.githubusercontent.com/16829864/37864097-2b7afe3e-2f40-11e8-86f6-fd1e1dcc416d.png"></a>
+<a href="https://user-images.githubusercontent.com/16829864/38932090-38b67c8e-42e3-11e8-932c-8c9c8d529bc9.png"><img src="https://user-images.githubusercontent.com/16829864/38932090-38b67c8e-42e3-11e8-932c-8c9c8d529bc9.png"></a>
 
 #### Heavy Distributed
 - Recommended only if a standard distributed deployment is not possible.  
