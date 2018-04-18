@@ -37,7 +37,7 @@ Below are several diagrams to represent the current architecture and deployment 
 - Not recommended for monitoring high-throughput links
 - Consists of a single server running master server components, sensor, and Elastic stack components.
 
-<a href="https://user-images.githubusercontent.com/16829864/37864101-2eedcd3a-2f40-11e8-919a-ce2c80628688.png"><img src="https://user-images.githubusercontent.com/16829864/37864101-2eedcd3a-2f40-11e8-919a-ce2c80628688.png"></a>
+<a href="https://user-images.githubusercontent.com/16829864/38932666-e68bcdf4-42e4-11e8-8dca-9d532e53c8b1.png"><img src="https://user-images.githubusercontent.com/16829864/38932666-e68bcdf4-42e4-11e8-8dca-9d532e53c8b1.png"></a>
 
 ### Node Types
 #### Master
