@@ -29,6 +29,10 @@ sudo service nsm restart
     *  pads_agent       `/var/log/nsm/{ HOSTNAME-INTERFACE }/pads_agent.log`
     *  prads_agent      `/var/log/nsm/{ HOSTNAME-INTERFACE }/prads.log`
     *  sancp_agent      `/var/log/nsm/{ HOSTNAME-INTERFACE }/sancp_agent.log`
+    *  Elasticsearch    `/var/log/elasticsearch/<hostname>.log`
+    *  Kibana           `/var/log/kibana/kibana.log`
+    *  Logstash         `/var/log/logstash/logstash.log`
+    *  Elastalert       `/var/log/elastalert/elastalert_stderr.log`
 
 * If this is a sensor sending alerts to master server, is autossh running?
 ```
