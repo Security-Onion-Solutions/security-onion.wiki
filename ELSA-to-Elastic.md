@@ -66,15 +66,6 @@ sudo so-elastic-download
 sudo so-elastic-configure
 ```
 
-For each sensor, add a line to `/etc/nsm/crossclustertab` like the following (replacing `sensorX` with the actual sensor name and `5000X` with the actual reverse port):
-```
-sensor1 172.18.0.1:50000
-```
-
-For each sensor, add a firewall rule (replacing `5000X` with the actual reverse port):
-```
-sudo ufw allow proto tcp from 172.18.0.0/24 to 172.18.0.1 port 50000
-```
 
 For each sensor ssh account, add lines to `/etc/ssh/sshd_config` like the following (replacing `$SSH_USERNAME` with the actual sensor ssh account):
 ```
@@ -111,24 +102,85 @@ sudo so-elastic-configure
 sudo so-autossh-restart
 ```
 
-Manually add transport settings to `/etc/elasticsearch/elasticsearch.yml` (replacing `$REVERSE_PORT` with the actual reverse port):
+Check to make sure the old ELSA autossh tunnel is not still running -- if it is, it could cause problems starting our new one for Elasticsearch:
+
+`ps aux | grep autossh`
+
+If you see something like the following:
+
+`4356  0.0  0.0   4356    92 ?        Ss   18:26   0:00 /usr/lib/autossh/autossh -M 0    -q -N -o ServerAliveInterval 60 -o ServerAliveCountMax 3 -i /root/.ssh/securityonion -L 3306:127.0.0.1:3306 -R 50000:localhost:3154 sensor@192.168.1.3`
+
+you'll need to kill it, then run `so-autossh-start` again
+
+`sudo kill -9 4356`
+`ps aux | grep autossh` (verify no process)
+`so-autossh-start'
+
+Checking again with `ps aux | grep autossh`, we see the correct connection information:
+
+ `17707  0.0  0.0   4356    92 ?        Ss   18:50   0:00 /usr/lib/autossh/autossh -M 0    -q -N -o ServerAliveInterval 60 -o ServerAliveCountMax 3 -i /root/.ssh/securityonion -R 172.18.0.1:50000:localhost:9300 sensor@192.168.1.3`
+
+Next we'll want to check to make sure `$REVERSE_PORT` was correctly set in /root/.ssh/securityonion_ssh.conf:
+
+`sudo cat /root/.ssh/securityonion_ssh.conf`
+
+We should get something like the following:
+
+`SSH_USERNAME=sensor
+SERVERNAME=192.168.1.3
+REVERSE_PORT=50000`
+
+
+Next, we'll manually add transport settings to `/etc/elasticsearch/elasticsearch.yml` (replacing `$REVERSE_PORT` with the actual reverse port):
 ```
 transport.bind_host: 0.0.0.0
 transport.publish_host: 172.18.0.1
-transport.publish_port: $REVERSE_PORT
+transport.publish_port: $REVERSE_PORT.
 ```
+
+*** `transport.publish_host` should ALWAYS be set to `172.18.0.1` ***
 
 Restart Elasticsearch:
 ```
 sudo docker restart so-elasticsearch
 ```
 
-On the master server, run:
+#### Back to the master server
+
+Next, we'll need to add the correct information for UFW and Elasticsearch so that we can query the sensor's Elasticsearch instance via Cross Cluster Search:
+
+For each sensor, add a firewall rule (replacing `5000X` with the actual reverse port):
 ```
-sudo so-crossclustercheck
-curl http://localhost:9200/_cluster/settings?pretty
+sudo ufw allow proto tcp from 172.18.0.0/24 to 172.18.0.1 port 5000X
 ```
+
+Log into Kibana, click Dev Tools, paste the following, and then click the green triangle to send the request:
+```
+GET _cluster/settings
+```
+The output pane on the right will then display `_cluster/settings` which will list the master server and any remote nodes.
+
+If any of your hostnames have capital letters, you'll want to lowercase those letters when adding these settings, given that our new standard is to use lowercase.  Paste the following into Dev Tools with the actual node name and $REVERSE_PORT you'd like to add:
+```
+PUT _cluster/settings
+{
+  "persistent": {
+    "search": {
+      "remote": {
+        "sensorname": {
+          "seeds": [ "172.18.0.1:5000X" ],
+          "skip_unavailable": true
+        }
+      }
+    }
+  }
+}
+```
+
+Next, we can do the following from within Kibana Dev Tools to check our configuration:
+
+`GET _cluster/settings`
 
 If everything worked, then you should see the new sensor listed in the output.
 
-Check Kibana and search for logs from the new sensor.
+Last, check the Kibana Overview Dashboard or Discover and search for logs from the new sensor.
