@@ -18,7 +18,7 @@ Below are several diagrams to represent the current architecture and deployment 
 ### Detailed Data Flow Diagram
 (click for larger version)
 
-<a href="https://user-images.githubusercontent.com/16829864/34129803-738b3b12-e413-11e7-875b-52c857168640.png"><img src="https://user-images.githubusercontent.com/16829864/34129803-738b3b12-e413-11e7-875b-52c857168640.png"></a>
+<a href="https://user-images.githubusercontent.com/16829864/38932904-7f582fa0-42e5-11e8-9079-b1e374972e0d.png"><img src="https://user-images.githubusercontent.com/16829864/38932904-7f582fa0-42e5-11e8-9079-b1e374972e0d.png"></a>
 
 ### Deployment Types
 #### Distributed
