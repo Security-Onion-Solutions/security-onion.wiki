@@ -138,7 +138,7 @@ transport.publish_host: 172.18.0.1
 transport.publish_port: $REVERSE_PORT.
 ```
 
-*** `transport.publish_host` should ALWAYS be set to `172.18.0.1` ***
+**`transport.publish_host` should ALWAYS be set to `172.18.0.1`**
 
 Restart Elasticsearch:
 ```
