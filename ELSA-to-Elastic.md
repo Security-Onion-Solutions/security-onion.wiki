@@ -106,15 +106,13 @@ Check to make sure the old ELSA autossh tunnel is not still running -- if it is,
 
 `ps aux | grep autossh`
 
-If you see something like the following:
+If you see something like the following, you'll need to kill it and run `so-autossh-start` again:
 
 `4356  0.0  0.0   4356    92 ?        Ss   18:26   0:00 /usr/lib/autossh/autossh -M 0    -q -N -o ServerAliveInterval 60 -o ServerAliveCountMax 3 -i /root/.ssh/securityonion -L 3306:127.0.0.1:3306 -R 50000:localhost:3154 sensor@192.168.1.3`
 
-you'll need to kill it, then run `so-autossh-start` again
-
-`sudo kill -9 4356`
-`ps aux | grep autossh` (verify no process)
-`so-autossh-start'
+`sudo kill -9 4356`   
+`ps aux | grep autossh` (verify no process)    
+`sudo so-autossh-start`
 
 Checking again with `ps aux | grep autossh`, we see the correct connection information:
 
