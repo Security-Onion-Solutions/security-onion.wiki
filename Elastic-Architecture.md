@@ -31,7 +31,7 @@ Below are several diagrams to represent the current architecture and deployment 
 - Recommended only if a standard distributed deployment is not possible.  
 - Consists of a master server, and one or more heavy nodes.
 
-<a href="https://user-images.githubusercontent.com/16829864/37864263-a0e57a26-2f42-11e8-93c2-1f8ba5c55f17.png"><img src="https://user-images.githubusercontent.com/16829864/37864263-a0e57a26-2f42-11e8-93c2-1f8ba5c55f17.png"></a>
+<a href="https://user-images.githubusercontent.com/16829864/38899267-58991eea-4265-11e8-88d4-18c3f3bb58dd.png"><img src="https://user-images.githubusercontent.com/16829864/38899267-58991eea-4265-11e8-88d4-18c3f3bb58dd.png"></a>
 
 #### Standalone
 - Not recommended for monitoring high-throughput links
