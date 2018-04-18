@@ -10,7 +10,7 @@ In Security Onion, we compile both of these with [PF_RING](PF_RING) for higher p
 ### Analysis
 You can analyze NIDS alerts from Snort/Suricata via:
 - [Squert](Squert)
-- [ELSA](ELSA)
+- [Kibana](Kibana)
 - [Sguil](Sguil)
 
 ### More Information
