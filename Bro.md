@@ -65,7 +65,7 @@ https://www.bro.org/sphinx-git/scripts/base/frameworks/notice/main.bro.html#type
 ...and others, which can be researched here:  
 https://www.bro.org/sphinx-git/script-reference/log-files.html
 
-As you can see, Bro log data can provide a wealth of information to the analyst, all easily accessible through [ELSA](https://github.com/Security-Onion-Solutions/security-onion/wiki/ELSA). 
+As you can see, Bro log data can provide a wealth of information to the analyst, all easily accessible through [Kibana](https://github.com/Security-Onion-Solutions/security-onion/wiki/Kibana). 
 
 #### Intel
 
