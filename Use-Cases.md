@@ -26,7 +26,7 @@ For more information, please see:
 https://github.com/Security-Onion-Solutions/security-onion/wiki/ProductionDeployment
 
 ### Analyst VM
-Install Security Onion in a VM on your local desktop or laptop.  Do NOT run Setup.  Launch the Sguil client and connect to sguild on your Production Master Server.  Launch the web browser and connect to Squert or ELSA on your Production Master Server.  
+Install Security Onion in a VM on your local desktop or laptop.  Do NOT run Setup.  Launch the Sguil client and connect to sguild on your Production Master Server.  Launch the web browser and connect to Squert or Kibana on your Production Master Server.  
 
 For more information, please see:  
 https://github.com/Security-Onion-Solutions/security-onion/wiki/ConnectingtoSguil#directly-connecting-to-sguild-remotely
