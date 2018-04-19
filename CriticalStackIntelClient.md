@@ -6,7 +6,7 @@ For installation steps, please see:<br/>
 http://taosecurity.blogspot.com/2015/01/try-critical-stack-intel-client.html
 
 ### Profit
-Once the client is correctly installed and configured , Bro should create `intel.log` in `/nsm/bro/logs`, and you should be able to successfully run pre-configured queries provided via the "Intel" query section within ELSA.
+Once the client is correctly installed and configured , Bro should create `intel.log` in `/nsm/bro/logs`, and you should be able to see logs via the Intel dashboard within Kibana.
 
 **Please note**: Depending on the type of traffic seen by Security Onion, it may take a while for information to be available, or for `intel.log` to be created, as this is only done once an indicator has been recognized.
 
