@@ -287,7 +287,7 @@ I talked about this on the [Packet Pushers](http://packetpushers.net/) podcast:<
 #### Why does Security Onion use `UTC`? ####
 [UTC and Time Zones](TimeZones)
 
-#### Why are the `timestamps` in ELSA not in UTC? ####
+#### Why are the `timestamps` in Kibana not in UTC? ####
 [UTC and Time Zones](TimeZones)
 
 #### Why is my disk filling up? ####
