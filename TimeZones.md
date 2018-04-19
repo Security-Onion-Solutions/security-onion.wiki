@@ -9,7 +9,7 @@ Trying to use a non-UTC timezone can result in the following:<br>
 
 Additionally, UTC comes in quite handy when you have sensors in different time zones and/or are trying to correlate events with other systems or teams.<br>
 
-Squert and ELSA allow you to render event timestamps in your local timezone.  ELSA by default will render timestamps in the timezone of your local browser (more info below) and Squert allows you to change your timezone.
+Squert and Kibana allow you to render event timestamps in your local timezone.  ELSA by default will render timestamps in the timezone of your local browser (more info below) and Squert allows you to change your timezone.
 
 #### How do I change the timezone for Ubuntu?
 When you run our Setup wizard, it should automatically set your timezone to UTC.  If you've already run Setup and then manually changed your timezone to non-UTC and would like to switch back to UTC, you can execute ```sudo dpkg-reconfigure tzdata```. Scroll to the bottom of the Continents list and select `None of the above`. In the second list, select `UTC`. (http://askubuntu.com/questions/138423/how-do-i-change-my-timezone-to-utc-gmt)
@@ -21,9 +21,12 @@ When you run our Setup wizard, it should automatically set your timezone to UTC.
 * set your timezone offset (labeled TZ OFFSET)
 * click the "save TZ" button
 
-#### Why are the timestamps in ELSA not in UTC?
+#### Why are the timestamps in Kibana not in UTC?
 
-By default, ELSA will display timestamps in the timezone of your local browser.  You can force ELSA to always display timestamps in UTC/GMT by configuring the use_utc setting in your ELSA Preferences panel.<br>
+By default, Kibana will display timestamps in the timezone of your local browser.  You can force Kibana to always display timestamps in UTC/GMT by setting dateFormat:tz to `UTC` in Kibana (Management > Advanced Settings) .<br>
+
+#### Why are the timestamps in ELSA not in UTC?
+By default, ELSA will display timestamps in the timezone of your local browser.  You can force ELSA to always display timestamps in UTC/GMT by configuring the `use_utc` setting in your ELSA Preferences panel.<br>
 <br>
 Known issue in ELSA 713 (old ELSA package):  If you access ELSA from a browser whose local timezone is not UTC <b>and</b> you haven't enabled the use_utc setting in your ELSA Preferences, then each search rolls the From time back the same number of hours as the UTC offset.  For example, suppose you login to ELSA and notice that the From defaults to 2013-05-05 18:01:50. When you then perform a search, the From changes to 2013-05-05 14:01:50.<br>
 <br>
