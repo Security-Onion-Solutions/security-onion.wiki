@@ -8,4 +8,4 @@ CapME is a web interface that allows you to:
 You can pivot to CapME from a NIDS alert in [Squert](Squert) or from any log in [Kibana](Kibana) that has timestamp, source IP, source port, destination IP, and destination port.
 
 ### Logging In
-When prompted for username/password, simply enter your normal Sguil/Squert/ELSA/Kibana username/password.  
+When prompted for username/password, simply enter your normal Sguil/Squert/Kibana username/password.  
