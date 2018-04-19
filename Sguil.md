@@ -28,7 +28,7 @@ https://github.com/Security-Onion-Solutions/security-onion/wiki/ConnectingtoSgui
 ### Pivot
 * pivot to transcript/Wireshark/NetworkMiner by right-clicking the Alert ID.
 * automatically pivot to ASCII transcript by middle-clicking the Alert ID.
-* pivot to ELSA by right-clicking an IP address and choosing "ELSA IP Lookup".
+* pivot to Kibana by right-clicking an IP address and choosing "Kibana IP Lookup".
 
 ### Agents ###
 Because Sguil is written in tcl/tk, it can only utilize`1024` sockets for receiving communication from various sensor agents (ossec_agent, pcap_agent, snort_agent).  Due to this restriction, you will want to keep in mind the number of sensors and sniffing interfaces you have connected to the master server/accessed by Sguil.
