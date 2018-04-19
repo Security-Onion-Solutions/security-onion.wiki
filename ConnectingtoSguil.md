@@ -54,4 +54,4 @@ sitting at the server's console. Because of this we can use localhost as the Sgu
 Once logged in we will be able to select which sensors we would like to monitor.
 
 Finally, select Start Sguil. Now you can view the alerts in real-time, perform advanced SQL queries,
-and pivot into a number of applications like Wireshark, ELSA, and NetworkMiner.
+and pivot into a number of applications like Wireshark, Kibana, and NetworkMiner.
