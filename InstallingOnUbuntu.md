@@ -22,7 +22,7 @@
 (Keep in mind, you will need to forward X for this to work:   
 https://groups.google.com/d/msg/security-onion/ceamp2XztVI/ECPOjaIqBwAJ)   
   1. Follow the prompts.<br>
-  1. Analyze alerts using the Sguil client, or open a browser to <a href='https://localhost'>https://localhost</a> where you can access `Squert` and `ELSA`.<br>
+  1. Analyze alerts using the Sguil client, or open a browser to <a href='https://localhost'>https://localhost</a> where you can access `Squert` and `Kibana`.<br>
   1. Follow the [upgrade](Upgrade) process.
 
 Please review the [PostInstallation](PostInstallation) page.
