@@ -65,14 +65,8 @@ The alert pane consists of several columns, explained below:
 ### Pivoting to Full Packet Capture
 Squert can pivot to [CapMe](CapMe) for full packet capture.  To do this, drill into an event and click on the Event ID.
 
-### Pivoting to ELSA
-Squert can pivot to [ELSA](ELSA) to query Bro logs, OSSEC logs, syslog, etc.  To do this, click an IP address, port, or signature, and then click ELSA.  In Security Onion 14.04, Squert pivots to ELSA using a relative hyperlink, so it should use the same hostname or IP address that you used to connect to Squert.  If you're still using Security Onion 12.04 and you need to change the IP address that Squert uses to pivot to ELSA, you can use the following code copied from sosetup (replacing $IP with your actual IP address or hostname):
-```
-# Pivot from Squert to ELSA
-URL="https://$IP:3154/?query_string=\"\${var}\"%20groupby:program"
-HEXVAL=$(xxd -pu -c 256 <<< "$URL")
-sudo mysql --defaults-file=/etc/mysql/debian.cnf -Dsecurityonion_db -e "INSERT IGNORE INTO filters (type,username,global,name,notes,alias,filter) VALUES ('url','','1','454C5341','','ELSA','$HEXVAL');"
-```
+### Pivoting to Kibana
+Squert can pivot to [Kibana](Kibana) to query Bro logs, OSSEC logs, syslog, etc.  To do this, click an IP address, port, or signature, and then click Kibana.  In Security Onion 14.04, Squert pivots to Kibana using a relative hyperlink, so it should use the same hostname or IP address that you used to connect to Squert.  
 
 ### Adding your own pivots
 If you're running the latest version of Squert, you can also add your own pivots as follows:
