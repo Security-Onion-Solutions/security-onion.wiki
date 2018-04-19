@@ -67,7 +67,7 @@ https://github.com/Security-Onion-Solutions/security-onion/blob/master/Verify_IS
    1. Setup will ask if you would like to skip network configuration.  If you are satisfied with the configuration you specified earlier, click "Yes, skip network configuration."
    1. Setup will ask if you would like to configure "Evaluation Mode" or "Production Mode".  For testing, you can simply configure "Evaluation Mode", otherwise, choose "Production Mode" to configure a number of options.  In this tutorial, we will choose "Evaluation Mode" for simplicity.  This will configure a single instance of Snort and Bro.  Select "Evaluation Mode" and click "OK".
    1. Setup will ask which interface(s) should be monitored.  Select the desired interfaces(s) and click "OK".
-   1. Setup will ask what username and password you would like to configure to access Sguil, Squert, and ELSA.  Enter the username and password, and verify the password, clicking "OK" at each prompt.
+   1. Setup will ask what username and password you would like to configure to access Sguil, Squert, and Kibana.  Enter the username and password, and verify the password, clicking "OK" at each prompt.
    1. Setup will present you with a summary of changes to be made upon confirmation.  If you are satisfied with the presented changes, click "Yes, proceed with the changes!".  
 
 ### Post-Installation
