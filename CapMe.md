@@ -5,7 +5,7 @@ CapME is a web interface that allows you to:
 * download a pcap
 
 ### Accessing
-You can pivot to CapME from a NIDS alert in [Squert](Squert) or from any log in [ELSA](ELSA) that has timestamp, source IP, source port, destination IP, and destination port.
+You can pivot to CapME from a NIDS alert in [Squert](Squert) or from any log in [Kibana](Kibana) that has timestamp, source IP, source port, destination IP, and destination port.
 
 ### Logging In
 When prompted for username/password, simply enter your normal Sguil/Squert/ELSA/Kibana username/password.  
