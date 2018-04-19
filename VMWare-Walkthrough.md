@@ -75,10 +75,10 @@ https://github.com/Security-Onion-Solutions/security-onion/blob/master/Verify_IS
 After setup is complete, you should be presented with several dialogs, offering suggestions and useful information, such as:
 
 * Setup log - can be found in /var/log/nsm/sosetup.log.
-* IDS Alerts can be found in Sguil, Squert, and ELSA.  
+* IDS Alerts can be found in Sguil, Squert, and Kibana.  
 https://github.com/Security-Onion-Solutions/security-onion/wiki/Sguil  
 https://github.com/Security-Onion-Solutions/security-onion/wiki/Squert  
-https://github.com/Security-Onion-Solutions/security-onion/wiki/ELSA  
+https://github.com/Security-Onion-Solutions/security-onion/wiki/Kibana  
 
 * Bro logs can be found in /nsm/bro.  
 https://github.com/Security-Onion-Solutions/security-onion/wiki/Bro
