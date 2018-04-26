@@ -49,3 +49,5 @@ Please see: [Installing GRR](GRR)
 Please see: [Installing NtopNG](DeployingNtopng)   
 #### Installing RITA on Security Onion   
 Please see: [Installing RITA](RITA)
+#### Installing Etherpad on Security Onion   
+Please see: [Installing Etherpad](Etherpad)
