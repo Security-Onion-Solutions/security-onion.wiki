@@ -12,4 +12,8 @@ Follow the prompts, until completion.
 
 You should then be able to access Etherpad at the destination defined in the setup script.
 
-Be sure to configure DNS or client hosts file(s) with the appropriate information, and run `sudo so-allow` to allow port 443 for analysts.
+Be sure to configure DNS or client hosts file(s) with the appropriate information, and run    
+
+`sudo so-allow` 
+
+to allow port 443 for analysts.
