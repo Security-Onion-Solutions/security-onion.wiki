@@ -42,7 +42,14 @@ Currently, new fields that do not match the template are stored in Elasticsearch
 
 If sending in custom logs to Security Onion that may not match existing fields for existing indices, it is recommended to create a dedicated index for the log source, as well as define a mapping template and output file for the custom log source.
 
-You can check to see if these templates are loaded by typing something like the following at a command prompt:
+To make sure Logstash can read the custom template:
+1. Place the template in `/etc/logstash/custom`.
+2. Make sure the template is added to `LOGSTASH_OPTIONS` in `/etc/nsm/securityonion.conf`:
+    `LOGSTASH_OPTIONS="--volume /etc/logstash/testme-template.json:/testme-template.json:ro"`
+3. Make sure the custom template is referenced in the appropriate output file (place the output file in `/etc/logstash/custom`, then modify it.).
+4. Restart Logstash.
+
+You can check to see if templates are loaded by typing something like the following at a command prompt:
 
 `curl localhost:9200/_template/logstash?pretty` 
 
