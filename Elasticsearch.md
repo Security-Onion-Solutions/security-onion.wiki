@@ -23,7 +23,7 @@ To see your existing shards:
 curl localhost:9200/_cat/shards
 ```
 
-To modify your number of shards, you can change `number_of_shards` in `/etc/logstash/*-template.json` and then restart Logstash.
+To modify your number of shards, you can change `number_of_shards` in `/etc/logstash/*-template.json` (first copy this file to `/etc/logstash/custom`, edit the file, then restart Logstash.
 
 Keep in mind, old indices will retain previous shard settings, and the above settings will only be applied to newly created indices.
 
