@@ -6,7 +6,7 @@ One way to do this by using the following **experimental** example script:
 
 https://raw.githubusercontent.com/weslambert/securityonion-elastic-misc/master/so-elastic-reindex
 
-### Example    
+### Re-Indexing
 Pull down the script to your Security Onion box:    
 
 `wget https://raw.githubusercontent.com/weslambert/securityonion-elastic-misc/master/so-elastic-reindex`    
