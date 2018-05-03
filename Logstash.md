@@ -53,6 +53,10 @@ You can check to see if templates are loaded by typing something like the follow
 
 `curl localhost:9200/_template/logstash?pretty` 
 
+If mappings defined in the template are different than in existing indices, you will receive mapping conflicts in Kibana.
+
+To avoid this, either remove the existing indices, wiping all data, or [re-index](Re‐Indexing).
+
 #### Logging
 Log file settings can be adjusted in `/etc/logstash/log4j2.properties`.  Currently, logs are set to rollover daily, and configured to be deleted after 7 days.    
 
