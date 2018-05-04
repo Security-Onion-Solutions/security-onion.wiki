@@ -1,5 +1,5 @@
 ### Introduction
-PCAPs (as a data type) typically take up the most disk space on a Security Onion sensor, and usually aren't able to be kept for extended periods of time.  We can lessen the space consumed by PCAPs by trimming them, using a special tool called [TrimPCAP](https://www.netresec.com/?page=TrimPCAP) from [NETRESEC](https://www.netresec.com/).  Using this tool, we can trim the flows within PCAPs to a desired size.     
+PCAPs (as a data type) typically take up the most disk space on a Security Onion sensor, and usually aren't able to be kept for extended periods of time.  We can lessen the space consumed by PCAPs and extend our retention time by trimming them, using a special tool called [TrimPCAP](https://www.netresec.com/?page=TrimPCAP) from [NETRESEC](https://www.netresec.com/).  Using this tool, we can trim the flows within PCAPs to a desired size.     
 
 **Please be aware and cognizant of the fact that it may take a while to process a large amount of PCAPs.  With this in mind, you'll want to consider running TrimPCAP at non-peak times (without high PCAP write volume, etc.).**
 
