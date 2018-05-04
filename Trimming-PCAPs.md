@@ -4,7 +4,7 @@ PCAPs typically take up the most disk space on a Security Onion sensor, and usua
 One retention schedule that could be used is as follows:   
 (http://www.netresec.com/?page=Blog&month=2017-12&post=Don%27t-Delete-PCAP-Files---Trim-Them)
 
-| Age| Size |
+| Age| Size (per flow) |
 | -- | -----|
 | Older than 3 days | 1MB |
 | Older than 6 days | 102KB |  
