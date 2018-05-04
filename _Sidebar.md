@@ -79,6 +79,7 @@
   * [MySQL Tuning](MySQLTuning)
   * [Adding a new disk](NewDisk)
   * [High Performance Tuning](High-Performance-Tuning)
+  * [Trimming PCAPs](Trimming-PCAPs)
 
 ## Tricks and Tips ##
   * [Best Practices](Best-Practices)
