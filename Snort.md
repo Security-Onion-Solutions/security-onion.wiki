@@ -9,6 +9,12 @@ You can configure Snort via snort.conf:
 `/etc/nsm/HOSTNAME-INTERFACE/snort.conf`  
 (where HOSTNAME is your actual hostname and INTERFACE is your actual sniffing interface)
 
+If you would like to configure/manage IDS rules, please see:
+
+https://github.com/Security-Onion-Solutions/security-onion/wiki/Rules   
+
+https://github.com/Security-Onion-Solutions/security-onion/wiki/ManagingAlerts
+
 ### Logging
 If you need to troubleshoot Snort, check the Snort log file:  
 `/var/log/nsm/HOSTNAME-INTERFACE/snortu-X.log`  
