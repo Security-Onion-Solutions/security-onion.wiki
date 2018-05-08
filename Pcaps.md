@@ -32,6 +32,8 @@ Security Onion 14.04 comes with several pcap samples in `/opt/samples/`.
 
   * http://www.defcon.org/html/links/dc-ctf.html  (You have to follow some of the links, which redirect to competitor blogs but there's lots of goodness).
   * https://archive.wrccdc.org/
+  * https://github.com/chrissanders/packets
+  * https://github.com/bro/bro/tree/master/testing/btest/Traces
 
 #### tcpreplay ####
 You can use `tcpreplay` to replay any of these pcaps on your Security Onion sensor.  For example, please see
