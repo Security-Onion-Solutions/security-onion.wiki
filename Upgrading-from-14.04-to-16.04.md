@@ -1,0 +1,159 @@
+Please read through this entire page before beginning!
+
+#### DISCLAIMERS
+
+* We offer no guarantees that this upgrade process will work perfectly.
+
+#### WARNINGS
+
+* Before upgrading production sensors, you should fully test this upgrade process on test sensors in a test environment that closely matches your production environment.
+
+* Argus, Pads, and Prads are no longer supported -- these software packages will be removed upon upgrade and will not be supported in future releases.
+
+#### PRE-UPGRADE NOTES
+
+* If you are behind a proxy, make sure that you've [configured your proxy settings](Proxy).  In the commands below that use sudo, you may need to use `sudo -i` so that your proxy settings are applied to the sudo environment.
+
+* The upgrade process will take at **least** 1-2 hours (per server/sensor), depending on the speed of your server hardware and Internet connection.  Please plan accordingly.
+
+* If you’re upgrading a distributed deployment, you’ll need to perform the steps below on the master server and all sensors, but make sure you **start with the master server first!**
+
+* After upgrading the master server, ensure all sensors are upgraded as soon as possible to minimize disruption and/or incompatibility issues.  Mixed-release (14.04 + 16.04) environments are currently untested and unsupported.
+
+#### PREPARATION
+* Start with a fully configured Security Onion 14.04 (Elastic Stack) installation.  
+
+* If running in a VM, create a snapshot so that you can revert if necessary.
+
+* You may want to record a transcript of the full upgrade so you can refer back to it in case of any errors.  For more information, please see <https://www.debian.org/releases/stable/i386/release-notes/ch-upgrading.en.html#record-session>.
+
+* NON-MASTER MACHINES ONLY - If the master server has already been upgraded, on each forward node, heavy node, or storage node, do the following:
+```
+    sudo rm /etc/apt/sources.list.d/securityonion-ubuntu-stable-xenial.list  
+    sudo service salt-minion stop
+```
+
+* Ensure all 14.04 updates are installed:  
+`sudo soup`
+
+* If soup prompted to reboot, go ahead and do that.  If it didn’t, go
+ahead and reboot anyway:  
+`sudo reboot`
+
+* Review sostat output to make sure system is healthy before continuing:  
+`sudo sostat`
+
+* **IMPORTANT!** Backup Bro config since it will be removed when Ubuntu removes the package:  
+```
+sudo sed -i 's|PREV="2.5.3"|PREV="pre-upgrade-to-16.04"|g' /var/lib/dpkg/info/securityonion-bro.preinst
+sudo /var/lib/dpkg/info/securityonion-bro.preinst install
+```
+
+* Verify that Bro config was backed up to /opt/bro/etc_pre-upgrade-to-16.04/ (you should have files in this directory):  
+`ls -alh /opt/bro/etc_pre-upgrade-to-16.04/`
+
+* You may want to backup any other files that you've manually modified.
+
+#### UPGRADE FROM UBUNTU 14.04 TO UBUNTU 16.04
+
+* Configure Ubuntu to look for the 16.04 upgrade:  
+`sudo sed -i 's|Prompt=never|Prompt=lts|g' /etc/update-manager/release-upgrades`
+
+* Kill xscreensaver (otherwise, do-release-upgrade in the next step will prompt you to do so):  
+`sudo pkill xscreensaver`
+
+* Initiate upgrade to Ubuntu 16.04:  
+`sudo do-release-upgrade`
+
+* Follow the prompts. If you receive a prompt regarding xscreensaver, select OK. You may receive prompts regarding files that have changed like the following:
+
+    | file       | answer |
+    | ---------- | :----: |
+    | /etc/sudoers | `Y` |
+    | /etc/default/grub | `N` |
+    | /etc/apt/apt.conf.d/01autoremove | `N` |
+    | /etc/apache2/mods-available/ssl.conf | `Y` |
+    | /etc/apache2/apache2.conf | `Y` |
+    | /etc/apache2/ports.conf | `Y` |
+    | /etc/syslog-ng/syslog-ng.conf | `N` |
+    | /etc/php5/apache2/php.ini | `Y` |
+    | /etc/xdg/menus/gnome-flashback-applications.menu | `N` |
+
+* These are files that Security Onion modifies, and you may receive prompts for additional files that you have modified. The safest option for each of these is to choose to install the package maintainer’s version (`Y`, where applicable), with the exception of the prompt in regard to syslog-ng.conf. Choosing the installation of the package maintainer's version will back up the existing file in case you need to review it later for any custom modifications you had made.<br>
+* **IMPORTANT!**  If you receive a prompt regarding syslog-ng.conf, press `N` to keep your currently-installed version.
+
+* If you receive an error message in regard to mysql-server, please disregard and continue with the upgrade.
+
+* When prompted to restart, press `Y` to continue.
+
+#### ADD BACK SECURITY ONION PACKAGES
+
+* After rebooting, log back in.  
+
+* If running in a VM, perform a snapshot.  
+
+* Open a terminal, remove the old PPA, and add our stable PPA:     
+```
+ sudo rm /etc/apt/sources.list.d/*    
+ sudo add-apt-repository -y ppa:securityonion/stable    
+ sudo apt-get update 
+```
+* Add back any missing Security Onion packages by installing the `securityonion-iso` metapackage.  If you didn't install from our ISO and instead installed from your preferred flavor of Ubuntu and added our PPA and packages, then you may not necessarily need to install the `securityonion-iso` metapackage. In the command below, you can replace `securityonion-iso` with the same Security Onion metapackage(s) you originally installed (`securityonion-server`, `securityonion-sensor`,        `securityonion-all`, `securityonion-elsa`, etc).:
+
+    `sudo apt-get install securityonion-iso syslog-ng-core`<br>
+
+* **IMPORTANT!** If you receive a prompt regarding `syslog-ng.conf`, press `N` to keep your currently-installed version. 
+   
+* If you encounter an error in regard to `mod_passenger.so`, try disabling the module as follows:  
+   `sudo a2dismod passenger`  
+
+* Copy backed up Bro config back to `/opt/bro/etc`:    
+`sudo cp /opt/bro/etc_pre-upgrade-to-16.04/* /opt/bro/etc`
+
+* Stop salt-minion and salt-master before running soup:
+`sudo service salt-minion stop`
+`sudo service salt-master stop`
+    
+* Update all packages that are currently installed:  
+`sudo soup -y`
+
+* Soup should prompt for a reboot.  After reboot, run the following to enabled `securityonion.service`:   
+`sudo systemctl enable securityonion.service`
+
+* NON-MASTER MACHINES ONLY - run the following to disable MySQL:   
+`sudo systemctl disable mysql`
+
+* Reboot again:   
+`sudo reboot`
+
+* MASTER ONLY - If sguild does not start after reboot, try running `sguil-db-purge`:   
+`sudo sguil-db-purge`
+
+
+
+#### CLEAN UP
+
+* Review your Snort/Suricata/Bro/other configuration for any local customizations that you may need to re-apply.
+
+* Clean up old UFW file:  
+`sudo rm /etc/ufw/applications.d/apache2.2-common`
+
+* Remove any unnecessary packages:  
+`sudo apt-get autoremove`
+
+* Reboot:  
+`sudo reboot`
+
+#### VERIFY
+
+* After rebooting, log back in.
+
+* Keep in mind that there is a 60 second delay after the system boots before it tries to start any Security Onion processes, so wait a minute or two before continuing.
+
+* Verify services are running:  
+`sudo service so-status`
+
+* Run sostat and look for anything out of the ordinary:  
+`sudo sostat`
+
+* Check log files for anything out of the ordinary.
