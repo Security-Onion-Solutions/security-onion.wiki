@@ -80,6 +80,7 @@ sudo /var/lib/dpkg/info/securityonion-bro.preinst install
     | /etc/sudoers | `Y` |
     | /etc/default/grub | `N` |
     | /etc/apt/apt.conf.d/01autoremove | `N` |
+    | /etc/apt/apt.conf.d/99update-notifier | `N` |
     | /etc/apache2/mods-available/ssl.conf | `Y` |
     | /etc/apache2/apache2.conf | `Y` |
     | /etc/apache2/ports.conf | `Y` |
