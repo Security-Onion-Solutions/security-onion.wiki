@@ -69,6 +69,10 @@ sudo /var/lib/dpkg/info/securityonion-bro.preinst install
 
 * If you receive a prompt to restart services during the upgrade, choose `Yes`.
 
+* If you receive a prompt to allow non-superusers to capture packets (Wireshark), choose `No`.
+
+* If you receive a prompt in regard to grub configuration, choose `keep local GRUB configuration`.
+
 * Follow the prompts. If you receive a prompt regarding xscreensaver, select OK. You may receive prompts regarding files that have changed like the following:
 
     | file       | answer |
@@ -82,6 +86,7 @@ sudo /var/lib/dpkg/info/securityonion-bro.preinst install
     | /etc/syslog-ng/syslog-ng.conf | `N` |
     | /etc/php5/apache2/php.ini | `Y` |
     | /etc/xdg/menus/gnome-flashback-applications.menu | `N` |
+    | /etc/redis/redis.conf | `N` |   
 
 * These are files that Security Onion modifies, and you may receive prompts for additional files that you have modified. The safest option for each of these is to choose to install the package maintainer’s version (`Y`, where applicable), with the exception of the prompt in regard to syslog-ng.conf. Choosing the installation of the package maintainer's version will back up the existing file in case you need to review it later for any custom modifications you had made.<br>
 * **IMPORTANT!**  If you receive a prompt regarding syslog-ng.conf, press `N` to keep your currently-installed version.
