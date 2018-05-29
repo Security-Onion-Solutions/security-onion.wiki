@@ -8,7 +8,9 @@ Please read through this entire page before beginning!
 
 * Before upgrading production sensors, you should fully test this upgrade process on test sensors in a test environment that closely matches your production environment.
 
-* Argus, Pads, and Prads are no longer supported -- these software packages will be removed upon upgrade and will not be supported in future releases.
+* Argus, Pads, Prads, and ELSA are no longer supported -- these software packages will be removed upon upgrade and will not be supported in future releases.
+
+* If you were previously running ELSA, please ensure your system has been converted to [Elastic](https://github.com/Security-Onion-Solutions/security-onion/wiki/ELSA-to-Elastic) before upgrading.
 
 #### PRE-UPGRADE NOTES
 
