@@ -117,7 +117,7 @@ sudo /var/lib/dpkg/info/securityonion-bro.preinst install
 * Update all packages that are currently installed:  
 `sudo soup -y`
 
-* Soup should prompt for a reboot.  After reboot, run the following to enabled `securityonion.service`:   
+* Soup should prompt for a reboot.  After reboot, run the following to enable `securityonion.service`:   
 `sudo systemctl enable securityonion.service`
 
 * NON-MASTER MACHINES ONLY - run the following to disable MySQL:   
