@@ -67,6 +67,8 @@ sudo /var/lib/dpkg/info/securityonion-bro.preinst install
 * Initiate upgrade to Ubuntu 16.04:  
 `sudo do-release-upgrade`
 
+* If you receive a prompt to restart services during the upgrade, choose `Yes`.
+
 * Follow the prompts. If you receive a prompt regarding xscreensaver, select OK. You may receive prompts regarding files that have changed like the following:
 
     | file       | answer |
