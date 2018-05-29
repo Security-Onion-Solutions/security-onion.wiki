@@ -109,7 +109,7 @@ sudo /var/lib/dpkg/info/securityonion-bro.preinst install
  sudo add-apt-repository -y ppa:securityonion/stable    
  sudo apt-get update 
 ```
-* Add back any missing Security Onion packages by installing the `securityonion-iso` metapackage.  If you didn't install from our ISO and instead installed from your preferred flavor of Ubuntu and added our PPA and packages, then you may not necessarily need to install the `securityonion-iso` metapackage. In the command below, you can replace `securityonion-iso` with the same Security Onion metapackage(s) you originally installed (`securityonion-server`, `securityonion-sensor`,        `securityonion-all`, `securityonion-elsa`, etc).:
+* Add back any missing Security Onion packages by installing the `securityonion-iso` metapackage.  If you didn't install from our ISO and instead installed from your preferred flavor of Ubuntu and added our PPA and packages, then you may not necessarily need to install the `securityonion-iso` metapackage. In the command below, you can replace `securityonion-iso` with the same Security Onion metapackage(s) you originally installed (`securityonion-server`, `securityonion-sensor`,        `securityonion-all`, etc).:
 
     `sudo apt-get install securityonion-iso syslog-ng-core`<br>
 
@@ -159,12 +159,16 @@ sudo /var/lib/dpkg/info/securityonion-bro.preinst install
 
 * After rebooting, log back in.
 
-* Keep in mind that there is a 60 second delay after the system boots before it tries to start any Security Onion processes, so wait a minute or two before continuing.
+* Keep in mind, Logstash may take a few minutes to initialize, so you may want to wait a few minutes before continuing.
 
 * Verify services are running:  
-`sudo service so-status`
+`sudo so-status`
 
 * Run sostat and look for anything out of the ordinary:  
 `sudo sostat`
 
 * Check log files for anything out of the ordinary.
+
+#### OPTIONAL
+* Switch to pure GNOME desktop:   
+`sudo so-desktop-gnome`
