@@ -2,22 +2,22 @@ Services are controlled by the NSM scripts.
 
 Check status of all services:
 ```
-sudo service nsm status
+sudo so-status
 ```
 
 Start all services:
 ```
-sudo service nsm start
+sudo so-start
 ```
 
 Stop all services:
 ```
-sudo service nsm stop
+sudo so-stop
 ```
 
 Restart all services:
 ```
-sudo service nsm restart
+sudo so-restart
 ```
 
 # Server services
