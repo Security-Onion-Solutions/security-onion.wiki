@@ -1,7 +1,10 @@
 #### If you're going to be deploying Security Onion in production, follow these steps: ####
-  1. First, check the [Hardware Requirements](Hardware) page.
-  1. [Download and verify the Security Onion ISO image](https://github.com/Security-Onion-Solutions/security-onion/blob/master/Verify_ISO.md) OR download and verify the ISO image for your preferred flavor of Ubuntu 14.04 64-bit.  
-  1. If deploying a [distributed](https://github.com/Security-Onion-Solutions/security-onion/wiki/Elastic-Architecture#distributed) environment, you’ll need to perform the remaining steps on the server, as well as all forward and storage nodes, but make sure you install/configure the master server first.  For best performance, the master server should be dedicated to just being a server for the other nodes (the master server should have no sniffing interfaces of its own).  Please note that [forward](https://github.com/Security-Onion-Solutions/security-onion/wiki/Elastic-Architecture#forward-node) and [heavy](https://github.com/Security-Onion-Solutions/security-onion/wiki/Elastic-Architecture#heavy-node) nodes need to connect to the [master server](https://github.com/Security-Onion-Solutions/security-onion/wiki/Elastic-Architecture#master) on ports 22 and 7736.  If you choose to enable salt for node management, nodes will need to be able to connect to the master server on ports 4505 and 4506.<br>
+##### Hardware Requirements
+First, check the [Hardware Requirements](Hardware) page.
+##### Download and Verify
+[Download and verify the Security Onion ISO image](https://github.com/Security-Onion-Solutions/security-onion/blob/master/Verify_ISO.md) OR download and verify the ISO image for your preferred flavor of Ubuntu 14.04 64-bit.  
+##### Install 
+If deploying a [distributed](https://github.com/Security-Onion-Solutions/security-onion/wiki/Elastic-Architecture#distributed) environment, you’ll need to perform the remaining steps on the server, as well as all forward and storage nodes, but make sure you install/configure the master server first.  For best performance, the master server should be dedicated to just being a server for the other nodes (the master server should have no sniffing interfaces of its own).  Please note that [forward](https://github.com/Security-Onion-Solutions/security-onion/wiki/Elastic-Architecture#forward-node) and [heavy](https://github.com/Security-Onion-Solutions/security-onion/wiki/Elastic-Architecture#heavy-node) nodes need to connect to the [master server](https://github.com/Security-Onion-Solutions/security-onion/wiki/Elastic-Architecture#master) on ports 22 and 7736.  If you choose to enable salt for node management, nodes will need to be able to connect to the master server on ports 4505 and 4506.<br>
   1. Using the downloaded ISO, install the operating system. If prompted with an "encrypt home folder" option, DO NOT enable this feature.  If asked about automatic updates, DO NOT enable automatic updates.  If prompted to install any additional packages, the only option you should choose is OpenSSH Server (openssh-server). Specifically, do NOT choose MySQL. All other required dependencies will be installed automatically.<br>
   1. When asked about partitioning, there are a few things to keep in mind:  
       * If you have more than 2TB of disk space, you will probably want to create a dedicated `/boot` partition at the beginning of the disk to ensure that you don’t have any Grub booting issues.  Choosing the LVM option should do this automatically.  
@@ -28,6 +31,7 @@
 `sudo apt-get -y install securityonion-all syslog-ng-core`
   1. OPTIONAL: If you want to use [Salt](Salt) to manage your deployment, also install securityonion-onionsalt.  You can do this before or after Setup, but it's much easier if you do it before Setup.<br>
 `sudo apt-get -y install securityonion-onionsalt`
+##### Setup
   1. Run the Setup wizard.  If you are locally on the box, you can run the GUI:  
 `sudo sosetup`  
 Otherwise, if you are remote and logged in over ssh, you can run CLI-only Setup using sosetup.conf.  For more information, please see /usr/share/securityonion/sosetup.conf.
