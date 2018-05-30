@@ -54,20 +54,20 @@ The following examples are for Bro, but you could substitute whatever sensor ser
 
 Check status of Bro:
 ```
-sudo nsm_sensor_ps-status --only-bro
+sudo so-bro-status
 ```
 
 Start Bro:
 ```
-sudo nsm_sensor_ps-start --only-bro
+sudo so-bro-start
 ```
 
 Stop Bro:
 ```
-sudo nsm_sensor_ps-stop --only-bro
+sudo so-bro-stop
 ```
 
 Restart Bro:
 ```
-sudo nsm_sensor_ps-restart --only-bro
+sudo so-bro-restart
 ```
