@@ -169,6 +169,20 @@ sudo /var/lib/dpkg/info/securityonion-bro.preinst install
 
 * Check log files for anything out of the ordinary.
 
+#### MYSQL ROOT PASSWORD
+* We will need to set a randomized root password for MySQL.  We can do so by doing the following:    
+##### Reset debian.cnf:       
+`sudo rm /etc/mysql/debian.cnf`    
+`sudo dpkg-reconfigure --frontend noninteractive mysql-server-5.7`   
+
+##### If root password is blank, set random password:   
+    
+     if echo "quit" | mysql -uroot 2>/dev/null; then
+          PASSWORD=$(LC_ALL=C </dev/urandom tr -dc '[:alnum:]' | head -c 32)
+          mysql --defaults-file=/etc/mysql/debian.cnf -e "ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY 
+         '$PASSWORD';"
+     fi
+
 #### OPTIONAL
 * Switch to pure GNOME desktop:   
 `sudo so-desktop-gnome`
