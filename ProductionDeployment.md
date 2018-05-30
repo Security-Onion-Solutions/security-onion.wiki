@@ -1,18 +1,19 @@
 #### If you're going to be deploying Security Onion in production, follow these steps: ####
   1. First, check the [Hardware Requirements](Hardware) page.
-  1. [Download and verify the Security Onion ISO image](https://github.com/Security-Onion-Solutions/security-onion/blob/master/Verify_ISO.md) OR download and verify the ISO image for your preferred flavor of Ubuntu 14.04 32-bit/64-bit.  
-  1. If deploying a distributed environment (a master server and one or more slave sensors), you’ll need to perform the remaining steps on the server and all sensors, but make sure you install/configure the master server first.  For best performance, the master server should be dedicated to just being a server for the other sensor boxes (the master server should have no sniffing interfaces of its own).  Please note that sensors need to connect to the master server on ports 22 and 7736.  If you choose to enable salt for sensor management, they will also need to be able to connect to the master server on ports 4505 and 4506.<br>
+  1. [Download and verify the Security Onion ISO image](https://github.com/Security-Onion-Solutions/security-onion/blob/master/Verify_ISO.md) OR download and verify the ISO image for your preferred flavor of Ubuntu 14.04 64-bit.  
+  1. If deploying a [distributed](https://github.com/Security-Onion-Solutions/security-onion/wiki/Elastic-Architecture#distributed) environment, you’ll need to perform the remaining steps on the server, as well as all forward and storage nodes, but make sure you install/configure the master server first.  For best performance, the master server should be dedicated to just being a server for the other nodes (the master server should have no sniffing interfaces of its own).  Please note that [forward](https://github.com/Security-Onion-Solutions/security-onion/wiki/Elastic-Architecture#forward-node) and [heavy](https://github.com/Security-Onion-Solutions/security-onion/wiki/Elastic-Architecture#heavy-node) nodes need to connect to the [master server](https://github.com/Security-Onion-Solutions/security-onion/wiki/Elastic-Architecture#master) on ports 22 and 7736.  If you choose to enable salt for node management, nodes will need to be able to connect to the master server on ports 4505 and 4506.<br>
   1. Using the downloaded ISO, install the operating system. If prompted with an "encrypt home folder" option, DO NOT enable this feature.  If asked about automatic updates, DO NOT enable automatic updates.  If prompted to install any additional packages, the only option you should choose is OpenSSH Server (openssh-server). Specifically, do NOT choose MySQL. All other required dependencies will be installed automatically.<br>
   1. When asked about partitioning, there are a few things to keep in mind:  
       * If you have more than 2TB of disk space, you will probably want to create a dedicated `/boot` partition at the beginning of the disk to ensure that you don’t have any Grub booting issues.  Choosing the LVM option should do this automatically.  
       * Check to see if the installer allocates a large amount of space to /home. If this is the case, you may want to shrink /home to give more space to /.<br>
-      * The Sguil database on the server (doesn’t exist on sensor-only installations) can grow fairly large (100GB or more for decent-size networks). It’s stored at `/var/lib/mysql/`, so you may want to put /var on a dedicated partition/disk and assign a good amount of disk space to it. Also see the `DAYSTOKEEP` instructions on the [Post-Installation page](https://github.com/Security-Onion-Solutions/security-onion/wiki/PostInstallation).<br>
-      * Sensors store full packet captures at `/nsm/sensor_data/`, so you may want to put `/nsm` on a dedicated partition/disk and assign as much disk space as possible (1TB or more). For larger volumes you might also consider using XFS for the `/nsm` partition.<br>
+      * The Sguil database on the server (doesn’t exist on other node types) can grow fairly large (100GB or more for decent-size networks). It’s stored at `/var/lib/mysql/`, so you may want to put /var on a dedicated partition/disk and assign a good amount of disk space to it. Also see the `DAYSTOKEEP` instructions on the [Post-Installation page](https://github.com/Security-Onion-Solutions/security-onion/wiki/PostInstallation).<br>
+      * Forward, Heavy, and Standalone nodes store full packet captures at `/nsm/sensor_data/`, so you may want to put `/nsm` on a dedicated partition/disk and assign as much disk space as possible (1TB or more). For larger volumes you might also consider using XFS for the `/nsm` partition.  
+      * For Heavy, Standalone, and Storage Nodes, it is highly recommended to place `/nsm/elasticsearch` and `/nsm/logstash` on SSD or fast spinning disk in a RAID 10 configuration.  See [Hardware Requirements](https://github.com/Security-Onion-Solutions/security-onion/wiki/Hardware#elastic-stack) for more details.<br>
+
   1. When installation completes, reboot into your new installation and login with the credentials you specified during installation.<br>
   1. If you’re running a VM, now would be a good time to snapshot it so you can revert later if you need to.<br>
   1. Verify that you have Internet connectivity. If necessary, configure your [proxy](Proxy) settings</a>.<br>
   1. If you installed from the Security Onion 14.04 ISO image, run `sudo soup`, reboot if prompted, and then skip to the "Setup wizard" step below.<br>
-  1. If your machine is running a 32 bit version of Ubuntu and you have more than 4GB of RAM, <a href='https://help.ubuntu.com/community/EnablingPAE'>install the PAE kernel</a>.<br>
   1. Install all Ubuntu updates and reboot:  
 ```sudo apt-get update && sudo apt-get dist-upgrade && sudo reboot```
   1. Log back in and configure MySQL not to prompt for root password:<br>
@@ -40,41 +41,73 @@ Otherwise, if you are remote and logged in over ssh, you can run CLI-only Setup 
   1. If you need to adjust any network settings manually (e.g. `MTU`), you may edit `/etc/network/interfaces` before rebooting.<br>
   1. When ready to reboot, click "Yes, reboot!”<br>
   1. After rebooting, log back in and start the Setup wizard again (GUI if local, sosetup.conf CLI if remote). It will detect that you have already configured /etc/network/interfaces and will walk you through the rest of the configuration.<br>
-  1. Select Production Mode.<br>
-  1. Choose whether the host being configured will be Standalone, Server, or Sensor.  If deploying a distributed environment (a master server and one or more slave sensors), the master server should be dedicated to just being a server for the other sensor boxes (the master server should have no sniffing interfaces of its own).  So the first box should be configured using "Server" and the remaining boxes should be configured using "Sensor".<br>
-      * Standalone<br>
-        * You will be prompted to specify which IDS Engine (Snort or Suricata) you would like to use.<br>
-        * If you have multiple CPU cores available, the Best Practices option should automatically assign an equal number of IDS and Bro processes based on your number of CPU cores.  If instead of Best Practices you choose Custom, then you'll be prompted to designate how many IDS and Bro processes you would like to run. (These settings can be modified later by changing the `IDS_LB_PROCS` variable in `/etc/nsm/$HOSTNAME-$INTERFACE/sensor.conf` and the `lb_procs` variable in `/opt/bro/etc/node.cfg`, respectively).<br>
-        * You’ll be asked which IDS ruleset you would like to use.<br>
-        * You will then be prompted for user account information for Sguil, Squert, and Kibana.<br>
-        * You’ll be prompted to proceed with making the changes to setup Security Onion.<br>
-      * Server<br>
-        * You will be prompted to specify which IDS Engine (Snort or Suricata) you would like to use.<br>
-        * You’ll be asked which IDS ruleset you would like to use.<br>
-        * You will then be prompted for user account information for Sguil, Squert, and Kibana.<br>
-        * You’ll be prompted to proceed with making the changes to setup Security Onion.<br>
-      * Sensor<br>
-        * You will be prompted for an SSH account on the master server that has sudo privileges. (Note: the management interface on the sensor must be able to SSH to the management interface on the server, so please make sure that your server has been set up and you have network connectivity and no firewall rules that would block this traffic.) Consider creating a separate SSH account on the master server for each sensor so that if a sensor is ever compromised, its individual account can be disabled without affecting the other sensors. To do this, create a new user using the `sudo adduser $user` command (replacing $user with the actual username).  (The new account must have a full home directory. If you do not create it when you create the account, copy `/etc/skel` to `/home/$user` and do `chown -R $user:$user /home/$user`. This is needed so the .ssh directory may be created to manage the connection.)  Then add the new user to the sudo group with the `sudo adduser $user sudo` command. Once Setup is complete, the user can be removed from the sudo group with the `sudo deluser $user sudo` command.<br><br>For example, suppose you’re setting up a server and two separate sensors and you want to use sensor1 as the SSH username for the first sensor and sensor2 as the SSH username for the second sensor (these are just examples, you should replace sensor1 and sensor2 with your own usernames):<br>
-          * SERVER<br>
-            * run through sosetup, choosing Production Mode and choosing Server only (no sniffing)<br>
-          * FIRST SENSOR - username sensor1<br>
-            * create an account on the SERVER called sensor1:<br>
-`sudo adduser sensor1`
-            * add the new account to the sudo group:<br>
-`sudo adduser sensor1 sudo`
-            * run through sosetup on the SENSOR<br>
-            * on the SERVER, remove the account from the sudo group (but leave the account active):<br>
-`sudo deluser sensor1 sudo`
-          * SECOND SENSOR - username sensor2<br>
-            * create a second account on the SERVER and add it to the sudo group:<br>
-`sudo adduser sensor2`
-            * add the new account to the sudo group:<br>
-`sudo adduser sensor2 sudo`
-            * run through SETUP on the second SENSOR<br>
-            * on the SERVER, remove the account from the sudo group (but leave the account active):<br>
-`sudo deluser sensor2 sudo`
-        * You’ll be asked which network interface should be monitored.<br>
-        * If you have multiple CPU cores available, the Best Practices option should automatically assign an equal number of IDS and Bro processes based on your number of CPU cores.  If instead of Best Practices you choose Custom, then you'll be prompted to designate how many IDS and Bro processes you would like to run. (These settings can be modified later by changing the `IDS_LB_PROCS` variable in `/etc/nsm/$HOSTNAME-$INTERFACE/sensor.conf` and the `lb_procs` variable in `/opt/bro/etc/node.cfg`, respectively).
+  1. Select `Production Mode`.<br>
+  1. Select `New` or `Existing` (`New` if this is a master or standalone, and `Existing` for forward, heavy, and storage nodes).
+  * New
+    1. Provide a username and password for the analyst user.
+    1. Select `Best Practices`.
+    1. Choose your IDS ruleset.
+    1. Choose your IDS engine (Snort or Suricata).
+    1. Choose whether or not to enable sensor services:
 
+    * Master Server
+      1. Do not enable sensor services.
+      1. Choose whether or not to use storage nodes for log storage.<br>  
+  
+            * Storage node    
+                1. Use storage node for load-balancing.    
+          _Please note:  If you choose this option, until a storage node is configured and Logstash has intialized (on the storage node), you will not be able to review log data for configured forward nodes in Kibana._
+            * Local storage     
+                1.  Store logs locally. 
+      1. Select `Yes` to proceed with your changes.
+    
+    * Standalone   
+      1. Enable sensor services
+      1. Choose whether or not to use storage nodes for log storage:
+      
+            * Storage node    
+                 1. Use storage node for load-balancing.    
+                 _Please note:  If you choose this option, until a storage node is configured and Logstash has intialized (on the storage node), you will not be able to review log data from sensor services in Kibana._
+            * Local storage     
+                1.  Store logs locally.
+      1. Select `Yes` to proceed with your changes.
+      
+  * Existing
+    1. Provide the hostname or IP address of the master server (some folks may want to specify the IP/hostname of the master server in `/etc/hosts` and use the specified hostname during setup -- this may help in the event the master server IP changes.)
+    1. Provide a username to SSH to the master for the node (should have already been created on the master and added to the sudo group).  Please make sure that your server has been set up and you have network connectivity and no firewall rules that would block this traffic. Additionally, consider creating a separate SSH account on the master server for each node so that if a node is ever compromised, its individual account can be disabled without affecting the other nodes.
 
-Proceed to [PostInstallation](PostInstallation).
+        _On the Master, the following or similar should have been run (where `$nodeuser` is your specified user):_   
+
+        `sudo adduser $nodeuser && sudo adduser $nodeuser sudo`    
+
+        The new account must have a full home directory. If you do not create it when you create the account, copy 
+        `/etc/skel` to `/home/$nodeuser` and do `chown -R $nodeuser:$nodeuser /home/$nodeuser`. This is needed so the .ssh directory may be created to manage the connection.
+
+        _NOTE: This user should be removed from the sudo group on the master server after setup_.  
+
+    1. Select Node Type:   
+ 
+          * Forward Node
+              - Select `Best Practices`. 
+              - Keep the default for PF_RING min_num_slots, unless you would like to change it.
+              - Modify the selected sniffing interfaces if necessary -- otherwise, continue.
+              - Modify HOME_NET as desired.
+              - Select `Yes` to proceed with your changes.    
+          
+          _Please note:  If you chose to use one or more storage nodes with your master server, you will be able to receive IDS alerts and pull PCAPs from the forward node once setup completes, however, you will not be able to review other logs (i.e. Bro logs in Kibana) from the node until a storage node has been configured for the master server and Logstash on the storage node has initialized._
+          * Heavy Node
+              - Select `Best Practices`.
+              - Keep the default for PF_RING min_num_slots, unless you would like to change it.
+              - Modify the selected sniffing interfaces if necessary -- otherwise, continue.
+              - Modify HOME_NET as desired.
+              - Provide amount of disk space to be used for Elasticsearch to store logs (default is half of available disk space).
+              - Select `Yes` to proceed with your changes.
+          * Storage Node
+              - Provide amount of disk space to be used for Elasticsearch to store logs (default is half of available disk space).
+              - Select `Yes` to proceed with your changes.
+    
+
+    1. Remove `$nodeuser` from the sudo group on the master server:    
+    `sudo deluser $nodeuser sudo`
+
+#### Proceed to [PostInstallation](PostInstallation)
