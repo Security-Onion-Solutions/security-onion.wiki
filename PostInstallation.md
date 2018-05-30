@@ -1,10 +1,10 @@
 #### Check services
 
 - Verify services are running:  
-```sudo service nsm status```
+```sudo so-status```
 
 - If any services are not running, try starting them:  
-```sudo service nsm start```
+```sudo so-start```
 
 #### Tuning / Miscellaneous
 - Check your sniffing interfaces to see if they have Receive Side Scaling (RSS) queues (if so, you may need to reduce to 1): http://suricata.readthedocs.io/en/latest/performance/packet-capture.html
@@ -21,7 +21,7 @@
 
 - Full-time analysts should use an [Analyst VM](Analyst-VM).
 
-- Login to Sguil and review your IDS alerts. Squert and ELSA can be accessed by visiting https://YourSecurityOnionBox/ (please note the HTTPS) for additional in-depth analysis.<br>
+- Login to Sguil and review your IDS alerts. Squert and Kibana can be accessed by visiting https://YourSecurityOnionBox/ (please note the HTTPS) for additional in-depth analysis.<br>
 
 - Run the following to see how your sensor is coping with the load. You should check this on a daily basis to make sure your sensor is not dropping packets. Consider adding it to a cronjob and having it emailed to you (see the “configure email” link below).<br>
 `sudo sostat | less`
