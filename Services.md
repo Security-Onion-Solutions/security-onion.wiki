@@ -23,30 +23,30 @@ sudo so-restart
 # Server services
 Check status of sguild (Sguil server):
 ```
-sudo nsm_server_ps-status
+sudo so-sguild-status
 ```
 
 Start sguild:
 ```
-sudo nsm_server_ps-start
+sudo so-sguild-start
 ```
 
 Stop sguild:
 ```
-sudo nsm_server_ps-stop
+sudo so-sguild-stop
 ```
 
 Restart sguild:
 ```
-sudo nsm_server_ps-restart
+sudo so-sguild-restart
 ```
 
 # Sensor services
-Sensor services are controlled with nsm_sensor_ps-*.
+Sensor services are controlled with `so-sensor-*`.
 
 List of controlled services:
 ```
-sudo nsm_sensor_ps-* -?
+ls /usr/sbin/so-sensor-*
 
 ```
 
