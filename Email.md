@@ -79,6 +79,7 @@ You can also find an explanation of the alert levels, here:
 http://ossec-docs.readthedocs.io/en/latest/manual/rules-decoders/rule-levels.html
 
 #### How do I configure ELSA to send emails?
+_Please note: ELSA has been deprecated and replaced by the Elastic Stack._    
 Add your email address to the user_info table of the securityonion_db database (replacing FIRSTLAST@YOURDOMAIN.COM with your actual email address and FIRSTLAST with your Sguil/ELSA username):
 ```
 sudo mysql --defaults-file=/etc/mysql/debian.cnf -Dsecurityonion_db -e "update user_info set email='FIRSTLAST@YOURDOMAIN.COM' where username='FIRSTLAST';"
