@@ -134,6 +134,9 @@ sudo /var/lib/dpkg/info/securityonion-bro.preinst install
 * NON-MASTER MACHINES ONLY - run the following to disable MySQL:   
 `sudo systemctl disable mysql`
 
+* NON-MASTER MACHINES ONLY - run the following to disable salt-master:   
+`sudo systemctl disable salt-master`
+
 * Reboot again:   
 `sudo reboot`
 
