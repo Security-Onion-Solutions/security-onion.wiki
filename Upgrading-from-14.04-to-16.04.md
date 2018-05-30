@@ -177,9 +177,9 @@ sudo /var/lib/dpkg/info/securityonion-bro.preinst install
 
 ##### If root password is blank, set random password:   
     
-     if echo "quit" | mysql -uroot 2>/dev/null; then
+     if echo "quit" | sudo mysql -uroot 2>/dev/null; then
           PASSWORD=$(LC_ALL=C </dev/urandom tr -dc '[:alnum:]' | head -c 32)
-          mysql --defaults-file=/etc/mysql/debian.cnf -e "ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY 
+          sudo mysql --defaults-file=/etc/mysql/debian.cnf -e "ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY 
          '$PASSWORD';"
      fi
 
