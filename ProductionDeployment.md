@@ -19,7 +19,7 @@ If deploying a [distributed](https://github.com/Security-Onion-Solutions/securit
   1. If you installed from the Security Onion 16.04 ISO image, run `sudo soup`, reboot if prompted, and then skip to the "Setup wizard" step below.<br>
   1. Install all Ubuntu updates and reboot:  
 ```sudo apt-get update && sudo apt-get dist-upgrade && sudo reboot```
-  1. Log back in and configure MySQL not to prompt for root password:<br>
+  1. Log back in and configure MySQL not to prompt for root password (Setup will generate a random password later):<br>
 `echo "debconf debconf/frontend select noninteractive" | sudo debconf-set-selections`
   1. Install software-properties-common if it's not already installed:<br>
 `sudo apt-get -y install software-properties-common`
