@@ -2,7 +2,7 @@
 ##### Hardware Requirements
 First, check the [Hardware Requirements](Hardware) page.
 ##### Download and Verify
-[Download and verify the Security Onion ISO image](https://github.com/Security-Onion-Solutions/security-onion/blob/master/Verify_ISO.md) OR download and verify the ISO image for your preferred flavor of Ubuntu 14.04 64-bit.  
+[Download and verify the Security Onion ISO image](https://github.com/Security-Onion-Solutions/security-onion/blob/master/Verify_ISO.md) OR download and verify the ISO image for your preferred flavor of Ubuntu 16.04 64-bit.  
 ##### Install 
 If deploying a [distributed](https://github.com/Security-Onion-Solutions/security-onion/wiki/Elastic-Architecture#distributed) environment, you’ll need to perform the remaining steps on the server, as well as all forward and storage nodes, but make sure you install/configure the master server first.  For best performance, the master server should be dedicated to just being a server for the other nodes (the master server should have no sniffing interfaces of its own).  Please note that [forward](https://github.com/Security-Onion-Solutions/security-onion/wiki/Elastic-Architecture#forward-node) and [heavy](https://github.com/Security-Onion-Solutions/security-onion/wiki/Elastic-Architecture#heavy-node) nodes need to connect to the [master server](https://github.com/Security-Onion-Solutions/security-onion/wiki/Elastic-Architecture#master) on ports 22 and 7736.  If you choose to enable salt for node management, nodes will need to be able to connect to the master server on ports 4505 and 4506.<br>
   1. Using the downloaded ISO, install the operating system. If prompted with an "encrypt home folder" option, DO NOT enable this feature.  If asked about automatic updates, DO NOT enable automatic updates.  If prompted to install any additional packages, the only option you should choose is OpenSSH Server (openssh-server). Specifically, do NOT choose MySQL. All other required dependencies will be installed automatically.<br>
@@ -16,7 +16,7 @@ If deploying a [distributed](https://github.com/Security-Onion-Solutions/securit
   1. When installation completes, reboot into your new installation and login with the credentials you specified during installation.<br>
   1. If you’re running a VM, now would be a good time to snapshot it so you can revert later if you need to.<br>
   1. Verify that you have Internet connectivity. If necessary, configure your [proxy](Proxy) settings</a>.<br>
-  1. If you installed from the Security Onion 14.04 ISO image, run `sudo soup`, reboot if prompted, and then skip to the "Setup wizard" step below.<br>
+  1. If you installed from the Security Onion 16.04 ISO image, run `sudo soup`, reboot if prompted, and then skip to the "Setup wizard" step below.<br>
   1. Install all Ubuntu updates and reboot:  
 ```sudo apt-get update && sudo apt-get dist-upgrade && sudo reboot```
   1. Log back in and configure MySQL not to prompt for root password:<br>
