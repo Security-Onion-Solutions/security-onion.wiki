@@ -20,6 +20,13 @@ Please read through this entire page before beginning!
 
 * If you’re upgrading a distributed deployment, you’ll need to perform the steps below on the master server and all sensors, but make sure you **start with the master server first!**
 
+* If you're upgrading a master server and you have a large ip2c table, you may want to truncate it and populate fresh data before initiating the 16.04 upgrade:
+```    
+    sudo mysql --defaults-file=/etc/mysql/debian.cnf -Dsecurityonion_db -e 'truncate table ip2c;'    
+    sudo so-squert-ip2c
+```
+
+
 * After upgrading the master server, ensure all sensors are upgraded as soon as possible to minimize disruption and/or incompatibility issues.  Mixed-release (14.04 + 16.04) environments are currently untested and unsupported.
 
 #### PREPARATION
