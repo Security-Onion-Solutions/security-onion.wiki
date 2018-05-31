@@ -6,7 +6,7 @@
   1. Login using the username/password you specified during installation.
   1. Verify that you have Internet connectivity.  If necessary, configure your [proxy](Proxy) settings</a>.
   1. Log back in (using `ssh -X` if you’re installing on Ubuntu Server or a headless distro).
-  1. Configure `MySQL` not to prompt for root password:<br>
+  1. Configure `MySQL` not to prompt for root password (Setup will generate a random password later):<br>
 ```echo "debconf debconf/frontend select noninteractive" | sudo debconf-set-selections```
   1. Clean apt list repository:<br>
 `sudo rm -rf /var/lib/apt/lists/*`<br>
