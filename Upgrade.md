@@ -23,7 +23,7 @@ sudo rule-update
 #### Bro
 Bro package upgrades will attempt to migrate your Bro config.  You should double-check your config and see if there are any local customizations that you need to manually re-apply.  Then restart Bro as follows:
 ```
-sudo nsm_sensor_ps-restart --only-bro
+sudo so-bro-restart
 ```
 
 #### HWE
@@ -64,8 +64,8 @@ If you accidentally install both the kernel and PF\_RING packages at the same ti
 ```
 sudo apt-get install --reinstall securityonion-pfring-module
 ```
-#### Security Onion 12.04
-**Please note**: If you're still running the old Security Onion 12.04, `soup` will continue to install Ubuntu updates until Ubuntu stops releasing updates for 12.04.  However, there won't be any more Security Onion updates for version 12.04 as all development will be on version 14.04 moving forward.  Please see the [bottom of this page](#upgrades) for information on upgrading from 12.04 to 14.04.
+#### Security Onion 14.04
+**Please note**: If you're still running the old Security Onion 14.04, `soup` will continue to install Ubuntu updates until Ubuntu stops releasing updates for 14.04.  However, there won't be any more Security Onion updates for version 14.04 as all development will be on version 16.04 moving forward.  Please see the [bottom of this page](#upgrades) for information on upgrading from 14.04 to 16.04.
 
 ### Upgrades
-To upgrade from Security Onion 12.04 to Security Onion 14.04, please see [Upgrading-from-12.04-to-14.04](Upgrading-from-12.04-to-14.04).
+To upgrade from Security Onion 14.04 to Security Onion 16.04, please see [Upgrading-from-14.04-to-16.04](Upgrading-from-14.04-to-16.04).
