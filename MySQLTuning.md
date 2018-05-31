@@ -1,3 +1,7 @@
+As of Security Onion 16.04.4.1 MySQL (on the master server) should have a randomized root password set by default.  You can still access MySQL using the following as an example of the syntax to run a command against securityonion_db (Sguil DB):
+
+`sudo mysql --defaults-file=/etc/mysql/debian.cnf -Dsecurityonion_db -e 'select * from event limit 10';`
+
 #### mysqltuner ####
 
 You can install and run mysqltuner to get some initial recommendations.
