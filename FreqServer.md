@@ -14,6 +14,11 @@ From https://isc.sans.edu/forums/diary/Continuous+Monitoring+for+Random+Strings/
 For information how to modify configuration for FreqServer, consult the following:   
 https://github.com/SMAPPER/docker_freq_server
 
+FreqServer is disabled by default when running `Production Mode` with `Best Practices`.    
+You can enable it by doing the following:
+
+`sudo sed -i 's/FREQ_SERVER_ENABLED="no"/FREQ_SERVER_ENABLED="yes"/' /etc/nsm/securityonion.conf && sudo so-elastic-start`
+
 FreqServer's logs can be found in `/var/log/freq_server/`.
 
 ### Kibana
