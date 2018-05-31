@@ -138,11 +138,16 @@ sudo /var/lib/dpkg/info/securityonion-bro.preinst install
 * Soup should prompt for a reboot.  After reboot, run the following to enable `securityonion.service`:   
 `sudo systemctl enable securityonion.service`
 
-* NON-MASTER MACHINES ONLY - run the following to disable MySQL:   
-`sudo systemctl disable mysql`
+* NON-MASTER MACHINES ONLY:
 
-* NON-MASTER MACHINES ONLY - run the following to disable salt-master:   
-`sudo systemctl disable salt-master`
+    run the following to disable MySQL:       
+    `sudo systemctl disable mysql`    
+
+    run the following to disable salt-master:      
+    `sudo systemctl disable salt-master`    
+
+    run the following to disable Redis:    
+    `sudo systemctl disable redis`    
 
 * Reboot again:   
 `sudo reboot`
