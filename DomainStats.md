@@ -13,18 +13,14 @@ From https://github.com/SMAPPER/docker_domain_stats:
 #### Internet Access
 DomainStats does whois lookups so it needs to connect outbound on port 43 to whois servers on the Internet.  If this traffic is not allowed through your firewall, then whois lookups will hang causing DomainStats to hang.  This results in the logstash pipeline backing up and Kibana showing no data.  In the current Beta release, Setup will automatically disable DomainStats if whois lookups fail.
 
-#### Disabling
-If you'd like to disable DomainStats, you can do the following:
-- edit `/etc/nsm/securityonion.conf`, find the `DOMAIN_STATS_ENABLED` setting and set it to `no` OR just use this one-liner:<br>
-```
-sudo sed -i 's|DOMAIN_STATS_ENABLED="yes"|DOMAIN_STATS_ENABLED="no"|g' /etc/nsm/securityonion.conf
-```
-- restart all containers:<br>
-```
-sudo so-elastic-restart
-```
-##### Updating Top-1m file
+#### Enabling DomainStats
+DomainStats is disabled by default when running `Production Mode` with `Best Practices`.    
+You can enable it by doing the following:
 
+`sudo sed -i 's/DOMAIN_STATS_ENABLED="no"/DOMAIN_STATS_ENABLED="yes"/' /etc/nsm/securityonion.conf && sudo so-elastic-start`
+
+#### Updating Top-1m file
+```
 From https://github.com/SMAPPER/docker_domain_stats#updating-top-1m-file:
 
 >The docker image does not currently automatically update the top-1m.csv. The below example shows how to download a new top 1 million site list and have a domain_stats container use it. This could be scheduled as a cron job on your host to keep a current Alexa/Cisco Umbrella top-1m.csv in use.
