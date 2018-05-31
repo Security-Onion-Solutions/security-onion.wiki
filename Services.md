@@ -1,4 +1,4 @@
-Services are controlled by the NSM scripts.
+Services are controlled by the use of Security Onion scripts (`so-<noun>-<verb>`) which act as wrappers to other lower-level scripts.  These scripts are detailed below:
 
 Check status of all services:
 ```
