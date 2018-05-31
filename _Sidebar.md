@@ -19,7 +19,7 @@
   * [Updating](Upgrade)
   * [Hardware Enablement (HWE)](HWE)
   * [Upgrading from 12.04 to 14.04](Upgrading-from-12.04-to-14.04)
-
+  * [Upgrading from 14.04 to 16.04](Upgrading-from-14.04-to-16.04)
 ## Analyst Tools ##
   * [Kibana](Kibana)
   * [CapME](CapMe)
