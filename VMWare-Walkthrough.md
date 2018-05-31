@@ -1,3 +1,5 @@
+Please note this walkthrough was written for the previous version of Security Onion (14.04).  The current version of Security Onion is 16.04 and you can follow one of the updated [Installation](https://github.com/Security-Onion-Solutions/security-onion/wiki/Installation) guides.
+
 ### Overview
 This tutorial was written to address setting up Security Onion 14.04 in VMWare Workstation Pro 12 (although this should be similar for most VMWare installations).
 
