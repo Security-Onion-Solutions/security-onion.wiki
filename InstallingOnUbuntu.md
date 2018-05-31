@@ -1,6 +1,6 @@
-#### If you want to quickly evaluate Security Onion on your preferred flavor of Ubuntu 14.04 32-bit/64-bit (not using our ISO image), follow these steps: ####
+#### If you want to quickly evaluate Security Onion on your preferred flavor of Ubuntu 16.04 64-bit (not using our ISO image), follow these steps: ####
   1. First, check the [Hardware Requirements](Hardware) page.
-  1. Download the ISO image for your preferred flavor of Ubuntu 14.04, verify the ISO image,  and boot from it.
+  1. Download the ISO image for your preferred flavor of Ubuntu 16.04, verify the ISO image,  and boot from it.
   1. Follow the prompts in the installer.  When prompted to `encrypt home folder` or `encrypt partition` option, **DO NOT** enable this feature.  When asked about automatic updates, **DO NOT** enable automatic updates.
   1. Reboot into your new installation.
   1. Login using the username/password you specified during installation.
