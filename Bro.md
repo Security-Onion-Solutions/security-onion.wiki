@@ -11,7 +11,7 @@ sudo sed -i 's|@load json-logs|#@load json-logs|g' /opt/bro/share/bro/site/local
 ```
 and then restart Bro:
 ```
-sudo nsm_sensor_ps-restart --only-bro
+sudo so-bro-restart
 ```
 
 Bro monitors your network traffic and creates logs, such as:  
