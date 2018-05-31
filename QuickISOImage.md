@@ -1,6 +1,6 @@
-#### If you just want to quickly evaluate Security Onion using our ISO image (based on Xubuntu 14.04 64-bit): ####
+#### If you just want to quickly evaluate Security Onion using our ISO image: ####
   1. First, review the [Hardware Requirements](Hardware) page.
-  1. Review the [Release Notes](Security-Onion-14.04-Release-Notes) page.
+  1. Review the [Release Notes](Security-Onion-16.04-Release-Notes) page.
   1. [Download and verify our Security Onion ISO image](https://github.com/Security-Onion-Solutions/security-onion/blob/master/Verify_ISO.md).
   1. Boot the ISO image and select the Install option.
   1. Follow the prompts in the Xubuntu installer.  If prompted with an `encrypt home folder` or `encrypt partition` option, **DO NOT** enable this feature.  If asked about automatic updates, **DO NOT** enable automatic updates.  Reboot into your new installation.  Login using the username/password you specified during installation.
