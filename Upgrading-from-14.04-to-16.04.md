@@ -128,6 +128,10 @@ sudo /var/lib/dpkg/info/securityonion-bro.preinst install
 * Copy backed up Bro config back to `/opt/bro/etc`:    
 `sudo cp /opt/bro/etc_pre-upgrade-to-16.04/* /opt/bro/etc`
 
+* Copy OSSEC config back in place:   
+`sudo cp /var/ossec/etc/ossec.conf-2.8 /var/ossec/etc/ossec.conf`   
+`sudo /var/ossec/bin/ossec-control enable client-syslog`   
+
 * Stop salt-minion and salt-master before running soup:
 `sudo service salt-minion stop`
 `sudo service salt-master stop`
