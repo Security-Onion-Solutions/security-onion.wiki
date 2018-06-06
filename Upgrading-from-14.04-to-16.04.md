@@ -168,6 +168,9 @@ sudo /var/lib/dpkg/info/securityonion-bro.preinst install
 * Clean up old UFW file:  
 `sudo rm /etc/ufw/applications.d/apache2.2-common`
 
+* Remove old Security Onion init file:   
+`sudo rm /etc/init/securityonion.conf`   
+
 * Remove any unnecessary packages:  
 `sudo apt-get autoremove`
 
@@ -205,3 +208,8 @@ sudo /var/lib/dpkg/info/securityonion-bro.preinst install
 #### OPTIONAL
 * Switch to pure GNOME desktop:   
 `sudo so-desktop-gnome`
+
+* If you disabled the GUI previously, you'll need to re-apply similar configuration to boot into text mode:    
+`sudo systemctl enable multi-user.target --force`    
+`sudo systemctl set-default multi-user.target`    
+`sudo reboot`   
