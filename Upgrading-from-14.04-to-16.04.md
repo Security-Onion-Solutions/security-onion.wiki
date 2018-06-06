@@ -210,6 +210,8 @@ sudo /var/lib/dpkg/info/securityonion-bro.preinst install
 `sudo so-desktop-gnome`
 
 * If you disabled the GUI previously, you'll need to re-apply similar configuration to boot into text mode:    
-`sudo systemctl enable multi-user.target --force`    
-`sudo systemctl set-default multi-user.target`    
-`sudo reboot`   
+```
+sudo systemctl enable multi-user.target --force`    
+sudo systemctl set-default multi-user.target`    
+sudo reboot`   
+```
