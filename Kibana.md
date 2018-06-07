@@ -11,6 +11,21 @@ From https://www.elastic.co/products/kibana :
 
 * Kibana logs can be found in `/var/log/kibana/`.
 
+### Pivoting
+Kibana uses multiple hyperlinked fields to accelerate investigations and decision-making:   
+
+#### Transcript 
+When present, clicking the `_id` field allows an analyst to pivot to transcript via CapMe.
+
+#### Indicator Dashboard
+When present, clicking these fields allows an analyst to pivot to the Indicator dashboard, where a variety of  information is presented relative to the term:value.
+
+`uid`   
+`source_ip`   
+`source_port`   
+`destination_ip`   
+`destination_port`   
+
 ### Plugins
 To add a plugin to Kibana, you can expose the plugins directory to the host filesystem and then copy your plugins to that directory.  For example, to load the [kbn_network](https://github.com/dlumbrer/kbn_network) plugin you can do something like this:
 
