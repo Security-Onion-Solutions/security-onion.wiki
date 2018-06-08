@@ -5,7 +5,7 @@ From https://www.elastic.co/products/logstash :
 ### Configuration
 
 #### Performance
-`pipeline.workers`   
+##### pipeline.workers  
 > The number of workers that will, in parallel, execute the filter and output stages of the pipeline. If you find that events are backing up, or that the CPU is not saturated, consider increasing this number to better utilize machine processing power.  
 
 https://www.elastic.co/guide/en/logstash/current/logstash-settings-file.html
@@ -13,7 +13,7 @@ https://www.elastic.co/guide/en/logstash/current/logstash-settings-file.html
 
 This setting can be adjusted in `/etc/logstash/logstash.yml`.
 
-`Logstash Heap`    
+##### Logstash Heap    
      
 By default, if total available memory is 8GB or greater, the Logstash heap size in `/etc/logstash/jvm.options` is configured (during setup) to equal 25% of available memory, but no greater than 4GB.
 
