@@ -54,7 +54,7 @@ ahead and reboot anyway:
 
 * **IMPORTANT!** Backup Bro config since it will be removed when Ubuntu removes the package:  
 ```
-sudo sed -i 's|PREV="pre-2.5.3"|PREV="pre-upgrade-to-16.04"|g' /var/lib/dpkg/info/securityonion-bro.preinst
+sudo sed -i 's|PREV="pre-2.5.4"|PREV="pre-upgrade-to-16.04"|g' /var/lib/dpkg/info/securityonion-bro.preinst
 sudo /var/lib/dpkg/info/securityonion-bro.preinst install
 ```
 
