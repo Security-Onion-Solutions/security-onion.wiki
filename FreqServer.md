@@ -17,7 +17,11 @@ https://github.com/SMAPPER/docker_freq_server
 FreqServer is disabled by default when running `Production Mode` with `Best Practices`.    
 You can enable it by doing the following:
 
-`sudo sed -i 's/FREQ_SERVER_ENABLED="no"/FREQ_SERVER_ENABLED="yes"/' /etc/nsm/securityonion.conf && sudo so-elastic-start`
+```
+sudo sed -i 's/FREQ_SERVER_ENABLED="no"/FREQ_SERVER_ENABLED="yes"/' /etc/nsm/securityonion.conf
+sudo so-elastic-start
+sudo so-logstash-restart
+```
 
 FreqServer's logs can be found in `/var/log/freq_server/`.
 
