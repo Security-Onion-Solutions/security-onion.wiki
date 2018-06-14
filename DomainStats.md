@@ -17,7 +17,11 @@ DomainStats does whois lookups so it needs to connect outbound on port 43 to who
 DomainStats is disabled by default when running `Production Mode` with `Best Practices`.    
 You can enable it by doing the following:
 
-`sudo sed -i 's/DOMAIN_STATS_ENABLED="no"/DOMAIN_STATS_ENABLED="yes"/' /etc/nsm/securityonion.conf && sudo so-elastic-start`
+```
+sudo sed -i 's/DOMAIN_STATS_ENABLED="no"/DOMAIN_STATS_ENABLED="yes"/' /etc/nsm/securityonion.conf
+sudo so-elastic-start
+sudo so-logstash-restart
+```
 
 #### Updating Top-1m file
 ```
