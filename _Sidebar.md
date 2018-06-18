@@ -27,7 +27,6 @@
   * [Squert](Squert)
   * [ELSA](ELSA)
   * [Sguil](Sguil)
-  * [Xplico](Xplico)
 
 ## Network Visibility ##
   * [NIDS](NIDS)
