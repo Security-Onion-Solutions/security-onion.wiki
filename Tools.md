@@ -3,7 +3,7 @@ Security Onion would like to thank the following open-source projects for their 
 <br>
 <h4>argus</h4>
 <a href='http://www.qosient.com/argus/'><a href='http://www.qosient.com/argus/'>http://www.qosient.com/argus/</a></a><br>
-"Argus is a data network transaction auditing tool that categorizes network packets that match the libpcap filter expression into a protocol-specific network flow transaction model.  Argus reports on the transactions that it discovers, as periodic network flow data, that is suitable for historical and near real-time processing for forensics, trending and alarm/alerting."<br>
+"Argus is a data network transaction auditing tool that categorizes network packets that match the libpcap filter expression into a protocol-specific network flow transaction model.  Argus reports on the transactions that it discovers, as periodic network flow data, that is suitable for historical and near real-time processing for forensics, trending and alarm/alerting." As of Security Onion 16.04.4.1, this tool is no longer included in Security Onion.<br>
 <br>
 <h4>barnyard2</h4>
 <a href='http://www.securixlive.com/barnyard2/'><a href='http://www.securixlive.com/barnyard2/'>http://www.securixlive.com/barnyard2/</a></a><br>
@@ -36,7 +36,7 @@ The Elastic Stack consists of Elasticsearch, Logstash, and Kibana and replaces E
 <br>
 <h4>ELSA</h4>
 <a href='https://github.com/mcholste/elsa'>https://github.com/mcholste/elsa</a><br>
-"ELSA is a centralized syslog framework built on Syslog-NG, MySQL, and Sphinx full-text search. It provides a fully asynchronous web-based query interface that normalizes logs and makes searching billions of them for arbitrary strings as easy as searching the web. It also includes tools for assigning permissions for viewing the logs as well as email based alerts, scheduled queries, and graphing."<br>
+"ELSA is a centralized syslog framework built on Syslog-NG, MySQL, and Sphinx full-text search. It provides a fully asynchronous web-based query interface that normalizes logs and makes searching billions of them for arbitrary strings as easy as searching the web. It also includes tools for assigning permissions for viewing the logs as well as email based alerts, scheduled queries, and graphing." As of Security Onion 16.04.4.1, this tool is no longer included in Security Onion.<br>
 https://github.com/Security-Onion-Solutions/security-onion/wiki/ELSA  
 <br>
 <h4>hping</h4>
@@ -158,8 +158,3 @@ Part of Snort, u2spewfoo converts unified2 files to text.<br>
 <h4>Wireshark</h4>
 <a href='http://www.wireshark.org/'><a href='http://www.wireshark.org/'>http://www.wireshark.org/</a></a><br>
 "Wireshark is a GUI network protocol analyzer.  It lets you interactively browse packet data from a live network or from a previously saved capture file.  Wireshark's native capture file format is libpcap format, which is also the format used by tcpdump and various other tools."<br>
-<br>
-<h4>Xplico</h4>
-<a href='http://www.xplico.org/'><a href='http://www.xplico.org/'>http://www.xplico.org/</a></a><br>
-"The goal of Xplico is extract from an internet traffic capture the applications data contained.  For example, from a pcap file Xplico extracts each email (POP, IMAP, and SMTP protocols), all HTTP contents, each VoIP call (SIP), FTP, TFTP, and so on. Xplico isn’t a network protocol analyzer. Xplico is an open source Network Forensic Analysis Tool (NFAT)."<br>
-https://github.com/Security-Onion-Solutions/security-onion/wiki/Xplico  
