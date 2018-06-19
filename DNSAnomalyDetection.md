@@ -28,7 +28,7 @@ cat $SUSPECTS
 
 ```
 
-We've since changed Bro's default output to json, so `senatorhotchkiss` on our mailing list updated the script as follows:
+We've since changed Bro's default output to json, so `senatorhotchkiss` on our mailing list updated the script, replacing `bro-cut` with `jq` as follows:
 ```
 #!/bin/bash
 
