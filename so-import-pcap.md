@@ -1,9 +1,6 @@
 `so-import-pcap` will import one or more pcaps into Security Onion preserving timestamps.
 
 ## Availability
-If you're running Security Onion Elastic Stack Release Candidate 2 (RC2), you can manually download `so-import-pcap` from here:<br>
-https://raw.githubusercontent.com/Security-Onion-Solutions/securityonion-elastic/master/usr/sbin/so-import-pcap
-
 `so-import-pcap` is included by default in Security Onion Elastic Stack Release Candidate 3 (RC3) and later:<br>
 http://blog.securityonion.net/2018/03/security-onion-elastic-stack-release.html
 
