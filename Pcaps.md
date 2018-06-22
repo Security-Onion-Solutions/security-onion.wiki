@@ -39,8 +39,8 @@ Security Onion 16.04 comes with several pcap samples in `/opt/samples/`.
 You can use `tcpreplay` to replay any of these pcaps on your Security Onion sensor.  For example, please see
 [here](http://blog.securityonion.net/2011/01/introduction-to-sguil-and-squert-part-3.html) for a quick, easy use-case and what you should see in the Sguil console.
 
-#### so-test ####
-`so-test` will use `tcpreplay` to replay **all** pcap samples in `/opt/samples` to your sniffing interface.
+#### so-replay ####
+`so-replay` will use `tcpreplay` to replay **all** pcap samples in `/opt/samples` to your sniffing interface.
 
 #### so-import-pcap ####
 A drawback to using tcpreplay is that it's replaying the pcap as new traffic and thus the timestamps that you see in Kibana, Squert, and Sguil do not reflect the original timestamps from the pcap.  To avoid this, a new tool was developed called [so-import-pcap](so-import-pcap).
