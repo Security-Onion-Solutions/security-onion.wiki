@@ -148,6 +148,9 @@ Sometimes we may get flooded with a barrage of alerts that make it difficult or 
 - Bring the Sguil server back up:   
 `sudo so-sguild-start`   
 
+Adapted from:   
+https://taosecurity.blogspot.com/2013/02/recovering-from-suricata-gone-wild.html
+
 ### So what's next? ###
 Firstly, in tuning your sensor, you must understand whether or not taking corrective actions on this signature will lower your overall security stance.  For some alerts, your understanding of your own network and the business being transacted across it will be the deciding factor. If you don't care that users are accessing facebook, you can silence the policy-based signatures that will generate alerts.
 
