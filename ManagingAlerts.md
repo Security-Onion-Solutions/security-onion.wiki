@@ -130,6 +130,24 @@ cut -d\" -f2 /etc/nsm/rules/downloaded.rules | awk '{print $1, $2}'|sort |uniq -
 Also see:
 https://github.com/shirkdog/pulledpork/blob/master/doc/README.CATEGORIES
 
+#### Recovering from too many alerts
+Sometimes we may get flooded with a barrage of alerts that make it difficult or not possible to categorize within Sguil or Squert.  When this happens, we can perform mass categorization of alerts using MySQL on the master server, where sguild (the Sguil server) runs.  The steps below outline an example of this:
+
+- Stop the Sguil server:   
+`sudo so-sguild-stop`   
+
+- List the top twenty signatures (descending) pertaining to uncategorized alerts (with a status of `0`):   
+`sudo mysql --defaults-file=/etc/mysql/debian.cnf -Dsecurityonion_db -e 'SELECT COUNT(signature)as count, signature FROM event WHERE status=0 GROUP BY signature ORDER BY count DESC LIMIT 20;'`   
+
+- Update any records (to have a status value of `1`) with a signature that contains the text `ET INFO`:   
+`sudo mysql --defaults-file=/etc/mysql/debian.cnf -Dsecurityonion_db -e "UPDATE event SET status=1, last_modified='2018-06-27 01:00:00', last_uid='sguil' WHERE event.status='0' and event.signature LIKE '%ET INFO%';"`   
+
+- Check again to see if our alerts have been categorized as `acknowledged` ( these should no longer be visible in the output):   
+`sudo mysql --defaults-file=/etc/mysql/debian.cnf -Dsecurityonion_db -e 'SELECT COUNT(signature)as count, signature FROM event WHERE status=0 GROUP BY signature ORDER BY count DESC LIMIT 20;'`   
+
+- Bring the Sguil server back up:   
+`sudo so-sguild-start`   
+
 ### So what's next? ###
 Firstly, in tuning your sensor, you must understand whether or not taking corrective actions on this signature will lower your overall security stance.  For some alerts, your understanding of your own network and the business being transacted across it will be the deciding factor. If you don't care that users are accessing facebook, you can silence the policy-based signatures that will generate alerts.
 
