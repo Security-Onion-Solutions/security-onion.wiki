@@ -17,7 +17,8 @@ To disable a sensor interface:
 
 #### Remove sensor reference from master server
 
-* On the master server, edit `/etc/elsa_web.conf`, remove the sensor from the `peers` section, then restart Apache (`sudo service apache2 restart`). 
+* PLEASE NOTE: This step is only required if you are still running ELSA.  ELSA is set for EOL on October 9, 2018. 
+On the master server, edit `/etc/elsa_web.conf`, remove the sensor from the `peers` section, then restart Apache (`sudo service apache2 restart`). 
 
 * In MySQL database securityonion_db, edit sensor table (you can simply set 
  active='N'), then restart sguild. 
