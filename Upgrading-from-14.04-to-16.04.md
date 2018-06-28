@@ -74,6 +74,11 @@ sudo /var/lib/dpkg/info/securityonion-bro.preinst install
 * Initiate upgrade to Ubuntu 16.04:  
 `sudo do-release-upgrade`
 
+* If you receive a message like `No new release found.`, then you'll need to ensure you can reach the Ubuntu changelogs site:   
+`curl http://changelogs.ubuntu.com/meta-release-lts`   
+
+    If you can't reach the site, try checking for connectivity, or your firewall to see if it is being blocked.
+
 * If you receive a prompt to restart services during the upgrade, choose `Yes`.
 
 * If you receive a prompt to allow non-superusers to capture packets (Wireshark), choose `No`.
