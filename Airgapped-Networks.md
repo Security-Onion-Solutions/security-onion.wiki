@@ -9,3 +9,7 @@ You can transfer updates to airgapped networks via DVD, USB, or other media.
 
 [@SkiTheSlicer](https://github.com/SkiTheSlicer/) has created a set of scripts to assist in updating airgapped Security Onion installations:  
 https://github.com/SkiTheSlicer/securityonion-airgap
+
+### Docker
+For Docker containers, sneakernet updates can be performed by doing something like the following:   
+https://github.com/Security-Onion-Solutions/security-onion/wiki/Docker#sneakernet-updates
