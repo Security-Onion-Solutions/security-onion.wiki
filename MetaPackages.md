@@ -15,8 +15,8 @@ Sguil server, Squert, CapMe, etc.
 ```sudo apt-get install securityonion-server```
 
   * securityonion-elastic (about 5MB)  
-Scripts and configuration files for the Elastic Stack (Elasticsearch, Logstash, and Kibana).  This package includes `so-elastic-download` which downloads the Docker images for the Elastic stack.  
-```sudo apt-get install securityonion-elastic```
+Scripts and configuration files for the Elastic Stack (Elasticsearch, Logstash, and Kibana) and its associated log pipeline including syslog-ng.  This package includes `so-elastic-download` which downloads the Docker images for the Elastic stack.  You'll probably want to install syslog-ng-core explicitly to replace rsyslog.
+```sudo apt-get install securityonion-elastic syslog-ng-core```
 
   * securityonion-all (about 930MB)  
 all of the above  
