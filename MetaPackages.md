@@ -1,4 +1,4 @@
-Security Onion consists of over 70 Ubuntu packages in a Launchpad PPA.  You can install these packages individually or you can install one or more metapackages (groups of packages) depending on what functionality you need.
+Security Onion consists of over 50 packages in a Launchpad PPA.  You can install these packages individually or you can install one or more metapackages (groups of packages) depending on what functionality you need.
 
 #### Metapackages ####
 
@@ -14,15 +14,14 @@ Snort, Suricata, Bro, netsniff-ng, Sguil agents, etc.
 Sguil server, Squert, CapMe, etc.  
 ```sudo apt-get install securityonion-server```
 
-  * securityonion-elsa and securityonion-elsa-extras (about 268MB)  
-ELSA web interface, log node, parsers/pattterns, syslog-ng, etc.  
-Since this metapackage depends on syslog-ng (which conflicts with rsyslog), you may need to specifically include syslog-ng and syslog-ng core in your install line like:  
-```sudo apt-get install securityonion-elsa securityonion-elsa-extras syslog-ng-core```
+  * securityonion-elastic (about 5MB)  
+Scripts and configuration files for the Elastic Stack (Elasticsearch, Logstash, and Kibana).  This package includes `so-elastic-download` which downloads the Docker images for the Elastic stack.  
+```sudo apt-get install securityonion-elastic```
 
-  * securityonion-all (about 912MB)  
+  * securityonion-all (about 930MB)  
 all of the above  
 ```sudo apt-get install securityonion-all syslog-ng-core```
 
-  * securityonion-iso (new in Security Onion 14.04) (about 1004MB)  
-all of the above plus bridge-utils, byobu, foremost, securityonion-onionsalt, securityonion-samples-markofu, securityonion-samples-mta, securityonion-samples-shellshock, xfsprogs, xplico  
+  * securityonion-iso  
+all of the above plus bridge-utils, byobu, foremost, pinguybuilder, securityonion-desktop-gnome, securityonion-onionsalt, securityonion-samples-bro, securityonion-samples-markofu, securityonion-samples-mta, securityonion-samples-shellshock, xfsprogs  
 ```sudo apt-get install securityonion-iso syslog-ng-core```
