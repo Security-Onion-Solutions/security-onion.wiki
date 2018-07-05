@@ -5,6 +5,7 @@ From https://www.bro.org/:
 #### Logs
 Bro logs are stored in `/nsm/bro/logs`.  They are consumed by [syslog-ng](syslog), parsed and augmented by [Logstash](Logstash), stored in [Elasticsearch](Elasticsearch), and viewable in [Kibana](Kibana).
 
+##### TSV
 By default, we configure Bro to output in JSON for higher performance and better parsing.  We recommend that most folks leave Bro configured for JSON output.  If you really need the traditional Bro TSV (Tab Separated Values) format, you can disable JSON:
 ```
 sudo sed -i 's|@load json-logs|#@load json-logs|g' /opt/bro/share/bro/site/local.bro
