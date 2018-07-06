@@ -5,6 +5,41 @@ Security Onion generates a lot of valuable information for you the second you pl
 
 However, Network Security Monitoring, as a practice, is not a solution you can plug into your network, make sure you see blinking lights and tell people you are "secure."  It requires active intervention from an analyst to qualify the quantity of information presented.  One of those regular interventions is to ensure that you are tuning properly and proactively attempting to reach an acceptable level of signal to noise.
 
+### Testing to make sure the IDS is working   
+Below, we'll provide a few ways we can test our IDS (Snort/Suricata) to make sure it is working as expected.   
+
+1. The easiest way to test might be simply accessing `testmyids.com` from a machine who's traffic is being monitored: 
+  
+    `curl testmyids.com` 
+
+    We should see a corresponding alert (`GPL ATTACK_RESPONSE id check returned root`) pop up in Sguil if everything is 
+    configured correctly.  If you do not see this alert, try checking to see if the rule is enabled in 
+    `/etc/nsm/rules/downloaded.rules`.  If it is not enabled, try enabling it via `/etc/nsm/pulledpork/enablesid.conf` and 
+    run `rule-update` (if this is a distributed deployment, update the master first, run `rule-update`, then push the 
+    changes out to the other sensor(s)).   
+
+2. If running a test or evaluation version of Security Onion, consider replaying some of the example PCAP files present in `/opt/examples/`:   
+
+    `sudo tcpreplay -i ens34 -M10 /opt/samples/*.pcap`  
+
+    Hits for various signatures should appear in Sguil.
+
+2. If in a production environment where you might not want to replay the example PCAPs, another way to test would be to use Scapy to craft a test PCAP file, in conjunction with a custom Snort rule added to `/etc/nsm/rules/local.rules`:
+- **Snort Rule**     
+
+    `alert tcp any any -> any any (msg: "Security Onion - testing"; content: "SecurityOnion"; nocase; sid:1234567;)`   
+
+    (Run `rule-update` after adding)
+
+- **Scapy**   
+
+    `sudo scapy`    
+    `pkt = Ether()/IP(dst="192.168.1.30")/TCP()/"SecurityOnion"` (Press ENTER)            
+    `wrpcap("so-testing.pcap", pkt)` (Press ENTER)    
+    `CTRL+D`    
+    `sudo tcpreplay -i ens34 -M10 so-testing.pcap`        
+
+    If everything went as planned, an alert should pop up in Sguil with the message `Security Onion - testing`    
 
 ### Identifying overly active signatures ###
 Given the large number of analyst tools available in Security Onion by default there are multiple ways to see signatures that are producing too many alerts.  We'll take a look at identifying the alerts using Squert, Sguil, and the command line.
