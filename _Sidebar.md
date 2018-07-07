@@ -85,8 +85,6 @@
   * [Using Salt to manage Sensors](Salt)
   * [Automating Setup](Automating-Setup)
   * [MetaPackages](MetaPackages)
-  * [ELSA Query Tips](ELSAQueryTips)
-  * [Custom ELSA Parsers](CustomELSAParsers)
   * [DNS Anomaly Detection script](DNSAnomalyDetection)
   * [ICMP Anomaly Detection](ICMP-Anomaly-Detection)
   * [Connecting to Sguild](ConnectingtoSguil)
