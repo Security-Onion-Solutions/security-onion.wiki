@@ -19,6 +19,10 @@ This program allows you to add a firewall rule to allow connections from a new I
 What kind of device do you want to allow?
 
 [a] - analyst - ports 22/tcp, 443/tcp, and 7734/tcp
+[b] - Logstash Beat - port 5044/tcp
+[c] - apt-cacher-ng client - port 3142/tcp
+[f] - Logstash Forwarder - Standard - port 6050/tcp
+[j] - Logstash Forwarder - JSON - port 6051/tcp
 [l] - syslog device - port 514
 [o] - ossec agent - port 1514/udp
 [s] - Security Onion sensor - 22/tcp, 4505/tcp, 4506/tcp, and 7736/tcp
@@ -29,7 +33,7 @@ you can do so using the standard 'ufw' utility.
 For more information, please see the Firewall page on our Wiki:
 https://github.com/Security-Onion-Solutions/security-onion/wiki/Firewall
 
-Please enter your selection (a - analyst, l - syslog, o - ossec, or s - Security Onion sensor):
+Please enter your selection (a - analyst, c - apt-cacher-ng client, l - syslog, o - ossec, or s - Security Onion sensor, etc.):
 ```
 
 If you have upgraded from Security Onion 12.04 and you receive duplicate profile warnings for UFW when adding rules, please see:    
