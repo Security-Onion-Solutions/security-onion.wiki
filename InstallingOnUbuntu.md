@@ -17,6 +17,8 @@
 `sudo apt-get update`
   1. Install the securityonion-all metapackage:<br>
 `sudo apt-get -y install securityonion-all syslog-ng-core`
+  1. Update all packages:<br>
+`sudo soup`
   1. Run the Setup wizard:<br>
 `sudo sosetup`   
 (Keep in mind, you will need to forward X for this to work:   
