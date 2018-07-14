@@ -31,6 +31,8 @@ If deploying a [distributed](https://github.com/Security-Onion-Solutions/securit
 `sudo apt-get -y install securityonion-all syslog-ng-core`
   1. OPTIONAL: If you want to use [Salt](Salt) to manage your deployment, also install securityonion-onionsalt.  You can do this before or after Setup, but it's much easier if you do it before Setup.<br>
 `sudo apt-get -y install securityonion-onionsalt`
+  1. Update all packages:<br>
+`sudo soup`
 ##### Setup
   1. Run the Setup wizard.  If you are locally on the box, you can run the GUI:  
 `sudo sosetup`  
