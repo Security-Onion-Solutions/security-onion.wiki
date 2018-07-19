@@ -3,7 +3,7 @@
 Adding local rules in Security Onion is a rather straightforward process.  However, generating custom traffic to test the alert can sometimes be a challenge.  Here, we will show you how to add the local rule and then use the python library scapy to trigger the alert.
 
 #### IPS Policy
-Please note if you are using a ruleset that enables an IPS policy in `/etc/nsm/pulledpork/pulledpork.conf`, your local rules will be disabled.  To enabled them, either revert the policy by remarking the `ips_policy` line (and run `rule-update`), or add the policy type to the rules local.rules.
+Please note if you are using a ruleset that enables an IPS policy in `/etc/nsm/pulledpork/pulledpork.conf`, your local rules will be disabled.  To enabled them, either revert the policy by remarking the `ips_policy` line (and run `rule-update`), or add the policy type to the rules in local.rules.
 
 For example, if `ips_policy` was set to `security`, you would add the following to each rule:   
 
@@ -13,7 +13,7 @@ The whole rule would then look something like:
 
 ````alert tcp any any -> $HOME_NET 7789 (msg: "Vote for Security Onion Toolsmith Tool of 2011!"; reference: url,http://holisticinfosec.blogspot.com/2011/12/choose-2011-toolsmith-tool-of-year.html; content: "toolsmith"; flow:to_server; nocase; sid:9000547; metadata:policy security-ips; rev:1)````     
 
-These policy types can be found in `/etc/nsm/rules/downloaded.rules`
+These policy types can be found in `/etc/nsm/rules/downloaded.rules`.
 
 #### Steps ####
 
