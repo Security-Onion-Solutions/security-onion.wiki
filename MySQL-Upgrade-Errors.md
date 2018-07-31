@@ -22,7 +22,7 @@ E: Package 'mysql-server-core-5.5' has no installation candidate
 E: Package 'mysql-server-5.5' has no installation candidate
 ```
 
-The error messages above can be ignored.  
+The error messages above can be ignored as Security Onion 16.04 uses MySQL 5.7.
 
 ### Error messages regarding MySQL upgrade process
 If your installation has MySQL disabled (storage node or forward node), then you may also see error messages like the following:
