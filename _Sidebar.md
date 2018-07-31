@@ -19,6 +19,7 @@
   * [Updating](Upgrade)
   * [Hardware Enablement (HWE)](HWE)
   * [Upgrading from 14.04 to 16.04](Upgrading-from-14.04-to-16.04)
+  * [MySQL Upgrade Errors](MySQL-Upgrade-Errors)
 
 ## Analyst Tools ##
   * [Kibana](Kibana)
