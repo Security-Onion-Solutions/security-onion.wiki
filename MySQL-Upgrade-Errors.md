@@ -1,7 +1,10 @@
 Ubuntu released new MySQL packages for Ubuntu 16.04 on July 30, 2018:
 https://usn.ubuntu.com/3725-1/
 
-If you have a Security Onion 16.04 installation and run `soup` to install these new MySQL packages, you may see a few error messages as described below.  We'll be releasing a new version of `soup` that will avoid these issues for future MySQL upgrades.
+If you have a Security Onion 16.04 installation and run `soup` to install these new MySQL packages, you may see a few error messages as described below.  We'll be releasing a new version of `soup` that will avoid these issues for future MySQL upgrades:
+https://github.com/Security-Onion-Solutions/security-onion/issues/1283
+
+In the meantime, please continue reading for more information and workarounds.
 
 ### Error message regarding MySQL 5.5
 ```
