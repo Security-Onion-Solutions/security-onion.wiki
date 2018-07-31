@@ -49,5 +49,5 @@ E: Sub-process /usr/bin/dpkg returned an error code (1)
 
 You can resolve this issue using the following one-liner:
 ```
-sudo systemctl enable mysql.service && sudo apt -f install && sudo systemctl disable mysql.service
+sudo systemctl enable mysql.service && sudo apt -f install && sudo systemctl stop mysql.service && sudo systemctl disable mysql.service
 ```
