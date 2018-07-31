@@ -26,6 +26,8 @@ Bro package upgrades will attempt to migrate your Bro config.  You should double
 sudo so-bro-restart
 ```
 
+#### MySQL
+If you get any errors relating to MySQL, please see [MySQL-Upgrade-Errors](MySQL-Upgrade-Errors).
 #### HWE
 If you're running an older 14.04 release, you may need to manually upgrade your [HWE stack](HWE).
 
