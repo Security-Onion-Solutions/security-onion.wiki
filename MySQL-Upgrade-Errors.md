@@ -27,7 +27,7 @@ E: Package 'mysql-server-5.5' has no installation candidate
 ```
 
 ### Error messages regarding MySQL upgrade process
-If your installation has MySQL disabled (e.g. storage node or forward node), then you may also see error messages like the following:
+If your installation has MySQL disabled (because you haven't yet run Setup or you've run Setup and chosen Forward Node or Storage Node), then you may also see error messages like the following:
 ```
 mysql_upgrade: Got error: 2002: Can't connect to local MySQL server through socket '/var/run/mysqld/mysqld.sock' (2) while connecting to the MySQL server
 Upgrade process encountered error and will not continue.
