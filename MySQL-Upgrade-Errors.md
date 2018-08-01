@@ -7,6 +7,7 @@ https://github.com/Security-Onion-Solutions/security-onion/issues/1283
 In the meantime, please continue reading for more information and workarounds.
 
 ### Error message regarding MySQL 5.5
+Error messages regarding MySQL 5.5 can be ignored as Security Onion 16.04 uses MySQL 5.7:
 ```
 Package mysql-server-5.5 is not available, but is referred to by another package.
 This may mean that the package is missing, has been obsoleted, or
@@ -25,10 +26,8 @@ E: Package 'mysql-server-core-5.5' has no installation candidate
 E: Package 'mysql-server-5.5' has no installation candidate
 ```
 
-The error messages above can be ignored as Security Onion 16.04 uses MySQL 5.7.
-
 ### Error messages regarding MySQL upgrade process
-If your installation has MySQL disabled (storage node or forward node), then you may also see error messages like the following:
+If your installation has MySQL disabled (e.g. storage node or forward node), then you may also see error messages like the following:
 ```
 mysql_upgrade: Got error: 2002: Can't connect to local MySQL server through socket '/var/run/mysqld/mysqld.sock' (2) while connecting to the MySQL server
 Upgrade process encountered error and will not continue.
