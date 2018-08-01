@@ -16,8 +16,7 @@ If deploying a [distributed](https://github.com/Security-Onion-Solutions/securit
   1. When installation completes, reboot into your new installation and login with the credentials you specified during installation.<br>
   1. If you’re running a VM, now would be a good time to snapshot it so you can revert later if you need to.<br>
   1. Verify that you have Internet connectivity. If necessary, configure your [proxy](Proxy) settings</a>.<br>
-  1. If you installed from the Security Onion 16.04 ISO image, run `sudo soup`.  If you get any errors relating to MySQL, please see [MySQL-Upgrade-Errors](MySQL-Upgrade-Errors).  Reboot if prompted.  Skip to the "Setup wizard" step below.  
-<br>
+  1. If you installed from the Security Onion 16.04 ISO image, run `sudo soup`.  If you get any errors relating to MySQL, please see [MySQL-Upgrade-Errors](MySQL-Upgrade-Errors).  Reboot if prompted.  Skip to the "Setup wizard" step below.<br>
   1. Install all Ubuntu updates and reboot:  
 ```sudo apt-get update && sudo apt-get dist-upgrade && sudo reboot```
   1. Log back in and configure MySQL not to prompt for root password (Setup will generate a random password later):<br>
