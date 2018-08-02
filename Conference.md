@@ -10,10 +10,8 @@ https://twitter.com/search?q=socaugusta
 ### Security Onion Conference 2018
 Security Onion Conference 2018 is scheduled for Friday, October 19, 2018 in beautiful Augusta GA! 
 
-CFP is now open!
-https://securityonion.net/cfp
-
-Registration will open at 12 noon Eastern on August 2, 2018. Please mark your calendars and stay tuned for further details!
+Registration will open at 12 noon Eastern on August 2, 2018. You can register here:<br>
+[Register for Security Onion Conference 2018](http://socaugusta2018.eventbrite.com)
 
 If you're planning to attend the conference, you may also want to consider other events in Augusta GA that week:<br>
 [4-day Security Onion training](https://www.eventbrite.com/e/security-onion-basic-course-4-day-augusta-ga-october-2018-registration-44968282343)<br>
