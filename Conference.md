@@ -10,7 +10,7 @@ https://twitter.com/search?q=socaugusta
 ### Security Onion Conference 2018
 Security Onion Conference 2018 is scheduled for Friday, October 19, 2018 at the brand new Georgia Cyber Center in Augusta, GA! 
 
-Registration will open at 12 noon Eastern on August 2, 2018.<br>
+Registration is open!<br>
 [Register for Security Onion Conference 2018](http://socaugusta2018.eventbrite.com)
 
 If you're planning to attend the conference, you may also want to consider other events in Augusta GA that week:<br>
