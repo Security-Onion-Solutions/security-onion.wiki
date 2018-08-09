@@ -36,7 +36,7 @@ sudo mkdir -p /nsm/kibana/plugins
 
 Download plugin to that directory:
 ```
-wget -qO- https://github.com/dlumbrer/kbn_network/releases/download/6.0.X-1/network_vis.tar.gz | sudo tar xvz -C /nsm/kibana/plugins
+wget -qO- https://github.com/dlumbrer/kbn_network/releases/download/6.0.X-2/network_vis.tar.gz | sudo tar xvz -C /nsm/kibana/plugins
 ```
 
 Modify Kibana options to mount that directory into the container:
