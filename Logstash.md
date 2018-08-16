@@ -108,3 +108,15 @@ Logstash process Bro logs, syslog, IDS alerts, etc., formatting said data into m
 
 ### Log   
 The Logstash log is located at `/var/log/logstash/logstash.log`.
+
+### Errors
+#### Read-Only
+`[INFO ][logstash.outputs.elasticsearch] retrying failed action with response code: 403 ({"type"=>"cluster_block_exception", "reason"=>"blocked by: [FORBIDDEN/12/index read-only / allow delete (api)];"})`   
+
+This error is usually caused by the `cluster.routing.allocation.disk.watermark` (`low`,`high`) being exceeded.   
+
+You may want to check `/var/log/elasticsearch/<hostname>.log` to see specifically which indices have been marked as read-only.   
+
+Additionally, you can run the following command to allow writing to the affected indices:   
+
+`curl -XPUT -H 'Content-Type: application/json' localhost:9200/<your_index>/_settings -d'{ "index.blocks.read_only": false }'`
