@@ -21,6 +21,11 @@ See https://www.elastic.co/guide/en/elasticsearch/guide/current/heap-sizing.html
 
 You may need to adjust the value depending on your system's performance (running `sudo so-logstash-restart` after).
 
+### Adding New Logs or Modifying Existing Parsing
+
+#### Syslog-NG
+If you are parsing local log files, you may need to add these files to the Syslog-NG configuration in `/etc/syslog-ng/syslog-ng.conf` and restart the service.
+
 #### Parsing     
 Configuration files for custom parsing can be placed in `/etc/logstash/custom`.  These will automatically get copied over to `/etc/logstash/conf.d` during the starting of Logstash.
    
