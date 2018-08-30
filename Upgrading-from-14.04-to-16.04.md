@@ -186,6 +186,8 @@ sudo /var/lib/dpkg/info/securityonion-bro.preinst install
 
 * After rebooting, log back in.
 
+* Verify that `/etc/update-manager/release-upgrades` has `Prompt=never` to avoid prompts to upgrade to 18.04 (not supported right now).
+
 * Keep in mind, Logstash may take a few minutes to initialize, so you may want to wait a few minutes before continuing.
 
 * Verify services are running:  
