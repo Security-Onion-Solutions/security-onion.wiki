@@ -1,5 +1,5 @@
 ### RITA
-From: https://github.com/ocmdev/rita
+From: https://github.com/activecm/rita
 >RITA is an open source framework for network traffic analysis.
 
 >The framework ingests Bro Logs, and currently supports the following analysis features:
@@ -10,7 +10,7 @@ From: https://github.com/ocmdev/rita
 >URL Length Analysis: Search for lengthy URLs indicative of malware
 >Scanning: Search for signs of port scans in your network
 
-We can add RITA to Security Onion to enhance its current capabilities and leverage the great work from the folks at [Offensive Countermeasures](https://www.offensivecountermeasures.com/).  They've done a fantastic job of allowing RITA to be easy to integrate with Security Onion.
+We can add RITA to Security Onion to enhance its current capabilities and leverage the great work from the folks at [Active Countermeasures](https://activecountermeasures.com/).  They've done a fantastic job of allowing RITA to be easy to integrate with Security Onion.
 
 ### Warning
 Please keep in mind we do not officially support RITA, so installation is at your own risk.
@@ -38,19 +38,19 @@ Start MongoDB:
 ### Usage
 
 You can then import logs with:   
-`rita import -i /nsm/bro/logs/current -d dataset1`
+`rita import /nsm/bro/logs dataset1`
 
 Then have RITA analyze the imported data:   
 `rita analyze` 
 
 To see the most visited URLs:   
-`rita show-most-visited-urls -d dataset1`     
+`rita show-most-visited-urls dataset1`     
 
 To see long connections, type:   
-`rita show-long-connections -d dataset1`   
+`rita show-long-connections dataset1`   
 
 To see beacons, type:   
-`rita show-beacons -d dataset1`   
+`rita show-beacons dataset1`   
 
 Finally, you can issue an HTML report (viewable in browser) by typing:   
 `rita html-report`  
@@ -59,7 +59,7 @@ See other available commands with:
 `rita --help`   
 
 ### Configuration
-If you don't want to specify your the path for your Bro logs, you'll want to change the value for `LogPath` in `~/.rita/config.yaml` to `/nsm/bro/logs/current`.
+If you don't want to specify your the path for your Bro logs, you'll want to change the value for `ImportDirectory` in `/etc/rita/config.yaml` to `/nsm/bro/logs`.
 
 For additional information, see:   
 https://github.com/ocmdev/rita/   
