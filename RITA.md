@@ -15,24 +15,22 @@ We can add RITA to Security Onion to enhance its current capabilities and levera
 ### Warning
 Please keep in mind we do not officially support RITA, so installation is at your own risk.
 
+Additionally, RITA currently only supports use of Bro logs in TSV format.  If you would are running the latest version of Security Onion, you will need to switch from JSON to TSV format by following the steps here:
+
+https://github.com/Security-Onion-Solutions/security-onion/wiki/Bro#tsv
+
 ### Installation
 
 To install RITA on Security Onion:
-
-Clone the package:   
-`git clone https://github.com/ocmdev/rita.git`
-   
-Change into the source directory:    
-`cd rita`   
+      
+Download the install script:    
+`wget https://raw.githubusercontent.com/activecm/rita/master/install.sh`
 
 Make the installer executable:    
-`chmod +x install.sh`   
+`chmod +x install.sh`
 
 Run the installer:    
-`sudo ./install.sh`      
-
-Source your .bashrc (the installer added RITA to the PATH):    
-`source ~/.bashrc`   
+`sudo ./install.sh`
 
 Start MongoDB:    
 `sudo service mongod start`   
