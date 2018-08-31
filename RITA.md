@@ -15,7 +15,7 @@ We can add RITA to Security Onion to enhance its current capabilities and levera
 ### Warning
 Please keep in mind we do not officially support RITA, so installation is at your own risk.
 
-Additionally, RITA currently only supports use of Bro logs in TSV format.  If you would are running the latest version of Security Onion, you will need to switch from JSON to TSV format by following the steps here:
+Additionally, RITA currently only supports use of Bro logs in TSV format.  If you ware running the latest version of Security Onion, you will need to switch from JSON to TSV format by following the steps here:
 
 https://github.com/Security-Onion-Solutions/security-onion/wiki/Bro#tsv
 
