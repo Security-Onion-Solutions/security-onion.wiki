@@ -62,4 +62,4 @@ See other available commands with:
 If you don't want to specify your the path for your Bro logs, you'll want to change the value for `ImportDirectory` in `/etc/rita/config.yaml` to `/nsm/bro/logs`.
 
 For additional information, see:   
-https://github.com/ocmdev/rita/   
+https://github.com/activecm/rita   
