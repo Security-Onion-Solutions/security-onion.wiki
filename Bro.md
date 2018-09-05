@@ -75,9 +75,11 @@ As you can see, Bro log data can provide a wealth of information to the analyst,
     * If you experience an error, or do not notice `/nsm/bro/logs/current/intel.log` being generated, try having a look in `/nsm/bro/logs/current/reporter.log` for clues.
     * You may also want to restart Bro after making changes, by running the following command: <br/>`sudo nsm_sensor_ps-restart --only-bro`. 
 
-* To install and configure the Critical Stack Intel Client for use with Bro, please see:
+* For more information, please see:
 
-    https://github.com/Security-Onion-Solutions/security-onion/wiki/CriticalStackIntelClient
+    https://www.bro.org/sphinx-git/frameworks/intel.html<br>
+    http://blog.bro.org/2014/01/intelligence-data-and-bro_4980.html<br>
+    https://github.com/weslambert/securityonion-misp
 
 * To install and configure an Alienvault OTX Connector, please see:
 
