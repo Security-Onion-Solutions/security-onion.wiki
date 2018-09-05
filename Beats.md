@@ -32,6 +32,8 @@ Linux: `/var/log/filebeat/filebeat`
 #### Winlogbeat   
 `C:\\Program Files\Winlogbeat\winlogbeat.log`   
 
+Default fields: https://www.elastic.co/guide/en/beats/winlogbeat/master/exported-fields-eventlog.html
+
 ### Data
 Beats data can be viewed via the `Beats` dashboard, (or through the selection of the `*:logstash-beats-*` index pattern in `Discover`) in Kibana.
 
