@@ -1,7 +1,7 @@
 Originally Authored by Scott Runnels on 2012/01/18  
 
 ### Overview ###
-Security Onion generates a lot of valuable information for you the second you plug it into a TAP or SPAN port.  Between Bro logs, session data from prads, and full packet capture from netsniff-ng, you have, in a very short amount of time, enough information to begin making identifying areas of interest and making positive changes to your security stance.
+Security Onion generates a lot of valuable information for you the second you plug it into a TAP or SPAN port.  Between Bro logs, alert data from Snort/Suricata, and full packet capture from netsniff-ng, you have, in a very short amount of time, enough information to begin making identifying areas of interest and making positive changes to your security stance.
 
 However, Network Security Monitoring, as a practice, is not a solution you can plug into your network, make sure you see blinking lights and tell people you are "secure."  It requires active intervention from an analyst to qualify the quantity of information presented.  One of those regular interventions is to ensure that you are tuning properly and proactively attempting to reach an acceptable level of signal to noise.
 
