@@ -18,7 +18,8 @@ http://askubuntu.com/questions/16371/how-do-i-disable-x-at-boot-time-so-that-the
 **Disable Bluetooth**:
 ```
 sudo systemctl stop bluetooth.service
-sudo systemctl disable bluetooth.service```
+sudo systemctl disable bluetooth.service
+```
 
 **Other**   
 Consider adopting some of the suggestions from here:  
