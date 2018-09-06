@@ -17,15 +17,10 @@ http://askubuntu.com/questions/16371/how-do-i-disable-x-at-boot-time-so-that-the
 
 **Disable Bluetooth**:
 ```
-sudo sh -c "echo manual > /etc/init/bluetooth.override"
-```
+sudo systemctl stop bluetooth.service
+sudo systemctl disable bluetooth.service```
 
-**Disable Avahi**:
-```
-sudo sh -c "echo manual > /etc/init/avahi-daemon.override"
-```
 **Other**   
-Disable any other services that you may not need like cupsd, cups-browsed, etc.
-
 Consider adopting some of the suggestions from here:  
 https://github.com/pevma/SEPTun
+https://github.com/pevma/SEPTun-Mark-II
