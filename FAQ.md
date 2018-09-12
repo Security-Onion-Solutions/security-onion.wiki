@@ -159,7 +159,7 @@ Recent versions of Setup should set MySQL's `open-files-limit` to 90000 to avoid
 If you ran Setup before February 2014, you can set this manually as follows.<br>
 <br>
 First, stop sguil and mysql:<br>
-<pre><code>sudo nsm_server_ps-stop<br>
+<pre><code>sudo so-sguild-stop<br>
 sudo service mysql stop<br>
 </code></pre>
 Next, edit `/etc/mysql/my.cnf` and add the following in the `mysqld` section (please use hyphens not underscores):<br>
@@ -167,7 +167,7 @@ Next, edit `/etc/mysql/my.cnf` and add the following in the `mysqld` section (pl
 </code></pre>
 Finally, start mysql and sguil:<br>
 <pre><code>sudo service mysql start<br>
-sudo nsm_server_ps-start<br>
+sudo so-sguild-start<br>
 </code></pre>
 For more information, please see:<br>
 <a href='http://nsmwiki.org/Sguil_FAQ#I.27m_seeing_error_code_24_from_MySQL._How_do_I_fix_that.3F'><a href='http://nsmwiki.org/Sguil_FAQ#I.27m_seeing_error_code_24_from_MySQL._How_do_I_fix_that.3F'>http://nsmwiki.org/Sguil_FAQ#I.27m_seeing_error_code_24_from_MySQL._How_do_I_fix_that.3F</a></a><br>
@@ -175,18 +175,18 @@ For more information, please see:<br>
 #### Barnyard2 is failing with an error like "ERROR: sguil: Expected Confirm 13324 and got: Failed to insert 13324: mysqlexec/db server: Duplicate entry '9-13324' for key 'PRIMARY'".  How do I fix this? ####
 
 Sometimes, just restarting Barnyard will clear this up:<br>
-<pre><code>sudo nsm_sensor_ps-restart --only-barnyard2<br>
+<pre><code>sudo so-barnyard-restart<br>
 </code></pre>
 
 Other times, restarting Sguild and then restarting Barnyard will clear it up:<br>
-<pre><code>sudo nsm_server_ps-restart<br>
-sudo nsm_sensor_ps-restart --only-barnyard2<br>
+<pre><code>sudo so-sguild-restart<br>
+sudo so-sensor-restart --only-barnyard2<br>
 </code></pre>
 
 If that doesn't work, then try also restarting mysql:<br>
 <pre><code>sudo service mysql restart<br>
-sudo nsm_server_ps-restart<br>
-sudo nsm_sensor_ps-restart --only-barnyard2<br>
+sudo so-sguild-restart<br>
+sudo so-sensor-restart --only-barnyard2<br>
 </code></pre>
 
 If that still doesn't fix it, you may have to perform MySQL surgery on the database `securityonion_db` as described in the Sguil FAQ:<br>
@@ -214,7 +214,7 @@ ls /nsm/sensor_data/*/dailylogs/
 ```
 You should see a bunch of date stamped directories and you may see some extraneous files.  Remove any extraneous files and restart pcap_agent:
 ```
-sudo nsm_sensor_ps-restart --only-pcap-agent
+sudo so-pcap-agent-restart
 ```
 
 #### I'm running the Security Onion 12.04.5 ISO image and Chromium crashes and/or displays a black screen. ####
@@ -251,17 +251,17 @@ http://askubuntu.com/questions/762254/why-do-i-get-required-key-not-available-wh
 ---
 #### I'm currently running `Snort`.  How do I switch to `Suricata`? ####
 Please note that, if you're running the Snort Talos ruleset, Snort Shared Object rules will not load in Suricata.  Most folks who choose the Suricata engine choose to run the Emerging Threats ruleset.
-<pre><code>sudo nsm_sensor_ps-stop<br>
+<pre><code>sudo so-sensor-stop<br>
 sudo sed -i 's|ENGINE=snort|ENGINE=suricata|g' /etc/nsm/securityonion.conf<br>
 sudo rule-update <br>
-sudo nsm_sensor_ps-start<br>
+sudo so-sensor-start<br>
 </code></pre>
 
 #### I'm currently running `Suricata`.  How do I switch to `Snort`? ####
-<pre><code>sudo nsm_sensor_ps-stop<br>
+<pre><code>sudo so-sensor-stop<br>
 sudo sed -i 's|ENGINE=suricata|ENGINE=snort|g' /etc/nsm/securityonion.conf<br>
 sudo rule-update<br>
-sudo nsm_sensor_ps-start<br>
+sudo so-sensor-start<br>
 </code></pre>
 
 #### Can Security Onion run in `IPS` mode? ####
@@ -433,7 +433,7 @@ You can either:<br>
 OR<br>
 - stop sguild 
 ````
-sudo nsm_server_ps-stop
+sudo so-sguild-stop
 ````
 and manually categorize events using `mysql`<br>
 (see <a href='http://taosecurity.blogspot.com/2013/02/recovering-from-suricata-gone-wild.html'>http://taosecurity.blogspot.com/2013/02/recovering-from-suricata-gone-wild.html</a>)<br>
