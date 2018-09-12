@@ -238,12 +238,12 @@ Of course, after making changes to the file, if we want our changes to take effe
 #### modifysid.conf ####
 PulledPork's modifysid.conf will allow you to write modifications to rules that are applied every time PulledPork downloads the latest ruleset.  There are several examples in the modifysid.conf file, so we won't repeat them here.  Edit the modifysid.conf configuration file:
 ```
-     sudo vi /etc/nsm/pulledpork/modifysid.conf
+    sudo vi /etc/nsm/pulledpork/modifysid.conf
 ```
 
 Then run rule-update:
 ```
-sudo rule-update
+    sudo rule-update
 ```
 
 #### Rewrite the signature ####
