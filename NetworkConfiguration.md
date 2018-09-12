@@ -70,7 +70,7 @@ Restart networking:<br>
 </code></pre>
 
 If you already had sensors running on these interfaces, you should restart them:<br>
-<pre><code>sudo nsm_sensor_ps-restart<br>
+<pre><code>sudo so-sensor-restart<br>
 </code></pre>
 
 For more information on network configuration in Ubuntu, please see:<br>
