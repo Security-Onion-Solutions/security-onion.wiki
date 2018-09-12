@@ -47,15 +47,9 @@ With full packet capture, IDS logs and Bro data, there is a daunting amount of d
 
 #### Deployment Scenarios ####
 
-Security Onion is built on a distributed client-server model.  A Security Onion “sensor” is the client and a Security Onion “server” is, well, the server.  The server and sensor components can be run on a single physical machine or virtual machine, or multiple sensors can be distributed throughout an infrastructure and configured to report back to a designated server.  An analyst connects to the server from a client workstation (typically a Security Onion virtual machine installation) to execute queries and retrieve data.
+Please refer to the following for the various deployment and node types:    
+https://github.com/Security-Onion-Solutions/security-onion/wiki/Elastic-Architecture#deployment-types
 
-The following are the three Security Onion deployment scenarios:
-
-  * **Standalone**:  A standalone installation consists of a single physical or virtual machine running both the server and sensor components and related processes.  A standalone installation can have multiple network interfaces monitoring different network segments.  A standalone installation is the easiest and most convenient method to monitor a network or networks that are accessible from a single location.
-
-  * **Server-sensor**:  A server-sensor installation consists of a single machine running the server component with one or more separate machines running the sensor component and reporting back to the server.  The sensors run all of the sniffing processes and store the associated packet captures, IDS alerts, and databases for Sguil and Kibana.  The analyst connects to the server from a separate client machine and all queries sent to the server are distributed to the appropriate sensor(s), with the requested information being directed back to the client.  This model reduces network traffic by keeping the bulk of the collected data on the sensors until requested by the analyst’s client.  All traffic between the server and sensors is encrypted and all traffic between client and server is encrypted.
-
-  * **Hybrid**:  A hybrid installation consists of a standalone installation that also has one or more separate sensors reporting back to the server component of the standalone machine.
 
 The Security Onion setup script allows you to easily configure the best installation scenario to suit your needs.
 
