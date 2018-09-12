@@ -46,7 +46,7 @@ If you don't already have the `mail` utility, you can try installing:<br>
 #### How do I configure Sguil to send alerts via email?
 Modify `/etc/nsm/securityonion/sguild.email` (on the master server) as needed and restart sguild:
 ```
-sudo nsm_server_ps-restart
+sudo so-sguild-restart
 ```
 You can then verify the email configuration by looking at the top of sguild's log file:
 ```
@@ -107,7 +107,7 @@ Edit `/opt/bro/etc/broctl.cfg` and set the following:<br>
 sendmail = /usr/sbin/sendmail<br>
 </code></pre>
 Then update and restart Bro:<br>
-<pre><code>sudo nsm_sensor_ps-restart --only-bro<br>
+<pre><code>sudo so-bro-restart<br>
 </code></pre>
 
 You should then start receiving hourly connection summary emails.  If you don't want the connection summary emails, you can add the following to `broctl.cfg` and update and restart Bro as shown above:<br>
