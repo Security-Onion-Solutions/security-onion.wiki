@@ -18,14 +18,14 @@ lrwxrwxrwx 1 root  root     8 Jan 13 21:47 bpf-pcap.conf -> bpf.conf
 lrwxrwxrwx 1 root  root     8 Jan 13 21:47 bpf-prads.conf -> bpf.conf
 ```
 
-If you don't want your sensors to inherit `bpf.conf` from the master server and/or you need to specify a bpf per-interface or per-process, you can simply replace the default symlink(s) with the desired bpf file(s) and restart service(s) as necessary.  For example, suppose you want to apply a BPF to Snort only:
+If you don't want your sensors to inherit `bpf.conf` from the master server and/or you need to specify a bpf per-interface or per-process, you can simply replace the default symlink(s) with the desired bpf file(s) and restart service(s) as necessary.  For example, suppose you want to apply a BPF to NIDS (Snort/Suricata) only:
 ```
-# Remove the default Snort BPF symlink
+# Remove the default NIDS BPF symlink
 sudo rm bpf-ids.conf
-# Create a new Snort BPF file and add your custom BPF
+# Create a new NIDS BPF file and add your custom BPF
 sudo vi bpf-ids.conf
-# Restart Snort
-sudo nsm_sensor_ps-restart --only-snort-alert
+# Restart NIDS
+sudo so-nids-restart
 ```
 
 #### Argus ####
