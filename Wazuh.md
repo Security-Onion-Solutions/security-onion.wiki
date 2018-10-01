@@ -30,10 +30,10 @@ this from occurring:<br/>
 `<white_list>desired_ip</white_list>`<br/>
 `</global>`
 
-#### Tuning OSSEC Rules
+#### Tuning Rules
 You can add new rules and modify existing rules in /var/ossec/rules/local_rules.xml.
 
-OSSEC alerts of a level of `5` or greater will be populated in the Sguil database, and viewable via Sguil and/or Squert.  If you would like to change the level for which alerts are send to sguild, you can modify the value for `OSSEC_AGENT_LEVEL` in `/etc/nsm/securityonion.conf` and restart NSM services. 
+Wazuh alerts of a level of `5` or greater will be populated in the Sguil database, and viewable via Sguil and/or Squert.  If you would like to change the level for which alerts are sent to sguild, you can modify the value for `OSSEC_AGENT_LEVEL` in `/etc/nsm/securityonion.conf` and restart NSM services. 
 
 #### Adding Agents ####
 
@@ -43,10 +43,10 @@ https://documentation.wazuh.com/current/installation-guide/packages-list/index.h
 Once you've installed the Wazuh agent on the host(s) to be monitored, then perform the steps defined here:<br>
 http://ossec-docs.readthedocs.org/en/latest/manual/agent/agent-management.html#managing-agents
 
-You may need to run [so-allow](https://github.com/Security-Onion-Solutions/security-onion/wiki/Firewall#so-allow) to allow traffic from the IP address of your OSSEC agent(s).
+You may need to run [so-allow](https://github.com/Security-Onion-Solutions/security-onion/wiki/Firewall#so-allow) to allow traffic from the IP address of your Wazuh agent(s).
 
 #### Maximum Number of Agents ####
-Security Onion is configured to support a maximum number of `14000` OSSEC agents reporting to a single OSSEC manager.
+Security Onion is configured to support a maximum number of `14000` Wazuh agents reporting to a single Wazuh manager.
 
 #### Automated Deployment ####
 Wazuh includes `ossec-authd`:<br>
