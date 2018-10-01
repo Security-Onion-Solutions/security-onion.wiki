@@ -38,7 +38,7 @@
 
 ## Host Visibility ##
   * [Beats](Beats)
-  * [Wazuh/OSSEC HIDS](OSSEC)
+  * [Wazuh(OSSEC) HIDS](Wazuh)
   * [Sysmon](Sysmon)
   * [Autoruns](Autoruns)
   * [Syslog](Syslog)
