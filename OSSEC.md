@@ -1,3 +1,10 @@
+### Introduction
+Wazuh has replaced OSSEC:<br>
+https://blog.securityonion.net/2018/10/wazuh-361-elastic-641-and-associated.html
+
+You may want to see our Wazuh page:<br>
+https://github.com/Security-Onion-Solutions/security-onion/wiki/Wazuh
+
 ### Description
 From http://ossec.github.io/:
 > OSSEC watches it all, actively monitoring all aspects of system activity with file integrity monitoring, log monitoring, rootcheck, and process monitoring. 
