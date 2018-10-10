@@ -20,18 +20,18 @@ If you're planning to attend the conference, you may also want to consider other
 ### Schedule
 |Time|Speaker|Talk|
 |-------------|------------|----|
-|8:00 - 9:00||Registration and Light Breakfast|
-|9:00 - 9:15|Doug Burks|Welcome|
-|9:15 - 10:00|Mark Jeanmougin|Save Time with Modern Filtering Techniques: Stop Searching Like It's 1999!|
-|10:15 - 11:00|Don Murdoch|Blue, Red, Purple, White: Which team are you on?|
-|11:00 - 11:30||Morning Break|
-|11:30 - 12:15|Brad Duncan|Pcaps Ahoy! Commodity Malware Infections on Windows Hosts|
-|12:15 - 1:15||Lunch|
-|1:15 - 2:00|Josh Brower|Integrating Osquery into Security Onion|
-|2:15 - 3:00|Mark Baggett|Getting the Most out of Freq and Domain_Stats|
-|3:00 - 3:30||Afternoon Break|
-|3:30 - 4:15|David Bianco|Introduction to Data Analysis with Security Onion (and Other Open Source Tools)|
-|4:30 - 5:15|Doug Burks|State of the Onion|
+|8:00-9:00||Registration and Light Breakfast|
+|9:00-9:15|Doug Burks|Welcome|
+|9:15-10:00|Mark Jeanmougin|Save Time with Modern Filtering Techniques: Stop Searching Like It's 1999!|
+|10:15-11:00|Don Murdoch|Blue, Red, Purple, White: Which team are you on?|
+|11:00-11:30||Morning Break|
+|11:30-12:15|Brad Duncan|Pcaps Ahoy! Commodity Malware Infections on Windows Hosts|
+|12:15-1:15||Lunch|
+|1:15-2:00|Josh Brower|Integrating Osquery into Security Onion|
+|2:15-3:00|Mark Baggett|Getting the Most out of Freq and Domain_Stats|
+|3:00-3:30||Afternoon Break|
+|3:30-4:15|David Bianco|Introduction to Data Analysis with Security Onion (and Other Open Source Tools)|
+|4:30-5:15|Doug Burks|State of the Onion|
 
 ### Security Onion Conference 2017
 
