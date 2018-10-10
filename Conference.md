@@ -20,18 +20,18 @@ If you're planning to attend the conference, you may also want to consider other
 ### Schedule
 |Time|Speaker|Talk|
 |-------------|------------|----|
-|8:00||Registration and Light Breakfast|
-|9:00|Doug Burks|Welcome|
-|9:15|Mark Jeanmougin|Save Time with Modern Filtering Techniques: Stop Searching Like It's 1999!|
-|10:15|Don Murdoch|Blue, Red, Purple, White: Which team are you on?|
-|11:00||Morning Break|
-|11:30|Brad Duncan|Pcaps Ahoy! Commodity Malware Infections on Windows Hosts|
-|12:15||Lunch|
-|1:15|Josh Brower|Integrating Osquery into Security Onion|
-|2:15|Mark Baggett|Getting the Most out of Freq and Domain_Stats|
-|3:00||Afternoon Break|
-|3:30|David Bianco|Introduction to Data Analysis with Security Onion (and Other Open Source Tools)|
-|4:30|Doug Burks|State of the Onion|
+|8:00AM||Registration and Light Breakfast|
+|9:00AM|Doug Burks|Welcome|
+|9:15AM|Mark Jeanmougin|Save Time with Modern Filtering Techniques: Stop Searching Like It's 1999!|
+|10:15AM|Don Murdoch|Blue, Red, Purple, White: Which team are you on?|
+|11:00AM||Morning Break|
+|11:30AM|Brad Duncan|Pcaps Ahoy! Commodity Malware Infections on Windows Hosts|
+|12:15PM||Lunch|
+|1:15PM|Josh Brower|Integrating Osquery into Security Onion|
+|2:15PM|Mark Baggett|Getting the Most out of Freq and Domain_Stats|
+|3:00PM||Afternoon Break|
+|3:30PM|David Bianco|Introduction to Data Analysis with Security Onion (and Other Open Source Tools)|
+|4:30PM|Doug Burks|State of the Onion|
 
 ### Security Onion Conference 2017
 
