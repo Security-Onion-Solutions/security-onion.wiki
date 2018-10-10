@@ -19,7 +19,7 @@ If you're planning to attend the conference, you may also want to consider other
 
 ### Schedule
 |Time|Speaker|Talk|
-|----|-------|----|
+|-------------|------------|----|
 |8:00 - 9:00||Registration and Light Breakfast|
 |9:00 - 9:15|Doug Burks|Welcome|
 |9:15 - 10:00|Mark Jeanmougin|Save Time with Modern Filtering Techniques: Stop Searching Like It's 1999!|
