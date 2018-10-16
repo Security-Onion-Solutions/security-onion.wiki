@@ -24,12 +24,14 @@ If you're planning to attend the conference, you may also want to consider other
 |9:00AM|Doug Burks|Welcome|
 |9:15AM|Mark Jeanmougin|Save Time with Modern Filtering Techniques: Stop Searching Like It's 1999!|
 |10:15AM|Don Murdoch|Blue, Red, Purple, White: Which team are you on?|
-|11:00AM||Morning Break|
+|11:00AM|Todd Gay|Georgia Cyber Center Overview and Mission|
+|11:10AM||Morning Break|
 |11:30AM|Brad Duncan|Pcaps Ahoy! Commodity Malware Infections on Windows Hosts|
 |12:15PM||Lunch|
 |1:15PM|Josh Brower|Integrating Osquery into Security Onion|
 |2:15PM|Mark Baggett|Getting the Most out of Freq and Domain_Stats|
-|3:00PM||Afternoon Break|
+|3:00PM||Raffle Drawings|
+|3:10PM||Afternoon Break|
 |3:30PM|David Bianco|Introduction to Data Analysis with Security Onion (and Other Open Source Tools)|
 |4:30PM|Doug Burks|State of the Onion|
 
