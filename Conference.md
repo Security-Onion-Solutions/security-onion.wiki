@@ -12,8 +12,7 @@ Security Onion Conference 2018 is scheduled for Friday, October 19, 2018 at the 
 
 [Register for Security Onion Conference 2018](http://socaugusta2018.eventbrite.com)
 
-If you're planning to attend the conference, you may also want to consider other events in Augusta GA that week:<br>
-[BSidesAugusta](http://bsidesaugusta.org)
+If you're planning to attend the conference, you may also want to consider [BSidesAugusta](http://bsidesaugusta.org)!
 
 ### Schedule
 |Time|Speaker|Talk|
