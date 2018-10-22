@@ -1,4 +1,4 @@
-![Security Onion Conference](https://4.bp.blogspot.com/-V-inG-LNsEg/W83hlYGPdHI/AAAAAAAAFD4/hcLe0AsFho0E0Qm4qLdoWb8PLNhsPm4-ACLcBGAs/s1600/43.jpg)
+![Security Onion Conference](https://3.bp.blogspot.com/-Qkdn3rU6Qm8/W83hkXE2KSI/AAAAAAAAFDw/F3FUgYhGrx8kuQTG8R_ga37tNUxQJBr_wCLcBGAs/s1600/41.jpg)
 
 ### Who should attend Security Onion Conference?
 Users of Security Onion should definitely attend!  In addition, most talks provide value beyond just Security Onion, so folks generally interested in IDS, NSM, Log Management, Hunting, and Blue Teaming should consider Security Onion Conference as well.
