@@ -1,4 +1,4 @@
-![Security Onion Conference](https://1.bp.blogspot.com/-BXR1NcrEzCA/Wb_M7OCBgKI/AAAAAAAAD2I/buNiX5QFjK4KekX_Y4-uUGrluDagBAZpgCLcBGAs/s1600/i-Rs2Gqkw-X3.jpg)
+![Security Onion Conference](https://4.bp.blogspot.com/-V-inG-LNsEg/W83hlYGPdHI/AAAAAAAAFD4/hcLe0AsFho0E0Qm4qLdoWb8PLNhsPm4-ACLcBGAs/s1600/43.jpg)
 
 ### Who should attend Security Onion Conference?
 Users of Security Onion should definitely attend!  In addition, most talks provide value beyond just Security Onion, so folks generally interested in IDS, NSM, Log Management, Hunting, and Blue Teaming should consider Security Onion Conference as well.
@@ -8,29 +8,7 @@ The Twitter hashtag is #socAugusta:
 https://twitter.com/search?q=socaugusta
 
 ### Security Onion Conference 2018
-Security Onion Conference 2018 is scheduled for Friday, October 19, 2018 at the brand new Georgia Cyber Center in Augusta, GA! 
-
-[Register for Security Onion Conference 2018](http://socaugusta2018.eventbrite.com)
-
-If you're planning to attend the conference, you may also want to consider [BSidesAugusta](http://bsidesaugusta.org)!
-
-### Schedule
-|Time|Speaker|Talk|
-|-------------|------------|----|
-|8:00AM||Registration and Light Breakfast|
-|9:00AM|Doug Burks|Welcome|
-|9:15AM|Mark Jeanmougin|Save Time with Modern Filtering Techniques: Stop Searching Like It's 1999!|
-|10:15AM|Don Murdoch|Blue, Red, Purple, White: Which team are you on?|
-|11:00AM|Todd Gay|Georgia Cyber Center Overview and Mission|
-|11:10AM||Morning Break|
-|11:30AM|Brad Duncan|Pcaps Ahoy! Commodity Malware Infections on Windows Hosts|
-|12:15PM||Lunch|
-|1:15PM|Josh Brower|Integrating Osquery into Security Onion|
-|2:15PM|Mark Baggett|Getting the Most out of Freq and Domain_Stats|
-|3:00PM||Raffle Drawings|
-|3:10PM||Afternoon Break|
-|3:30PM|David Bianco|Introduction to Data Analysis with Security Onion (and Other Open Source Tools)|
-|4:30PM|Doug Burks|State of the Onion|
+[Pictures](https://blog.securityonion.net/2018/10/pictures-from-security-onion-conference.html)
 
 ### Security Onion Conference 2017
 
