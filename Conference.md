@@ -1,7 +1,7 @@
 ![Security Onion Conference](https://3.bp.blogspot.com/-Qkdn3rU6Qm8/W83hkXE2KSI/AAAAAAAAFDw/F3FUgYhGrx8kuQTG8R_ga37tNUxQJBr_wCLcBGAs/s1600/41.jpg)
 
 ### Who should attend Security Onion Conference?
-Users of Security Onion should definitely attend!  In addition, most talks provide value beyond just Security Onion, so folks generally interested in IDS, NSM, Log Management, Hunting, and Blue Teaming should consider Security Onion Conference as well.
+Users of Security Onion should definitely attend!  In addition, most talks provide value beyond just Security Onion, so folks generally interested in intrusion detection, network security monitoring, enterprise security monitoring, log management, hunting, and blue teaming should consider Security Onion Conference as well.
 
 ### Social Media
 The Twitter hashtag is #socAugusta:  
