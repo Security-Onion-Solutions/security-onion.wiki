@@ -10,18 +10,7 @@ export no_proxy="localhost,127.0.0.1"
 ```
 
 #### Docker
-To configure Docker proxy settings, modify `/etc/default/docker` and add the appropriate proxy information, like so:
-
-    export http_proxy="http://server:port/"
-    export https_proxy="https://server:port/"
-
-Then restart Docker with:
-
-    sudo so-elastic-stop 
-    sudo service docker restart
-    sudo so-elastic-start
-
-For Security Onion on the Elastic Stack 16.04, you may need to do something like the following:    
+To configure Docker proxy settings, perform the following steps:
 
 `sudo -i`    
 `mkdir /etc/systemd/system/docker.service.d`    
@@ -36,6 +25,19 @@ EOT
 `systemctl daemon-reload && systemctl restart docker && exit`       
    
 `sudo soup`    
+
+**_For older versions of Security Onion on the Elastic Stack, if the above did not work, you may want to try the following:_**   
+
+Modify `/etc/default/docker` and add the appropriate proxy information, like so:
+
+    export http_proxy="http://server:port/"
+    export https_proxy="https://server:port/"
+
+Then restart Docker with:
+
+    sudo so-elastic-stop 
+    sudo service docker restart
+    sudo so-elastic-start
 
 #### sudo
 If you're going to run something using sudo, remember to use the "-i" option to force it to process the environment variables.  For example:<br>
