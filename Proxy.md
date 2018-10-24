@@ -21,6 +21,22 @@ Then restart Docker with:
     sudo service docker restart
     sudo so-elastic-start
 
+For Security Onion on the Elastic Stack 16.04, you may need to do something like the following:    
+
+`sudo -i`    
+`mkdir /etc/systemd/system/docker.service.d`    
+
+````
+cat <<EOT >> /etc/systemd/system/docker.service.d/proxy.conf 
+[Service]
+Environment="HTTP_PROXY=http://proxy.someplace.com:8080/" "HTTPS_PROXY=http://proxy.someplace.com:8080/" "NO_PROXY=127.0.0.1,localhost,.someplace.com"
+EOT
+````
+
+`systemctl daemon-reload && systemctl restart docker && exit`       
+   
+`sudo soup`    
+
 #### sudo
 If you're going to run something using sudo, remember to use the "-i" option to force it to process the environment variables.  For example:<br>
 ```
