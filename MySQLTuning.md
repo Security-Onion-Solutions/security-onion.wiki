@@ -16,7 +16,7 @@ Run mysqltuner:
 sudo mysqltuner
 ```
 
-You may also want to install MySQLTuner via the following manner, given that Security Onion now uses `defaults-file` to handle MySQL database credentials:    
+You may also want to install mysqltuner via the following manner, given that Security Onion now uses `defaults-file` to handle MySQL database credentials:    
 
 ````
 wget http://mysqltuner.pl/ -O mysqltuner.pl && chmod +x mysqltuner.pl
