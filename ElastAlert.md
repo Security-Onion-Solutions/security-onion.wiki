@@ -47,6 +47,9 @@ In the `smtp_auth_file.txt`, add:
     user: youremail@gmail.com
     password: yourpassword   
 
+#### so-elastalert-create
+`so-elastalert-create` is a tool created by [Bryant Treacle](https://github.com/bryant-treacle/so-elastalert-create) that can be used to help ease the pain of ensuring correct syntax and creating Elastalert rules from scratch.  It will walk you through various questions, and eventually output an Elastalert rule file that you can deploy in your environment to start alerting quickly and easily.
+
 #### Defaults
 With Security Onion's example rules, Elastalert is configured by default to only count the number of hits for a particular match, and will not return the actual log entry for which an alert was generated.  
 
