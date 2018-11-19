@@ -62,6 +62,9 @@ Then restart Logstash with:
 
 Note, that the change to the field limit will not occur immediately -- only upon index creation.  Therefore, it is recommended to run the previously mentioned temporary command and modify the template file.
 
+#### Additional options
+If you need to make additional directories accessible to Elasticsearch, or would like to specify additional options when starting Elasticsearch, you can do so by adding these items to `ELASTICSEARCH_OPTIONS` in `/etc/nsm/securityonion.conf`   
+
 ### Logs
 
 * Elasticsearch logs can be found in `/var/log/elasticsearch/`.
