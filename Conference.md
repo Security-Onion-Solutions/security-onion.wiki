@@ -12,6 +12,8 @@ https://twitter.com/search?q=socaugusta
 
 [Security Onion Conference 2018 Video Playlist](https://www.youtube.com/watch?v=ZvsEK0-LAhU&list=PLljFlTO9rB16NPfCWXTCOrYCrN2FZNDsh)
 
+[![Security Onion Conference 2018](https://i.ytimg.com/vi/ZvsEK0-LAhU/hqdefault.jpg?sqp=-oaymwEXCPYBEIoBSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLB-3ShUGoVjeGgSsWS0iDkgvKURzA)](https://www.youtube.com/watch?v=1AI28lFjrhU&list=PLljFlTO9rB15jhnSfR6shBEskTgGbta2k&index=1)
+
 [Save Time with Modern Filtering Techniques by Mark Jeanmougin](https://www.youtube.com/watch?v=gOcBaY0e5AA&index=2&list=PLljFlTO9rB16NPfCWXTCOrYCrN2FZNDsh)
 
 [Blue, Red, Purple, White: Which team are you on? By Don Murdoch](https://www.youtube.com/watch?v=LeeQ5OeGhG4&list=PLljFlTO9rB16NPfCWXTCOrYCrN2FZNDsh&index=3)
