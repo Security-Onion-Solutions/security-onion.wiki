@@ -11,6 +11,8 @@ https://twitter.com/search?q=socaugusta
 [Pictures](https://blog.securityonion.net/2018/10/pictures-from-security-onion-conference.html)
 
 [Security Onion Conference 2018 Video Playlist](https://www.youtube.com/watch?v=ZvsEK0-LAhU&list=PLljFlTO9rB16NPfCWXTCOrYCrN2FZNDsh)
+[Welcome and Opening Remarks by Doug Burks]
+(https://www.youtube.com/watch?v=ZvsEK0-LAhU&list=PLljFlTO9rB16NPfCWXTCOrYCrN2FZNDsh&index=1)
 
 ### Security Onion Conference 2017
 
