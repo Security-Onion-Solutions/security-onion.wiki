@@ -10,6 +10,8 @@ https://twitter.com/search?q=socaugusta
 ### Security Onion Conference 2018
 [Pictures](https://blog.securityonion.net/2018/10/pictures-from-security-onion-conference.html)
 
+[Security Onion Conference 2018 Video Playlist](https://www.youtube.com/watch?v=ZvsEK0-LAhU&list=PLljFlTO9rB16NPfCWXTCOrYCrN2FZNDsh)
+
 ### Security Onion Conference 2017
 
 [Pictures](http://blog.securityonion.net/2017/09/pictures-from-security-onion-conference.html)
