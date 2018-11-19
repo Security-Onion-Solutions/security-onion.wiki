@@ -11,3 +11,13 @@ Curator runs as a Docker container within Security Onion.  It runs every minute 
 Curator defaults to closing indices older than 30 days.  To modify this, change `CURATOR_CLOSE_DAYS` in `/etc/nsm/securityonion.conf`.
 
 As your disk reaches capacity, Curator starts deleting old indices to prevent your disk from filling up.  To change the limit, modify `LOG_SIZE_LIMIT` in `/etc/nsm/securityonion.conf`.
+
+### Actions
+Curator `actions` are stored in `/etc/curator/actions`.  These actions are run every minute from the cron jobs located in `/etc/cron.d/curator-*`.
+
+If you would like to add a new action, you can certainly do so, and add another cron job in `/etc/cron.d` to automate the process.   
+
+For example, a new process for snapshotting would require a new action file, Elasticsearch configuration, and a cron job to automate it all:   
+
+- https://github.com/Security-Onion-Solutions/security-onion/wiki/Elasticsearch#snapshots
+- https://www.elastic.co/guide/en/elasticsearch/client/curator/current/snapshot.html
