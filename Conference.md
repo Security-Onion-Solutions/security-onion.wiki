@@ -14,6 +14,20 @@ https://twitter.com/search?q=socaugusta
 
 [Save Time with Modern Filtering Techniques by Mark Jeanmougin](https://www.youtube.com/watch?v=gOcBaY0e5AA&index=2&list=PLljFlTO9rB16NPfCWXTCOrYCrN2FZNDsh)
 
+[Blue, Red, Purple, White: Which team are you on? By Don Murdoch](https://www.youtube.com/watch?v=LeeQ5OeGhG4&list=PLljFlTO9rB16NPfCWXTCOrYCrN2FZNDsh&index=3)
+
+[Welcome to Georgia Cyber Center by Todd Gay](https://www.youtube.com/watch?v=P-zTOnVygBw&index=4&list=PLljFlTO9rB16NPfCWXTCOrYCrN2FZNDsh)
+
+[Pcaps Ahoy! by Brad Duncan](https://www.youtube.com/watch?v=12PCO8_6-x4&index=5&list=PLljFlTO9rB16NPfCWXTCOrYCrN2FZNDsh)
+
+[Integrating Osquery into Security Onion by Josh Brower](https://www.youtube.com/watch?v=I-SXeKf0UYQ&index=6&list=PLljFlTO9rB16NPfCWXTCOrYCrN2FZNDsh)
+
+[Getting the Most out of Freq and Domain_Stats by Mark Baggett](https://www.youtube.com/watch?v=dfrh1FaFUic&list=PLljFlTO9rB16NPfCWXTCOrYCrN2FZNDsh&index=7)
+
+[Introduction to Data Analysis by David Bianco](https://www.youtube.com/watch?v=A6hBoeSNJJw&index=8&list=PLljFlTO9rB16NPfCWXTCOrYCrN2FZNDsh)
+
+[State of the Onion by Doug Burks and Mike Reeves](https://www.youtube.com/watch?v=MVZ33P_tN-g&index=9&list=PLljFlTO9rB16NPfCWXTCOrYCrN2FZNDsh)
+
 ### Security Onion Conference 2017
 
 [Pictures](http://blog.securityonion.net/2017/09/pictures-from-security-onion-conference.html)
