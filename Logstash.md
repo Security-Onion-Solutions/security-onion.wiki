@@ -37,9 +37,11 @@ file(s), restart Logstash and check the log(s) for errors:
 #### Mapping Templates
 Logstash loads default mapping templates for Elasticsearch to use from `/etc/logstash`.  
 
-The two templates currently being used include:    
+The three templates currently being used include:    
 
 `logstash-template.json` - applies to `logstash-*` indices 
+
+`logstash-ossec-template.json` - applies to `logstash-ossec-*` indices    
 
 `beats-template.json` - applies to `logstash-beats-*` indices     
 
@@ -54,9 +56,13 @@ To make sure Logstash can read the custom template:
 3. Make sure the custom template is referenced in the appropriate output file (place the output file in `/etc/logstash/custom`, then modify it.).
 4. Restart Logstash.
 
-You can check to see if templates are loaded by typing something like the following at a command prompt:
+You can check to see if templates are loaded by typing something like the following at a command prompt:    
 
-`curl localhost:9200/_template/logstash?pretty` 
+`sudo so-elasticsearch-template-list`    
+
+You can also test the template before restarting Logstash, by using the following command:    
+
+`sudo so-elasticsearch-template-add`
 
 If mappings defined in the template are different than in existing indices, you will receive mapping conflicts in Kibana.
 
