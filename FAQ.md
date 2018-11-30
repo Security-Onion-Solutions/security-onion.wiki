@@ -74,7 +74,7 @@ Example 1: User runs Quick Setup on machine with hostname securityonion and two 
 Example 2: User runs Advanced Setup and chooses Server.  Setup creates a server only (no sensor processes).<br>
 <br>
 **sensor**<br>
-Definition: A set of processes listening on a network interface.  The set of processes currently includes Snort/Suricata, netsniff-ng, argus, prads, and bro (although this is in constant flux as we add new capabilities and find better tools for existing capabilities).<br>
+Definition: A set of processes listening on a network interface.  The set of processes currently includes Snort/Suricata, netsniff-ng, and bro (although this is in constant flux as we add new capabilities and find better tools for existing capabilities).<br>
 Naming convention: `$HOSTNAME-$INTERFACE`<br>
 Configuration files: `/etc/nsm/$HOSTNAME-$INTERFACE/`<br>
 Example: `sensor1-eth0`<br>
@@ -368,11 +368,6 @@ If you're doing a new installation, you can avoid this altogether by installing 
 </li><li>Click Screensaver.<br>
 </li><li>Screensaver Preferences window appears.  Click the Mode dropdown and select "Disable Screen Saver" or "Blank Screen Only".<br>
 </li><li>Close the Screensaver Preferences window.<br></li></ol>
-
-#### How do I access Xplico with a hostname instead of IP address?
-From Gianluca Costa:<br>
-Xplico has embedded (in its PHP code) a Http-proxy, this proxy is used to show the web pages, emulating, for example, the original cache of the user.<br>
-By default the XI url must be an IP address (wiki: <a href='http://wiki.xplico.org/doku.php?id=interface#browser'>http://wiki.xplico.org/doku.php?id=interface#browser</a> ), the only exception to this rule is the url <a href='http://demo.xplico.org'>http://demo.xplico.org</a> (for obvious reasons).  If you use as url a name (not an ip) then XI give you a blank page, because XI searches your url in the decoded data. To change this behavior you must modify the PHP code.  Edit /opt/xplico/xi/cake/dispatcher.php and change  demo.xplico.org to your host name (used in the url).
 
 [back to top](#top)
 <br>
