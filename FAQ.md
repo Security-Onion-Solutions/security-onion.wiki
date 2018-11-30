@@ -477,6 +477,9 @@ Also see: https://groups.google.com/forum/#!searchin/security-onion/elsa$20cron.
 <a name="miscellaneous"></a>
 ### Miscellaneous
 ---
+#### Where can I find the version information for Security Onion?
+With regard to Security Onion 16.04, if the machine was built with the Security Onion 16.04 ISO image, version infromation can be found in `/etc/PinguyBuilder.conf`.
+
 #### Where can I find interesting pcaps to replay?
 [Pcaps](Pcaps)
 
