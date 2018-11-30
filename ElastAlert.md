@@ -57,6 +57,19 @@ This is governed by the use of `use_count_query: true` in each rule file.
 
 If you would like to view the data for the match, you can simply remark this line in the rule file(s).  Keep in mind, this may impact performance negatively, so testing the change in a single file at a time may be the best approach.
 
+##### Timeframe
+Keep in mind, for queries that span greater than a minute back in time, you may want to add the following fields to your rule to ensure searching occurs as planned (for example, for 10 minutes):
+
+````   
+buffer_time:   
+    minutes: 10   
+````   
+
+`allow_buffer_time_overlap: true`
+
+https://elastalert.readthedocs.io/en/latest/ruletypes.html#buffer-time    
+https://github.com/Yelp/elastalert/issues/805
+
 ### More Information
 You can learn more about ElastAlert and its output types here:
 
