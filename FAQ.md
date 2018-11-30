@@ -333,21 +333,10 @@ Sguil uses netsniff-ng to record full packet captures to disk.  These pcaps are 
 #### I disabled some Sguil agents but they still appear in Sguil's `Agent Status` tab. ####
 [Disabling Processes](DisablingProcesses#Sguil_Agent)
 
-#### Where do I put my custom ELSA parsers? ####
-[CustomELSAParsers](CustomELSAParsers)
-
 #### What can I do to decrease the size of my `securityonion_db` (sguild) MySQL database? ####
 You can lower the `DAYSTOKEEP` setting in `/etc/nsm/securityonion.conf`.<br>
 Also see `UNCAT_MAX`:<br>
 http://blog.securityonion.net/2015/01/new-version-of-sguil-db-purge-helps.html
-
-#### It looks like ELSA is purging data before I hit `log_size_limit`. ####
-Please see:
-https://code.google.com/p/enterprise-log-search-and-archive/wiki/Documentation#Low_volume_configuration_tuning
-
-https://groups.google.com/forum/#!searchin/enterprise-log-search-and-archive/%22allowed_temp_percent%22/enterprise-log-search-and-archive/auUSYj77ctw/mzF-YqVa5KMJ
-
-https://groups.google.com/d/topic/security-onion/xLxTGQs30ho/discussion
 
 #### How do I change the fonts in the Sguil client?
 In the Sguil client, click the `File` menu and then go to `Change Font`.  You can change both the Standard and Fixed fonts.
@@ -390,40 +379,6 @@ By default the XI url must be an IP address (wiki: <a href='http://wiki.xplico.o
 <a name="sostat"></a>
 ### `sostat` output
 ---
-#### Why does `sostat` show a high number of `ELSA Buffers in Queue`?
-There are usually 2 main reasons for this:
-
-- low on RAM<br>
-OR<br>
-- ungraceful shutdown (perhaps power outage) resulted in database corruption
-
-If you think you have sufficient RAM, then search `/nsm/elsa/data/elsa/log/node.log` for errors:
-```
-sudo grep syslogs_archive_1 /nsm/elsa/data/elsa/log/node.log
-```
-
-If you see errors like "Can't find file: 'syslogs_archive_1'", then you'll need to reset the archive.  If you have all updates installed, you can simply run the following command:
-```
-sudo securityonion-elsa-reset-archive 
-```
-
-Otherwise, you can manually reset the archive by running the following commands:
-```
-# Stop services
-sudo service nsm stop
-sudo service syslog-ng stop
-# Cleanup database tables and entries
-sudo mysql --defaults-file=/etc/mysql/debian.cnf syslog_data -e "DROP TABLE syslog_data.syslogs_archive_1" 
-sudo mysql --defaults-file=/etc/mysql/debian.cnf syslog_data -e "DELETE FROM syslog.tables WHERE table_name='syslog_data.syslogs_archive_1'"
-# Cleanup database files
-sudo rm /nsm/elsa/data/elsa/mysql/syslogs_archive_1*
-sudo rm /var/lib/mysql/syslog_data/syslogs_archive_1*
-# Restart services
-sudo service mysql restart
-sudo service syslog-ng restart
-sudo service nsm start
-```
-Also see <https://groups.google.com/d/topic/security-onion/O3uBjCR5jYk/discussion>.
 
 #### What does it mean if `sostat` show a high number of `Sguil Uncategorized Events`?
 
@@ -444,33 +399,6 @@ sudo sguil-db-purge
 ````
 To keep `Uncategorized Events` from getting too high, you should log into Sguil/Squert on a daily/weekly basis and categorize events.<br>
 
-#### Why does `sostat` show high load/CPU usage and large number of `Perl processes`?
-Some users have reported issues with Perl processes continually spinning up and consuming a large amount of CPU.  This is likely related to `/opt/elsa/web/cron.pl` trying to load duplicate entries in the saved_results table of the elsa_web database.  Try the following steps if you notice a continuous spawning of Perl processes, paired with high load/CPU usage:
-
-* To temporarily deal with the load, comment out the last line of `/etc/cron.d/elsa`.  
-**Make sure to uncomment this line when you are done troubleshooting, as this is not a a permanent solution.  Disabling this script prevents ELSA (`cron.pl`) from loading new data into it's mysql database, therefore it should only be disabled for troubleshooting purposes.** 
-
-* Try running cron.pl manually, observing the output:<br>
-`sudo sh /opt/elsa/contrib/securityonion/contrib/securityonion-elsa-cron.sh`  
-or if you're still on the old 12.04:  
-`sudo perl /opt/elsa/web/cron.pl -c /etc/elsa_web.conf`<br>
-
-* Look for references to a failure or an error in ELSA's web.log:<br>
-`sudo grep failed /nsm/elsa/data/elsa/log/web.log `
-
-* Check to see if any error messages are returned similar to the following:<br>
-`Duplicate entry '800' for key 'PRIMARY' QUERY: INSERT INTO saved_results`
-
-If so, you can attempt to remedy this issue by performing the following actions:<br>
-
-* Back up elsa_web database:<br> 
-`sudo cp -R /var/lib/mysql/elsa_web /var/lib/mysql/elsa_web_backup`
-
-* Remove offending entries:<br>
-`sudo mysql --defaults-file=/etc/mysql/debian.cnf -Delsa_web -e 'delete from saved_results where qid=[offendingentry#]';`
-
-Be sure to uncomment the final line of `/etc/cron.d/elsa` if you previously commented it out, and monitor processes to verify the issue is no longer present.  If the issue persists, pose the question to the [mailing list](https://github.com/Security-Onion-Solutions/security-onion/wiki/MailingLists) for further assistance.<br><br>
-Also see: https://groups.google.com/forum/#!searchin/security-onion/elsa$20cron.pl/security-onion/t3o5rcTf_-U/VJKMdkDsBAAJ
 <br><br>
 [back to top](#top)
 <br>
@@ -478,7 +406,7 @@ Also see: https://groups.google.com/forum/#!searchin/security-onion/elsa$20cron.
 ### Miscellaneous
 ---
 #### Where can I find the version information for Security Onion?
-With regard to Security Onion 16.04, if the machine was built with the Security Onion 16.04 ISO image, version infromation can be found in `/etc/PinguyBuilder.conf`.
+With regard to Security Onion 16.04, if the machine was built with the Security Onion 16.04 ISO image, version information can be found in `/etc/PinguyBuilder.conf`.
 
 #### Where can I find interesting pcaps to replay?
 [Pcaps](Pcaps)
@@ -499,12 +427,6 @@ You can download the full source code for any of our packages like this:<br>
 where `PACKAGE-NAME` is usually something like `securityonion-snort`.  Here's a list of all of our packages:<br>
 <a href='https://launchpad.net/~securityonion/+archive/stable'>https://launchpad.net/~securityonion/+archive/stable</a>
 
-#### How do I get ELSA to display bar charts?
-In the new Security Onion 14.04, ELSA should display bar charts automatically.  In the old Security Onion 12.04, 
-ELSA's bar charts required flash, so one option would be to replace Chromium with <a href='http://www.google.com/chrome/'>Google Chrome</a> (which includes flash).  If you install Chrome on Security Onion and want to make it your default browser so that you can pivot from Sguil to Chrome, do the following:<br>
-<pre><code>sudo update-alternatives --set x-www-browser /usr/bin/google-chrome-stable
-</code></pre>
-
 #### How can I remote control my Security Onion box?
 A few options:<br>
 <ul><li>"ssh -X" - any program started in the SSH session will be displayed on your local desktop (requires a local X server)<br>
@@ -515,12 +437,6 @@ A few options:<br>
 If the Squert map is not showing the country for IPs, try running the following:<br>
 <pre><code>sudo /usr/bin/php -e /var/www/so/squert/.inc/ip2c.php 0'/<br>
 </code></pre>
-
-#### Why does the ELSA web interface not recognize one of my ELSA log nodes even though the APIKEY is correct?
-Could be due to clocks not matching between ELSA log node and ELSA web interface.  Please see: <a href='https://groups.google.com/d/topic/security-onion/K_5vWQpd8VM/discussion'>https://groups.google.com/d/topic/security-onion/K_5vWQpd8VM/discussion</a>
-
-#### Why does ELSA periodically show undefined instead of the number of logs in the upper right corner?
-https://github.com/Security-Onion-Solutions/security-onion/wiki/ELSA#why-does-elsa-periodically-show-undefined-instead-of-the-number-of-logs-in-the-upper-right
 
 #### Why do I get segfaults when booting on VMware ESX?
 This is a known issue with Ubuntu 10.04 and ESXi 4.1 and is unrelated to Security Onion.  Please see:<br>
