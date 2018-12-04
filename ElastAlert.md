@@ -66,10 +66,6 @@ filter:
 - term:
     event_type: "snort"
 
-# Only count number of records, instead of bringing all data back
-#use_count_query: true
-#doc_type: 'doc'
-
 alert: hivealerter
 hive_connection:
   hive_host: http(s)://YOUR_HIVE_INSTANCE
