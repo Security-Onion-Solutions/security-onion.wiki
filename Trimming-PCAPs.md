@@ -27,7 +27,7 @@ Then we can run TrimPCAP, as follows (specifying a size of `102KB` per flow, ite
 
 If we want to this for PCAPs older than 3 days, we can do something like the following:
 
-`sudo /usr/bin/find /nsm/sensor_data/ -name "snort.log.??????????" -mmin +$((60*72)) -type f -exec sudo /opt/trimpcap.py 102400 {} \;`
+`sudo /usr/bin/find /nsm/sensor_data/ -name "snort.log.??????????" -mmin +$((60*72)) -type f -exec sudo python /opt/trimpcap.py 102400 {} \;`
 
 We can then automate this using a cron job, so our PCAPs are checked daily.
 
@@ -41,7 +41,7 @@ We can then automate this using a cron job, so our PCAPs are checked daily.
     PATH=/usr/local/sbin:/usr/local/bin:/sbin:/bin:/usr/sbin:/usr/bin
 
     # Trim after 3 days
-    0 1 * * * root echo $(date) >> $LOG; /usr/bin/find /nsm/sensor_data/ -name "snort.log.??????????" -mmin +$((60*72)) -type f -exec 
+    0 1 * * * root echo $(date) >> $LOG; /usr/bin/find /nsm/sensor_data/ -name "snort.log.??????????" -mmin +$((60*72)) -type f -exec /usr/bin/python
     $TRIMPCAP 1000000 {} \; >> $LOG 2>&1;
 
 To automatically configure PCAPs to be trimmed at the above recommended intervals, we can do the following:    
