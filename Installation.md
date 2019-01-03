@@ -16,6 +16,10 @@ If you haven't already, please review the [Hardware](Hardware) page.
 If you have a new machine with UEFI, please see:
 https://help.ubuntu.com/community/UEFI
 
+### UEFI Secure Boot
+If your hardware has UEFI Secure Boot enabled, please see:
+https://github.com/Security-Onion-Solutions/security-onion/wiki/Secure-Boot
+
 ### Language
 Please note that we only support the English language at this time.
 
