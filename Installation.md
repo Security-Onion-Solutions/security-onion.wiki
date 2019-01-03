@@ -17,8 +17,7 @@ If you have a new machine with UEFI, please see:
 https://help.ubuntu.com/community/UEFI
 
 ### UEFI Secure Boot
-If your hardware has UEFI Secure Boot enabled, please see:<br>
-https://github.com/Security-Onion-Solutions/security-onion/wiki/Secure-Boot
+If your hardware has UEFI Secure Boot enabled, please see [Secure Boot](Secure-Boot).
 
 ### Language
 Please note that we only support the English language at this time.
