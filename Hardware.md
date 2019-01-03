@@ -1,6 +1,9 @@
 #### 32-bit vs 64-bit ####
 Security Onion only supports 64-bit hardware.
 
+#### UEFI Secure Boot
+If your hardware has UEFI Secure Boot enabled, please see [Secure Boot](Secure-Boot).
+
 #### UPS
 Like most IT systems, Security Onion has databases and those databases don't like power outages or other ungraceful shutdowns.  To avoid power outages and having to manually repair databases, please consider a UPS.
 
