@@ -1,5 +1,5 @@
 #### 32-bit vs 64-bit ####
-Starting with our new Elastic integration, Security Onion is 64-bit only.
+Security Onion only supports 64-bit hardware.
 
 #### UPS
 Like most IT systems, Security Onion has databases and those databases don't like power outages or other ungraceful shutdowns.  To avoid power outages and having to manually repair databases, please consider a UPS.
