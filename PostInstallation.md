@@ -6,7 +6,7 @@
 - If any services are not running, try starting them:  
 ```sudo so-start```
 
-- If you have problems with Snort/Suricata/Bro/PF_RING and have UEFI Secure Boot enabled, please see [Secure Boot](Secure Boot).
+- If you have problems with Snort/Suricata/Bro/PF_RING and have UEFI Secure Boot enabled, please see [Secure Boot](Secure-Boot).
 
 #### Tuning / Miscellaneous
 - Check your sniffing interfaces to see if they have Receive Side Scaling (RSS) queues (if so, you may need to reduce to 1): http://suricata.readthedocs.io/en/latest/performance/packet-capture.html
