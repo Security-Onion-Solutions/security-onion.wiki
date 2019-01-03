@@ -1,10 +1,10 @@
-Since Ubuntu kernel 4.4.0-20, the EFI_SECURE_BOOT_SIG_ENFORCE kernel configuration has been enabled. This prevents the loading of unsigned third party modules (like PF_RING) if UEFI Secure Boot is enabled.
+Modern kernels prevent the loading of unsigned third party modules (like PF_RING) if UEFI Secure Boot is enabled.
 
-An example of this can be found here: 
+An example of this can be found here:<br>
 https://groups.google.com/d/msg/security-onion/r64yl58KGJ4/uRedkKTBCAAJ
 
-If you have problems with Snort/Suricata/Bro/PF_RING and have UEFI Secure Boot enabled, you can disable Secure Boot:
-https://wiki.ubuntu.com/UEFI/SecureBoot/DKMS 
+If you have problems with Snort/Suricata/Bro/PF_RING and have UEFI Secure Boot enabled, you can disable Secure Boot:<br>
+https://wiki.ubuntu.com/UEFI/SecureBoot/DKMS<br>
 http://askubuntu.com/questions/762254/why-do-i-get-required-key-not-available-when-install-3rd-party-kernel-modules 
 
 In the future, we will transition from PF_RING to AF_PACKET and this will no longer be an issue.
