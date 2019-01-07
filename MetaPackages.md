@@ -19,9 +19,9 @@ Scripts and configuration files for the Elastic Stack (Elasticsearch, Logstash, 
 ```sudo apt-get install securityonion-elastic syslog-ng-core```
 
   * securityonion-all (about 930MB)  
-all of the above  
-```sudo apt-get install securityonion-all syslog-ng-core```
+all of the above plus syslog-ng
+```sudo apt-get install securityonion-all```
 
   * securityonion-iso  
 all of the above plus bridge-utils, byobu, foremost, pinguybuilder, securityonion-desktop-gnome, securityonion-onionsalt, securityonion-samples-bro, securityonion-samples-markofu, securityonion-samples-mta, securityonion-samples-shellshock, xfsprogs  
-```sudo apt-get install securityonion-iso syslog-ng-core```
+```sudo apt-get install securityonion-iso```
