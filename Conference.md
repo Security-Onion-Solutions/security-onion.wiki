@@ -7,6 +7,9 @@ Users of Security Onion should definitely attend!  In addition, most talks provi
 The Twitter hashtag is #socAugusta:  
 https://twitter.com/search?q=socaugusta
 
+### Security Onion Conference 2019
+Security Onion Conference 2019 is scheduled for Friday, October 4, 2019.  Please make plans to attend!
+
 ### Security Onion Conference 2018
 [Pictures](https://blog.securityonion.net/2018/10/pictures-from-security-onion-conference.html)
 
