@@ -3,11 +3,11 @@ There may come a time when you need to disable a sensor interface, delete a sens
 #### Disable sensor interface
 To disable a sensor interface:
 * stop all sensor processes:  
-`sudo service nsm stop`
+`sudo so-sensor-stop`
 * edit `/etc/nsm/sensortab` and comment out the sensor interface line
 * edit `/opt/bro/etc/node.cfg` and comment out the sensor interface stanza
 * start all sensor processes:  
-`sudo service nsm start`
+`sudo so-sensor-start`
 
 #### Delete sensor configuration
 * To delete the configuration for a sensor, run `/usr/sbin/nsm_sensor_del` on the sensor box for which you wish to delete the configuration.
