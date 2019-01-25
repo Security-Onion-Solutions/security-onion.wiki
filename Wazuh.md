@@ -19,7 +19,7 @@ Additionally, you may want to:
 * [Send OSSEC logs to an external syslog collector ](https://github.com/Security-Onion-Solutions/security-onion/wiki/ThirdPartyIntegration#how-do-i-send-bro-and-ossec-logs-to-an-external-syslog-collector)
 
 For more information about Wazuh, please see:  
-https://documentation.wazuh.com/current/index.html
+https://documentation.wazuh.com/3.7/
 
 #### Active Response ###
 Sometimes, Wazuh may recognize legitimate activity as potentially malicious, and engage in Active Response to block a connection.  This may result in unintended consequences and/or blacklisting of trusted IPs. 
@@ -38,7 +38,7 @@ Wazuh alerts of a level of `5` or greater will be populated in the Sguil databas
 #### Adding Agents ####
 
 The Wazuh agent is cross platform and you can download agents for Windows/Unix/Linux/FreeBSD from the Wazuh website:
-https://documentation.wazuh.com/current/installation-guide/packages-list/index.html
+https://documentation.wazuh.com/3.7/installation-guide/packages-list/index.html
 
 Once you've installed the Wazuh agent on the host(s) to be monitored, then perform the steps defined here:<br>
 http://ossec-docs.readthedocs.org/en/latest/manual/agent/agent-management.html#managing-agents
@@ -50,8 +50,8 @@ Security Onion is configured to support a maximum number of `14000` Wazuh agents
 
 #### Automated Deployment ####
 Wazuh includes `ossec-authd`:<br>
-https://documentation.wazuh.com/current/user-manual/reference/daemons/ossec-authd.html
+https://documentation.wazuh.com/3.7/user-manual/reference/daemons/ossec-authd.html
 
 ### Downloads
 You can download Wazuh agents here:<br>
-https://documentation.wazuh.com/current/installation-guide/packages-list/index.html
+https://documentation.wazuh.com/3.7/installation-guide/packages-list/index.html
