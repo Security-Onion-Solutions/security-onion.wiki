@@ -29,7 +29,7 @@ sudo systemctl enable mysql.service && sudo apt -f install && sudo systemctl sto
 ```
 
 ### Error message regarding MySQL 5.5
-Older versions of soup may result in error messages regarding MySQL 5.5.  Newer versions of soup have been updated to correct this.  If you running an older version of soup and see error messages like this, they can be ignored as Security Onion 16.04 uses MySQL 5.7:
+Older versions of soup may result in error messages regarding MySQL 5.5.  Newer versions of soup have been updated to correct this.  If you are running an older version of soup and see error messages like this, they can be ignored as Security Onion 16.04 uses MySQL 5.7:
 ```
 Package mysql-server-5.5 is not available, but is referred to by another package.
 This may mean that the package is missing, has been obsoleted, or
