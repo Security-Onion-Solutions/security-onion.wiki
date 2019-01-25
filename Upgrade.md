@@ -47,13 +47,15 @@ For more information about `byobu`, please see:
 https://help.ubuntu.com/community/Byobu
 
 #### Distributed deployments
-If you have a distributed deployment with a master server and separate sensor boxes, always update the master server first before updating sensors.
+If you have a distributed deployment with a master server and separate sensor boxes and/or storage nodes, always update the master server first before updating other boxes.  Then make sure to update the remaining boxes shortly thereafter.  This will help to ensure that all boxes in your deployment are running the same code versions and help to avoid any incompatibilities.
 
 #### Using `salt` and `soup` to Update your entire Deployment ####
 [salt and soup](Salt#using-salt-to-install-updates-across-your-entire-deployment)
 
 #### Standard Ubuntu package management tools
-The `soup` command described above is the recommended method to install updates.  However, you can use standard Ubuntu package management tools to update ALL packages (Ubuntu and Security Onion), but there are some caveats to be aware of:
+The `soup` command described above is the recommended method to install updates.  If you instead choose to use standard Ubuntu package management tools to install updates, there are some caveats to be aware of:
+
+  * Docker - Ubuntu package management tools don't update our Docker images (used for the Elastic Stack currently)
 
   * MySQL - if you've already run Setup, please see the [recommended procedure for updating the MySQL packages](MySQLUpdates).
 
