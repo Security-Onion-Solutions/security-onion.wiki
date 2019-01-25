@@ -1,9 +1,5 @@
 Ubuntu releases new MySQL packages periodically as needed.  If you have a Security Onion 16.04 installation and run `soup` to install these new MySQL packages, you may see a few error messages as described below.  
 
-In the meantime, please continue reading for more information and workarounds.
-
-
-
 ### Error messages regarding MySQL upgrade process
 If your installation has MySQL disabled (because you haven't yet run Setup or you've run Setup and chosen Forward Node or Storage Node), then you may also see error messages like the following:
 ```
