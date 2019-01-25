@@ -40,6 +40,8 @@ Wazuh alerts of a level of `5` or greater will be populated in the Sguil databas
 The Wazuh agent is cross platform and you can download agents for Windows/Unix/Linux/FreeBSD from the Wazuh website:<br>
 https://documentation.wazuh.com/3.7/installation-guide/packages-list/index.html
 
+Please note!  It is important to ensure that you download the agent that matches the version of your Wazuh server.  For example, if your Wazuh server is version 3.7.2, then you will want to deploy Wazuh agent version 3.7.2.
+
 Once you've installed the Wazuh agent on the host(s) to be monitored, then perform the steps defined here:<br>
 http://ossec-docs.readthedocs.org/en/latest/manual/agent/agent-management.html#managing-agents
 
