@@ -1,7 +1,7 @@
 ### Security Onion Update Procedure ###
 
 #### `soup` - Security Onion UPdate ####
-We recommend using our `soup` script to update.  `Soup` will automatically install **all** available updates (from both Ubuntu and Security Onion).
+We recommend using our `soup` script to update.  `Soup` will automatically install **all** available package updates (from both Ubuntu and Security Onion) and **all** updated Docker images.
 ```
 sudo soup
 ```
