@@ -37,7 +37,7 @@ Wazuh alerts of a level of `5` or greater will be populated in the Sguil databas
 
 #### Adding Agents ####
 
-The Wazuh agent is cross platform and you can download agents for Windows/Unix/Linux/FreeBSD from the Wazuh website:
+The Wazuh agent is cross platform and you can download agents for Windows/Unix/Linux/FreeBSD from the Wazuh website:<br>
 https://documentation.wazuh.com/3.7/installation-guide/packages-list/index.html
 
 Once you've installed the Wazuh agent on the host(s) to be monitored, then perform the steps defined here:<br>
