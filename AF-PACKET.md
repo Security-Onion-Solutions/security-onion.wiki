@@ -1,6 +1,6 @@
 #### Setup ####
 
-Starting in `securityonion-setup - 20120912-0ubuntu0securityonion285`, Setup will configure Suricata and Bro to use AF_PACKET.
+Starting in `securityonion-setup - 20120912-0ubuntu0securityonion285`, running Setup will configure Suricata and Bro to use AF_PACKET.  (Installations already configured for PF_RING will continue to use [PF_RING](PF_RING).)
 
 #### Tuning
 
