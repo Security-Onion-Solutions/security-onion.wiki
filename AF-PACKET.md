@@ -1,6 +1,6 @@
 #### Setup ####
 
-Starting in securityonion-setup - 20120912-0ubuntu0securityonion285, Setup will configure Suricata and Bro to use AF_PACKET.
+Starting in `securityonion-setup - 20120912-0ubuntu0securityonion285`, Setup will configure Suricata and Bro to use AF_PACKET.
 
 #### Tuning
 
