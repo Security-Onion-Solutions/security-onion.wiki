@@ -4,7 +4,7 @@ Starting in `securityonion-setup - 20120912-0ubuntu0securityonion285`, running S
 
 #### Tuning
 
-If you want to change the number of AF\_PACKET instances after running Setup, you can do the following.
+If you want to change the number of AF\_PACKET workers after running Setup, you can do the following.
 
 #### Suricata
 
