@@ -7,3 +7,6 @@
 https://groups.google.com/d/topic/security-onion/FTEecyn4uJ4/discussion<br>
 https://groups.google.com/d/topic/security-onion/UKE5-dqybQ4/discussion<br>
 https://groups.google.com/d/topic/security-onion/51JZWXZfBho/discussion<br>
+  * If all else fails but standard Ubuntu 16.04 installs normally, then you can always install our packages and Docker images on top of your Ubuntu 16.04 installation as described on our wiki:<br>
+[InstallingOnUbuntu](InstallingOnUbuntu)<br>
+[ProductionDeployment](ProductionDeployment)
