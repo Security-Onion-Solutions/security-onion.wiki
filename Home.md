@@ -1,4 +1,4 @@
-**Please note! We are migrating our documentation to https://securityonion.net/docs/. You can find the latest version of this page at: https://securityonion.net/docs/Home.**
+**Please note! We are migrating our documentation to https://securityonion.net/docs/.**
 
 ### Welcome to the Security Onion Wiki!
 
