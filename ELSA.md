@@ -1,4 +1,4 @@
-**Please note! We are migrating our documentation to https://securityonion.net/docs/. You can find the latest version of this page at: https://securityonion.net/docs/ELSA.**
+**Please note! We are migrating our documentation to https://securityonion.net/docs/.**
 
 ### Description
 From https://github.com/mcholste/elsa:
