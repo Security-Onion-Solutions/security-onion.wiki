@@ -1,3 +1,5 @@
+**Please note! We are migrating our documentation to https://securityonion.net/docs/. You can find the latest version of this page at: https://securityonion.net/docs/Passwords.**
+
 #### OS root account ####
 
 Like other Ubuntu-based distributions, there is no root password. Your default user account has been given sudo permissions. Graphical utilities requesting administrative access should prompt for password; enter your user password. Command-line utilities that require administrative access can be prefixed with `sudo`. For example, to add an OS user account:

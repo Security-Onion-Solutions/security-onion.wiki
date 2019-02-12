@@ -1,3 +1,5 @@
+**Please note! We are migrating our documentation to https://securityonion.net/docs/. You can find the latest version of this page at: https://securityonion.net/docs/Elastalert-Fields.**
+
 ### Introduction
 The following lists field names as they are formatted in Elasticsearch.  Elastalert provides its own template to use for mapping into Elastalert, so we do not current utilize a config file to parse data from Elastalert.
 

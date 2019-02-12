@@ -1,3 +1,5 @@
+**Please note! We are migrating our documentation to https://securityonion.net/docs/. You can find the latest version of this page at: https://securityonion.net/docs/Bro.**
+
 ### Description
 From https://www.bro.org/:
 > Bro is a powerful network analysis framework that is much different from the typical IDS you may know.  While focusing on network security monitoring, Bro provides a comprehensive platform for more general network traffic analysis as well. 

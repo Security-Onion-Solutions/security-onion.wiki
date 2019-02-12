@@ -1,3 +1,5 @@
+**Please note! We are migrating our documentation to https://securityonion.net/docs/. You can find the latest version of this page at: https://securityonion.net/docs/Wazuh.**
+
 ### Introduction
 Wazuh has replaced OSSEC:<br>
 https://blog.securityonion.net/2018/10/wazuh-361-elastic-641-and-associated.html

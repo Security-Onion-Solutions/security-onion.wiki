@@ -1,3 +1,5 @@
+**Please note! We are migrating our documentation to https://securityonion.net/docs/. You can find the latest version of this page at: https://securityonion.net/docs/Curator.**
+
 ### Description
 From: https://www.elastic.co/guide/en/elasticsearch/client/curator/5.1/about.html#about
 > Elasticsearch Curator helps you curate, or manage, your Elasticsearch indices and snapshots by:   

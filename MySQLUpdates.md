@@ -1,3 +1,5 @@
+**Please note! We are migrating our documentation to https://securityonion.net/docs/. You can find the latest version of this page at: https://securityonion.net/docs/MySQLUpdates.**
+
 #### Use `soup` ####
 
 It's no longer necessary to perform the steps listed here as long as you use `soup` to perform updates.  For more information, please see the [Updating](Upgrade) page.

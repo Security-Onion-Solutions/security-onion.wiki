@@ -1,3 +1,5 @@
+**Please note! We are migrating our documentation to https://securityonion.net/docs/. You can find the latest version of this page at: https://securityonion.net/docs/Use-Cases.**
+
 Security Onion is designed for many different use cases!  Here are just a few examples.
 
 ### Classroom

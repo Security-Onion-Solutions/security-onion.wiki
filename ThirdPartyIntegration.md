@@ -1,3 +1,5 @@
+**Please note! We are migrating our documentation to https://securityonion.net/docs/. You can find the latest version of this page at: https://securityonion.net/docs/ThirdPartyIntegration.**
+
 #### Introduction ####
 
 Many organizations would like to take data from Security Onion and send it to third party systems.

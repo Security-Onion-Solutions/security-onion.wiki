@@ -1,3 +1,5 @@
+**Please note! We are migrating our documentation to https://securityonion.net/docs/. You can find the latest version of this page at: https://securityonion.net/docs/Security.**
+
 If you have any security concerns regarding Security Onion or believe you have uncovered a vulnerability, please follow these steps:
 * send an email to security@securityonion.net
 * include a description of the issue and steps to reproduce

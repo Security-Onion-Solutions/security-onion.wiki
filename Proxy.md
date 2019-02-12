@@ -1,3 +1,5 @@
+**Please note! We are migrating our documentation to https://securityonion.net/docs/. You can find the latest version of this page at: https://securityonion.net/docs/Proxy.**
+
 #### Adding proxy settings to /etc/environment
 
 Put your proxy server settings in `/etc/environment` like this:<br>

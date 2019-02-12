@@ -1,3 +1,5 @@
+**Please note! We are migrating our documentation to https://securityonion.net/docs/. You can find the latest version of this page at: https://securityonion.net/docs/Suricata.**
+
 ### Description
 From https://suricata-ids.org:
 > Suricata is a free and open source, mature, fast and robust network threat detection engine.  Suricata inspects the network traffic using a powerful and extensive rules and signature language, and has powerful Lua scripting support for detection of complex threats.

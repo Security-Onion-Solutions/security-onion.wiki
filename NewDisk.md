@@ -1,3 +1,5 @@
+**Please note! We are migrating our documentation to https://securityonion.net/docs/. You can find the latest version of this page at: https://securityonion.net/docs/NewDisk.**
+
 ## Adding a new disk
 
 Before doing this in production, make sure you practice this on a non-production system!

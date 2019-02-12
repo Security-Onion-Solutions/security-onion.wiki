@@ -1,3 +1,5 @@
+**Please note! We are migrating our documentation to https://securityonion.net/docs/. You can find the latest version of this page at: https://securityonion.net/docs/Conference.**
+
 ![Security Onion Conference](https://3.bp.blogspot.com/-Qkdn3rU6Qm8/W83hkXE2KSI/AAAAAAAAFDw/F3FUgYhGrx8kuQTG8R_ga37tNUxQJBr_wCLcBGAs/s1600/41.jpg)
 
 ### Who should attend Security Onion Conference?

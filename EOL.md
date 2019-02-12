@@ -1,3 +1,5 @@
+**Please note! We are migrating our documentation to https://securityonion.net/docs/. You can find the latest version of this page at: https://securityonion.net/docs/EOL.**
+
 This page lists End Of Life (EOL) dates for older versions of Security Onion and older components.
 
 Security Onion 14.04 reached EOL on November 30, 2018:<br>

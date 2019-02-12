@@ -1,3 +1,5 @@
+**Please note! We are migrating our documentation to https://securityonion.net/docs/. You can find the latest version of this page at: https://securityonion.net/docs/Cheat-Sheet.**
+
 ### Cheat Sheet
 
 [Chris Sanders](http://chrissanders.org/) created an awesome Security Onion cheat sheet that we have recently updated for the Elastic Stack.

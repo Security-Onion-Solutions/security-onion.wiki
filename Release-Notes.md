@@ -1,3 +1,5 @@
+**Please note! We are migrating our documentation to https://securityonion.net/docs/. You can find the latest version of this page at: https://securityonion.net/docs/Release-Notes.**
+
 [16.04.5.7](16.04.5.7)<br>
 [16.04.5.6](16.04.5.6)<br>
 [16.04.5.5](16.04.5.5)<br>

@@ -1,3 +1,5 @@
+**Please note! We are migrating our documentation to https://securityonion.net/docs/. You can find the latest version of this page at: https://securityonion.net/docs/Beats.**
+
 ## Introduction
 We can use Elastic Beats to facilitate the shipping of endpoint logs to Security Onion on the Elastic Stack,
 Currently, testing has only been performed with Filebeat (multiple log types) and Winlogbeat (Windows Event logs).

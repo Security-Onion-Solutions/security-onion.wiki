@@ -1,3 +1,5 @@
+**Please note! We are migrating our documentation to https://securityonion.net/docs/. You can find the latest version of this page at: https://securityonion.net/docs/ChangingIPAddress.**
+
 #### Introduction ####
 
 If you need to update the IP address of your server/sensor to move it to a different area of your network, you need to do a few things:

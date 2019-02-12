@@ -1,3 +1,5 @@
+**Please note! We are migrating our documentation to https://securityonion.net/docs/. You can find the latest version of this page at: https://securityonion.net/docs/Bro-Fields.**
+
 ### Introduction
 The following lists field names as they are formatted in Bro logs, then processed by Logstash and ingested into Elasticsearch.
 

@@ -1,3 +1,5 @@
+**Please note! We are migrating our documentation to https://securityonion.net/docs/. You can find the latest version of this page at: https://securityonion.net/docs/VMWare-Walkthrough.**
+
 Please note this walkthrough was written for the previous version of Security Onion (14.04).  The current version of Security Onion is 16.04 and you can follow one of the updated [Installation](https://github.com/Security-Onion-Solutions/security-onion/wiki/Installation) guides.
 
 ### Overview

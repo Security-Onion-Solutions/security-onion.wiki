@@ -1,3 +1,5 @@
+**Please note! We are migrating our documentation to https://securityonion.net/docs/. You can find the latest version of this page at: https://securityonion.net/docs/QuickISOImage.**
+
 #### If you just want to quickly evaluate Security Onion using our ISO image: ####
   1. First, review the [Hardware Requirements](Hardware) page.
   1. Review the [Release Notes](Release-Notes) page.

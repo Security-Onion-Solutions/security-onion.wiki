@@ -1,3 +1,5 @@
+**Please note! We are migrating our documentation to https://securityonion.net/docs/. You can find the latest version of this page at: https://securityonion.net/docs/Re‐Indexing.**
+
 ### Introduction    
 
 When changing mappings or index settings, we may need to re-index the existing indices to ensure there are no mapping conflicts.

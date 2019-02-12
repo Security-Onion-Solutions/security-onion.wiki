@@ -1,3 +1,5 @@
+**Please note! We are migrating our documentation to https://securityonion.net/docs/. You can find the latest version of this page at: https://securityonion.net/docs/Alert-Data-Fields.**
+
 ### Introduction
 Below are the fields derived from IDS alerts (Snort/Suricata), after being processed by Logstash:
 

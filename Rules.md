@@ -1,3 +1,5 @@
+**Please note! We are migrating our documentation to https://securityonion.net/docs/. You can find the latest version of this page at: https://securityonion.net/docs/Rules.**
+
 ### Configuration
 Rulesets are chosen during setup and are specified in `/etc/nsm/pulledpork/pulledpork.conf`.   
 If you change the the configuration in `pulledpork.conf`, then you will need to run `rule-update` (if in a server/sensor deployment, run `rule-update` on the master first, then the sensor, or wait for it to be replicated).

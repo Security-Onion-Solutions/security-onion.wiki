@@ -1,3 +1,5 @@
+**Please note! We are migrating our documentation to https://securityonion.net/docs/. You can find the latest version of this page at: https://securityonion.net/docs/WipingSnorby.**
+
 Snorby is no longer included in Security Onion as of Security Onion 14.04.  
 
 #### Introduction ####

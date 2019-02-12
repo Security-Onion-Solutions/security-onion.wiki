@@ -1,3 +1,5 @@
+**Please note! We are migrating our documentation to https://securityonion.net/docs/. You can find the latest version of this page at: https://securityonion.net/docs/GRR.**
+
 ### GRR
 From: https://github.com/google/grr
 >GRR Rapid Response: remote live forensics for incident response

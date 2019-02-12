@@ -1,3 +1,5 @@
+**Please note! We are migrating our documentation to https://securityonion.net/docs/. You can find the latest version of this page at: https://securityonion.net/docs/CapMe.**
+
 ### Description
 CapME is a web interface that allows you to:
 * view a pcap transcript rendered with tcpflow

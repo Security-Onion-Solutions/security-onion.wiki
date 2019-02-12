@@ -1,3 +1,5 @@
+**Please note! We are migrating our documentation to https://securityonion.net/docs/. You can find the latest version of this page at: https://securityonion.net/docs/Etherpad.**
+
 We can add Etherpad to Security Onion to allow us to take notes during investigations and share those with our team.
 
 Simply run the following commands from a fresh Security Onion install (master server/or standalone):

@@ -1,3 +1,5 @@
+**Please note! We are migrating our documentation to https://securityonion.net/docs/. You can find the latest version of this page at: https://securityonion.net/docs/AddingLocalRules.**
+
 #### Introduction ####
 
 Adding local rules in Security Onion is a rather straightforward process.  However, generating custom traffic to test the alert can sometimes be a challenge.  Here, we will show you how to add the local rule and then use the python library scapy to trigger the alert.

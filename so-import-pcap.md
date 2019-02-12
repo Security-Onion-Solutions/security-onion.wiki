@@ -1,3 +1,5 @@
+**Please note! We are migrating our documentation to https://securityonion.net/docs/. You can find the latest version of this page at: https://securityonion.net/docs/so-import-pcap.**
+
 `so-import-pcap` will import one or more pcaps into Security Onion preserving timestamps.
 
 ## Availability

@@ -1,3 +1,5 @@
+**Please note! We are migrating our documentation to https://securityonion.net/docs/. You can find the latest version of this page at: https://securityonion.net/docs/Elastic-Architecture.**
+
 ## Introduction
 Below are several diagrams to represent the current architecture and deployment scenarios for Security Onion on the Elastic Stack.
 

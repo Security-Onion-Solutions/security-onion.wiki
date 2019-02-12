@@ -1,3 +1,5 @@
+**Please note! We are migrating our documentation to https://securityonion.net/docs/. You can find the latest version of this page at: https://securityonion.net/docs/Firewall-old.**
+
 This page contains legacy information for versions of Setup older than securityonion-setup - 20120912-0ubuntu0securityonion201.  
 
 If you're running securityonion-setup - 20120912-0ubuntu0securityonion201 or newer, please see the [current firewall documentation](firewall).

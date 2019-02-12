@@ -1,3 +1,5 @@
+**Please note! We are migrating our documentation to https://securityonion.net/docs/. You can find the latest version of this page at: https://securityonion.net/docs/Upgrading-from-12.04-to-14.04.**
+
 Please read through this entire page before beginning!
 
 #### DISCLAIMERS

@@ -1,3 +1,5 @@
+**Please note! We are migrating our documentation to https://securityonion.net/docs/. You can find the latest version of this page at: https://securityonion.net/docs/Security-Onion-14.04-Release-Notes.**
+
 #### Release Notes
 
 - As always, make sure you verify the downloaded ISO image:  

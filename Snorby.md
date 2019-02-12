@@ -1,3 +1,5 @@
+**Please note! We are migrating our documentation to https://securityonion.net/docs/. You can find the latest version of this page at: https://securityonion.net/docs/Snorby.**
+
 * Snorby is now considered un-maintained and is no longer included in Security Onion as of Security Onion 14.04.  If you are still using the old Security Onion 12.04 that includes Snorby, you should plan on upgrading to Security Onion 14.04 as soon as possible:
 https://github.com/Security-Onion-Solutions/security-onion/wiki/Upgrading-from-12.04-to-14.04  
 https://github.com/Security-Onion-Solutions/security-onion/wiki/Installation

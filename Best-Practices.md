@@ -1,3 +1,5 @@
+**Please note! We are migrating our documentation to https://securityonion.net/docs/. You can find the latest version of this page at: https://securityonion.net/docs/Best-Practices.**
+
 Security Onion comes with the option to implement what is considered a set of "best practices" during setup.  For many users, this is a quick and easy way to ensure you are configuring your deployment to disable any services that you may not need, and that would otherwise duplicate work and data.  The **Best Practices** option not only disables these unnecessary services, but (assuming the appropriate packages are installed) enables [Salt](https://github.com/Security-Onion-Solutions/security-onion/wiki/Salt) by default, to allow for ease of sensor management.
 
 **The below sections assume that you already have these services installed, and provide advice on how to disable them in your deployment.**

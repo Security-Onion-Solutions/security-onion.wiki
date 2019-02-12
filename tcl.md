@@ -1,3 +1,5 @@
+**Please note! We are migrating our documentation to https://securityonion.net/docs/. You can find the latest version of this page at: https://securityonion.net/docs/tcl.**
+
 #### Introduction ####
 
 The tcl/tk packages are "on hold".  `apt-get` will report that tcl8.5 has been held back.  Update Manager will show tcl8.5 as grayed out and unavailable.  This is intentional and you should not try to manually install tcl8.5.

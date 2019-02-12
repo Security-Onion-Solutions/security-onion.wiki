@@ -1,3 +1,5 @@
+**Please note! We are migrating our documentation to https://securityonion.net/docs/. You can find the latest version of this page at: https://securityonion.net/docs/TroubleBooting.**
+
 #### Why won't the ISO image boot on my machine? ####
   * Did you verify the downloaded ISO image as described on the [Installation](Installation) page?
   * Does your machine support 64-bit?  (If you're trying to run a 64-bit VM, then your 64-bit processor must support virtualization and virtualization must be enabled in the BIOS.)  If not, then you'll need to obtain a 64-bit machine to use our 64-bit ISO image (recommended).

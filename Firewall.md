@@ -1,3 +1,5 @@
+**Please note! We are migrating our documentation to https://securityonion.net/docs/. You can find the latest version of this page at: https://securityonion.net/docs/Firewall.**
+
 ## Setup defaults to only allowing port 22 (ssh)
 As of securityonion-setup - 20120912-0ubuntu0securityonion201, Setup now defaults to locking down the local `ufw` firewall to only allowing port 22 (ssh):  
 http://blog.securityonion.net/2016/03/securityonion-setup-20120912.html

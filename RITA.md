@@ -1,3 +1,5 @@
+**Please note! We are migrating our documentation to https://securityonion.net/docs/. You can find the latest version of this page at: https://securityonion.net/docs/RITA.**
+
 ### RITA
 From: https://github.com/activecm/rita
 >RITA is an open source framework for network traffic analysis.

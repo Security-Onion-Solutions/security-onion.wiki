@@ -1,3 +1,5 @@
+**Please note! We are migrating our documentation to https://securityonion.net/docs/. You can find the latest version of this page at: https://securityonion.net/docs/Services.**
+
 Services are controlled by the use of Security Onion scripts (`so-<noun>-<verb>`) which act as wrappers to other lower-level scripts.  These scripts are detailed below:
 
 Check status of all services:

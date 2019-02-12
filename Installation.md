@@ -1,3 +1,5 @@
+**Please note! We are migrating our documentation to https://securityonion.net/docs/. You can find the latest version of this page at: https://securityonion.net/docs/Installation.**
+
 ### Welcome to the Security Onion Installation Guide!
 
 To install Security Onion, you're going to either install our Security Onion ISO image **or** install a standard Ubuntu 16.04 ISO image and then add our Security Onion PPA and packages.  **Please keep in mind that our PPA and packages are only compatible with Ubuntu 16.04**.

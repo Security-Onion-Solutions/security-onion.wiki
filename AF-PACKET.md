@@ -1,3 +1,5 @@
+**Please note! We are migrating our documentation to https://securityonion.net/docs/. You can find the latest version of this page at: https://securityonion.net/docs/AF-PACKET.**
+
 #### Setup ####
 
 Starting in `securityonion-setup - 20120912-0ubuntu0securityonion285`, running Setup will configure Suricata and Bro to use AF_PACKET.  (Snort will continue to use [PF_RING](PF_RING) for load balancing until Snort 3.0 is released.)

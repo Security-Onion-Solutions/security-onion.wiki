@@ -1,3 +1,5 @@
+**Please note! We are migrating our documentation to https://securityonion.net/docs/. You can find the latest version of this page at: https://securityonion.net/docs/MySQL-Upgrade-Errors.**
+
 Ubuntu releases new MySQL packages periodically as needed.  If you have a Security Onion 16.04 installation and run `soup` to install these new MySQL packages, you may see a few error messages as described below.  
 
 ### Error messages regarding MySQL upgrade process

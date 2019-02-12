@@ -1,3 +1,5 @@
+**Please note! We are migrating our documentation to https://securityonion.net/docs/. You can find the latest version of this page at: https://securityonion.net/docs/ElastAlert.**
+
 ### Description
 From http://elastalert.readthedocs.io/en/latest/elastalert.html#overview:
 > ElastAlert is a simple framework for alerting on anomalies, spikes, or other patterns of interest from data in Elasticsearch.
