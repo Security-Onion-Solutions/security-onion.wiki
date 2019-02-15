@@ -1,5 +1,3 @@
-**Please note! We are migrating our documentation to https://securityonion.net/docs/.**
-
   * [2019 Roadmap](2019)
   * [All Known Issues](https://github.com/Security-Onion-Solutions/security-onion/issues)
   * [Issues Resolved in 2018](2018)
