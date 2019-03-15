@@ -104,9 +104,8 @@
   * [Help Wanted](TeamMembers)
   * [Security](Security)
 
-## Known Issues / Roadmap ##
-  * [Known Issues](https://github.com/Security-Onion-Solutions/security-onion/issues)
-  * [Roadmap](Roadmap)
+## Issues ##
+  * [Issues](Issues)
 
 ## Other
   * [Tools](Tools)
