@@ -1,4 +1,4 @@
-**Please note! We are migrating our documentation to https://securityonion.net/docs/. You can find the latest version of this page at: https://securityonion.net/docs/ConnectingtoSguil.**
+**Please note! This wiki is no longer maintained. Our documentation has moved to https://securityonion.net/docs/. Please update your bookmarks. You can find the latest version of this page at: https://securityonion.net/docs/ConnectingtoSguil.**
 
 #### Introduction ####
 This article will show how to connect to the Sguil server to view security alerts in real-time.

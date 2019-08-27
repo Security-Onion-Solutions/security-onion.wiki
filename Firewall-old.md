@@ -1,4 +1,4 @@
-**Please note! We are migrating our documentation to https://securityonion.net/docs/. You can find the latest version of this page at: https://securityonion.net/docs/Firewall-old.**
+**Please note! This wiki is no longer maintained. Our documentation has moved to https://securityonion.net/docs/. Please update your bookmarks. You can find the latest version of this page at: https://securityonion.net/docs/Firewall-old.**
 
 This page contains legacy information for versions of Setup older than securityonion-setup - 20120912-0ubuntu0securityonion201.  
 

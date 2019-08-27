@@ -1,4 +1,4 @@
-**Please note! We are migrating our documentation to https://securityonion.net/docs/. You can find the latest version of this page at: https://securityonion.net/docs/NIDS.**
+**Please note! This wiki is no longer maintained. Our documentation has moved to https://securityonion.net/docs/. Please update your bookmarks. You can find the latest version of this page at: https://securityonion.net/docs/NIDS.**
 
 ### Description
 NIDS stands for Network Intrusion Detection System.  It is a means of monitoring network traffic, looking for specific activity, and generating alerts.

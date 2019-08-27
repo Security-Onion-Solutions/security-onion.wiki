@@ -1,4 +1,4 @@
-**Please note! We are migrating our documentation to https://securityonion.net/docs/. You can find the latest version of this page at: https://securityonion.net/docs/CriticalStackIntelClient.**
+**Please note! This wiki is no longer maintained. Our documentation has moved to https://securityonion.net/docs/. Please update your bookmarks. You can find the latest version of this page at: https://securityonion.net/docs/CriticalStackIntelClient.**
 
 ### Overview
 Many analysts may wish to integrate intel feeds into their existing network security monitoring infrastructure.  While still considered experimental, analysts can install and utilize the Critical Stack Intel Client with in Security Onion to do so, allowing them receive and act upon intel feeds as desired.  The process for installing and configuring the client is rather straightforward, and can be completed in minutes. 

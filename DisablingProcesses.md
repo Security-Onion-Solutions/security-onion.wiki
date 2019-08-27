@@ -1,4 +1,4 @@
-**Please note! We are migrating our documentation to https://securityonion.net/docs/. You can find the latest version of this page at: https://securityonion.net/docs/DisablingProcesses.**
+**Please note! This wiki is no longer maintained. Our documentation has moved to https://securityonion.net/docs/. Please update your bookmarks. You can find the latest version of this page at: https://securityonion.net/docs/DisablingProcesses.**
 
 #### Disabling a process ####
 If you've already run Setup and want to disable a certain sensor service, you can simply stop the running service and then change the corresponding config value from `yes` to `no` to prevent it from restarting the next time the NSM scripts are run.

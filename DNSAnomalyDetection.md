@@ -1,4 +1,4 @@
-**Please note! We are migrating our documentation to https://securityonion.net/docs/. You can find the latest version of this page at: https://securityonion.net/docs/DNSAnomalyDetection.**
+**Please note! This wiki is no longer maintained. Our documentation has moved to https://securityonion.net/docs/. Please update your bookmarks. You can find the latest version of this page at: https://securityonion.net/docs/DNSAnomalyDetection.**
 
 Dr. Johannes Ullrich of the SANS Internet Storm Center posted a <a href='http://isc.sans.edu/diary.html?storyid=13918'>great DNS Anomaly Detection script</a> based on the query logs coming from his DNS server.  We can do the same thing with Bro's dns.log (where Bro captures all the DNS queries it sees on the network).
 

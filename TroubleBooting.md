@@ -1,4 +1,4 @@
-**Please note! We are migrating our documentation to https://securityonion.net/docs/. You can find the latest version of this page at: https://securityonion.net/docs/TroubleBooting.**
+**Please note! This wiki is no longer maintained. Our documentation has moved to https://securityonion.net/docs/. Please update your bookmarks. You can find the latest version of this page at: https://securityonion.net/docs/TroubleBooting.**
 
 #### Why won't the ISO image boot on my machine? ####
   * Did you verify the downloaded ISO image as described on the [Installation](Installation) page?

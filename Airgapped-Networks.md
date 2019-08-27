@@ -1,4 +1,4 @@
-**Please note! We are migrating our documentation to https://securityonion.net/docs/. You can find the latest version of this page at: https://securityonion.net/docs/Airgapped-Networks.**
+**Please note! This wiki is no longer maintained. Our documentation has moved to https://securityonion.net/docs/. Please update your bookmarks. You can find the latest version of this page at: https://securityonion.net/docs/Airgapped-Networks.**
 
 Some organizations have airgapped networks with no connection to the Internet.  Security Onion works fine on these airgapped networks, although it may be missing some updates due to lack of Internet connection.  
 

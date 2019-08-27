@@ -1,4 +1,4 @@
-**Please note! We are migrating our documentation to https://securityonion.net/docs/. You can find the latest version of this page at: https://securityonion.net/docs/Trimming-PCAPs.**
+**Please note! This wiki is no longer maintained. Our documentation has moved to https://securityonion.net/docs/. Please update your bookmarks. You can find the latest version of this page at: https://securityonion.net/docs/Trimming-PCAPs.**
 
 ### Introduction
 PCAPs (as a data type) typically take up the most disk space on a Security Onion sensor, and usually aren't able to be kept for extended periods of time.  We can lessen the space consumed by PCAPs and extend our retention time by trimming them, using a special tool called [TrimPCAP](https://www.netresec.com/?page=TrimPCAP) from [NETRESEC](https://www.netresec.com/).  Using this tool, we can trim the flows within PCAPs to a desired size.     

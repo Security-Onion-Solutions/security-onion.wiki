@@ -1,4 +1,4 @@
-**Please note! We are migrating our documentation to https://securityonion.net/docs/. You can find the latest version of this page at: https://securityonion.net/docs/ELSA-to-Elastic.**
+**Please note! This wiki is no longer maintained. Our documentation has moved to https://securityonion.net/docs/. Please update your bookmarks. You can find the latest version of this page at: https://securityonion.net/docs/ELSA-to-Elastic.**
 
 ## Introduction
 The Elastic Stack typically requires more CPU and more RAM than ELSA.  In addition, you will most likely want SSD storage for Elastic data if at all possible.  For best results, we recommend performing a fresh installation on new hardware designed to meet these requirements.  If your ELSA hardware already meets these requirements and you really need to perform an in-place upgrade from ELSA to Elastic, this page will provide an overview of steps necessary.

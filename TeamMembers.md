@@ -1,4 +1,4 @@
-**Please note! We are migrating our documentation to https://securityonion.net/docs/. You can find the latest version of this page at: https://securityonion.net/docs/TeamMembers.**
+**Please note! This wiki is no longer maintained. Our documentation has moved to https://securityonion.net/docs/. Please update your bookmarks. You can find the latest version of this page at: https://securityonion.net/docs/TeamMembers.**
 
 #### Help Wanted
 Folks frequently ask how they can give back to the Security Onion community.  Here are a few of our community teams that you can help with.

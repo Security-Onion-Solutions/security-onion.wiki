@@ -1,4 +1,4 @@
-**Please note! We are migrating our documentation to https://securityonion.net/docs/. You can find the latest version of this page at: https://securityonion.net/docs/TimeZones.**
+**Please note! This wiki is no longer maintained. Our documentation has moved to https://securityonion.net/docs/. Please update your bookmarks. You can find the latest version of this page at: https://securityonion.net/docs/TimeZones.**
 
 #### Why does Security Onion use UTC? ####
 When you run Security Onion Setup, it sets the timezone to UTC/GMT because that is the recommended/required setting for Sguil:<br>

@@ -1,4 +1,4 @@
-**Please note! We are migrating our documentation to https://securityonion.net/docs/. You can find the latest version of this page at: https://securityonion.net/docs/Email.**
+**Please note! This wiki is no longer maintained. Our documentation has moved to https://securityonion.net/docs/. Please update your bookmarks. You can find the latest version of this page at: https://securityonion.net/docs/Email.**
 
 #### Setup now includes sosetup-email
 As of [securityonion-setup - 20120912-0ubuntu0securityonion222](http://blog.securityonion.net/2016/07/securityonion-setup-20120912.html), the Setup package now includes a script called so-email, which will automatically configure automated server-side email for you as described below.  Simply run the following command then follow the prompts:  

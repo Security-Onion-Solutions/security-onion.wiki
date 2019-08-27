@@ -1,4 +1,4 @@
-**Please note! We are migrating our documentation to https://securityonion.net/docs/. You can find the latest version of this page at: https://securityonion.net/docs/Alienvault-OTX.**
+**Please note! This wiki is no longer maintained. Our documentation has moved to https://securityonion.net/docs/. Please update your bookmarks. You can find the latest version of this page at: https://securityonion.net/docs/Alienvault-OTX.**
 
 ### Introduction
 We can easily pull in [Alienvault OTX](https://otx.alienvault.com) pulses into Security Onion and have Bro utilize them for the [Intel Framework](https://www.bro.org/sphinx-git/frameworks/intel.html) by leveraging [Stephen Hosom](https://github.com/hosom/bro-otx)'s work with Alienvault OTX integration.

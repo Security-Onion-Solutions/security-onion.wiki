@@ -1,4 +1,4 @@
-**Please note! We are migrating our documentation to https://securityonion.net/docs/. You can find the latest version of this page at: https://securityonion.net/docs/OSSECalertsToELSA.**
+**Please note! This wiki is no longer maintained. Our documentation has moved to https://securityonion.net/docs/. Please update your bookmarks. You can find the latest version of this page at: https://securityonion.net/docs/OSSECalertsToELSA.**
 
 Previously, when a user ran Setup and enabled ELSA, they would be able to log into ELSA and view OSSEC **archive** logs (the raw logs received by OSSEC) but they wouldn't be able to view OSSEC **alerts** (created based on OSSEC's analysis of the incoming logs as configured by the OSSEC ruleset).  I've pushed a new Setup package that will configure OSSEC to send alerts to local syslog if the user enables ELSA.
 

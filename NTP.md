@@ -1,4 +1,4 @@
-**Please note! We are migrating our documentation to https://securityonion.net/docs/. You can find the latest version of this page at: https://securityonion.net/docs/NTP.**
+**Please note! This wiki is no longer maintained. Our documentation has moved to https://securityonion.net/docs/. Please update your bookmarks. You can find the latest version of this page at: https://securityonion.net/docs/NTP.**
 
 ### Overview
 Ubuntu configures its NTP service to pull time updates from the NTP Pool Project and from ntp.ubuntu.com.  From `/etc/ntp.conf`:
